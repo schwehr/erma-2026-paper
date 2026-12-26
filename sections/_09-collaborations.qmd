@@ -1,0 +1,22 @@
+# NOAA and Non-NOAA Collaborations {#sec-collaborations}
+
+OR&R employs too few full-time engineers and regional coordinators to build, populate, and secure a national environmental COP alone. ERMA operates inside an interlocking network of Coast Guard doctrine, intra-NOAA science offices, federal emergency agencies, state responders, academic partners, tribal governments, and foreign spill missions [@ORR_About_2026; @NOAA_IAA_2024].
+
+## U.S. Coast Guard Operational Anchor {#sec-uscg-anchor}
+
+<!-- claim:C-034 -->
+Formal Coast Guard adoption moved from ad-hoc incident agreements to standardized national policy over sixteen years. On **November 7, 2018**, Coast Guard Headquarters issued **ALCOAST ACN 120/18**, designating ERMA as the service's Common Operational Picture for pollution responses, exercises, Geographic Response Strategies (GRS), and abandoned or derelict vessels (ADVs), with regional NOAA SSCs sponsoring Coast Guard user access [@USCG_ALCOAST_2018]. On **February 15, 2024**, NOAA and the Coast Guard held a formal signing ceremony renewing their Interagency Agreement (IAA) covering both National Contingency Plan spills and Stafford Act natural disaster responses, paired with an OR&R leadership visit to the Coast Guard National Pollution Funds Center (NPFC) [@NOAA_IAA_2024]. Beyond doctrine, research collaboration operates through the USCG Great Lakes Center of Expertise (GLCOE), testing unmanned aircraft ice-monitoring rasters aboard *USCGC Spar* in Duluth Harbor on March 8, 2023 and offshore hydrocarbon seep overflights aboard *USCGC Blackfin* off Santa Barbara, California [@NOAA_FY23_ERD].
+
+## Intra-NOAA and Interagency Ecosystem {#sec-intra-noaa}
+
+<!-- claim:C-035 -->
+<!-- claim:C-039 -->
+Within NOAA, ERMA ingests products across five partner line and staff offices [@NOAA_FY20_Acc; @NOAA_FY23_DPP; @NOAA_DIVER_MC20; @NOAA_RULET]:
+- **National Weather Service (NWS):** Streams spot weather forecasts and severe weather alerts into incident maps, reinforced by a 2020 joint NWS-OR&R forecast dissemination upgrade [@NOAA_FY20_Acc; @NOAA_ERMA_57].
+- **NESDIS Satellite Analysis Branch (SAB):** Generates Marine Pollution Surveillance Reports (MPSRs) pushed automatically into Gulf ERMA via updated APIs [@Coady_2019_Upgrades; @NOAA_Gulf_ERMA] and monitors **87 high-risk wrecks** screened from roughly 20,000 historic shipwrecks under NOAA's Resources and Undersea Threats (**RULET**) program using high-resolution visible and synthetic aperture radar (SAR) imagery [@NOAA_RULET].
+- **NOS Office of Coast Survey and National Geodetic Survey (NGS):** Provides electronic navigational charts, `nowCOAST` layers, hydrographic planning, and high-resolution post-storm aerial imagery ingested into ERMA during Hurricane Sandy [@Schwehr_2010_OCS; @NOAA_Sandy_2012; @NOAA_KeyBridge_2024].
+- **NMFS Office of Protected Resources, NCCOS, Ocean Exploration, and Sea Grant:** Consults on endangered species exposures in incidents such as Huntington Beach and `MPOG 11015` [@NOAA_Huntington_2021; @NOAA_MPOG_2023], conducts multi-year deep seafloor surveys at `MC20` [@NOAA_DIVER_MC20], and administers approximately **$635,000** in FY2023 DPP preparedness grants through Sea Grant [@NOAA_FY23_DPP].
+
+Outside NOAA, academic and interagency relationships span the full preparedness lifecycle: UNH CRRC (original co-developer of PHRI/ERMA and co-host of NRPT workshops; @Jacobi_2008; @NOAA_Training_DPP), **BSEE** (funding Standalone ERMA and long-term `MC20` characterization; @NOAA_Standalone_2013; @NOAA_DIVER_MC20), **FEMA** (issuing direct Mission Assignments totaling approximately **$440,000** to ERD in FY2023 for Hurricanes Ian and Idalia and Maui wildfire vessel response; @NOAA_FY23_ERD; @NOAA_Aug2023_Maui), and DHS/CISA profiling of ERMA within the Maritime Transportation System (MTS) Resilience Matrix [@CISA_MTS_ERMA].
+
+Arctic ERMA explicitly documents Tribal consultation alongside Indigenous and subsistence mapping priorities [@NOAA_Arctic_ERMA], with Traditional Knowledge integration into Arctic ERMA indexed in IOSC 2014 proceedings [@Merten_2014] (cited here strictly at bibliographic metadata scope). State emergency management and trustee coordination appears directly in Hurricane Sandy New York and New Jersey COP operations [@NOAA_Sandy_2012], while IOSC 2011 proceedings also catalog state-level oil spill response mapping and equipment-tracking work [@Irwin_2011; @Pettit_2011] (both cited strictly at CrossRef metadata scope because full IOSC PDFs were gated).

@@ -1,0 +1,55 @@
+# Ten Evolution Paths Toward Prevention, Restoration, and Response {#sec-future-paths}
+
+<!-- claim:C-041 -->
+ERMA has spent twenty years getting better at managing chaos **after** oil enters the water. The next decade offers a higher-payoff engineering priority: shifting NOAA's integrated maritime COP upstream toward **spill prevention and early anomaly interdiction** (Paths 1–5), hardening **restoration chain-of-custody** (Paths 6–7), and eliminating **proprietary lock-in and disconnected failure modes** inside the core stack (Paths 8–10). @tbl-future-paths summarizes all ten concrete paths alongside primary governance and failure risks.
+
+## Prevention and Early Anomaly Interdiction (Paths 1–5) {#sec-paths-prevention}
+
+1. **Automated Dark-Vessel and Chronic Slick Prevention Feed (Cerulean / GFW + NESDIS MPSR Native Fusion):** Rather than forcing watchstanders to check external NGO websites separately, expose standardized STAC and GeoJSON feeds from SkyTruth's Cerulean SAR slick-attribution pipeline [@SkyTruth_Cerulean] and GFW dark-vessel detections [@Paolo_2024] alongside NESDIS MPSR [@NOAA_Gulf_ERMA] inside restricted ERMA Watchstander layers with automated AIS correlation flags. Coast Guard Sectors and SSCs could catch chronic bilge dumping, dark ship-to-ship transfers, and suspect anchoring near subsea infrastructure before slicks make landfall.
+   - *Prerequisites & failure mode:* Standardized open STAC schemas and wind-speed/sea-state confidence gating; poorly calibrated SAR lookalikes can trigger severe operator alert fatigue.
+
+2. **Proactive Pipeline, Anchor-Drag, and Legacy Wreck Geofencing (`RULET 87` + Dynamic Kinematics):** Pair NOAA's `RULET 87` high-risk historic shipwreck database [@NOAA_RULET] and authoritative BOEM/BSEE offshore pipeline corridors with real-time AIS speed-over-ground and heading anomalies inside `prod-erma-api`. Early alerts around dragging anchors near submerged pipelines could help mitigate releases resembling Huntington Beach Pipeline `P00547` and `MPOG 11015` [@NOAA_Huntington_2021; @NOAA_MPOG_2023].
+   - *Prerequisites & failure mode:* Verified subsea pipeline geometries from BOEM/MarineCadastre paired with streaming kinematics checks; non-reporting dark vessels dragging anchors still require synchronized SAR fallback.
+
+3. **Two-Way Bridge Prevention via Simplified IHO `S-100` and VDES Broadcasts:** Evolve our 2007–2010 XML AIS Binary Message and IMO `SN.1/Circ.289` Area Notice work [@imo289; @McGillivary_2009] onto next-generation VHF Data Exchange System (`VDES`) and IHO `S-100` bridge broadcasts directly from ERMA to shipboard ECDIS displays. Doing so successfully requires enforcing strict engineering minimalism: in my May 2011 Chart of the Future update, I explicitly warned that excessive standard bloat would make `"the S-1xx standards ... WORSE than S-52 and S-57"` [@Schwehr_2011_COTF].
+   - *Prerequisites & failure mode:* Validated minimal `S-124` hazard profiles and USCG/NOAA VDES broadcast gateways; regulatory specification bloat or incompatible bridge ECDIS parsers remain the top adoption risk.
+
+4. **Real-Time Multi-Sensor AIS Quality Control and Spoofing Flagging Engine:** Embed deterministic kinematic and static-field validation directly into ERMA 5.5+'s table-copy ingestion tier [@NOAA_ERMA_55], catching invalid MMSIs, impossible turn rates, and transponder identity conflicts tied to the **up to 50 percent** error rates measured in prior AIS audits [@Harati2007; @Schwehr_2011_USHydro] and global dark-fleet gaps [@Paolo_2024].
+   - *Prerequisites & failure mode:* Open `libais`-compatible stream validator and per-track data-quality flags in ERMA's layer model; overly aggressive anomaly thresholds risk suppressing malformed beacons from genuine vessels in distress.
+
+5. **Pre-Incident Digital-Twin Readiness and Continuous ESI/GRS Simulation Drills:** Connect static Environmental Sensitivity Index shoreline polygons and Geographic Response Strategies directly to scheduled cloud runs of `PyGnome` worst-case discharge ensembles across high-risk corridors (Great Lakes straits, Mississippi Delta, Arctic shipping lanes) so command teams open pre-computed booming probability zones immediately.
+   - *Prerequisites & failure mode:* Cloud-automated `PyGnome`, `gridded`, and `nowCOAST` workflows paired with continuous ESI map refreshes to avoid the **>35-year staleness** OR&R worked to remediate in the 2021 St. Lawrence and St. Marys River updates [@NOAA_FY21_Acc; @NOAA_FY20_Acc]. Outdated shoreline polygons poison downstream automated booming priorities.
+
+## Restoration Fidelity and Community Co-Stewardship (Paths 6–7) {#sec-paths-restoration}
+
+6. **Bidirectional ERMA-to-DIVER Cryptographic Provenance for NRDA Auditing:** Bind immutable cryptographic chain-of-custody hashes from ERMA Photo Carousel uploads, SCAT field forms, and sediment sample logs across ERMA response maps and DIVER trustee archives [@NOAA_DIVER_2026].
+   - *Prerequisites & failure mode:* Unified `JSON-LD`/ERDDAP provenance schemas linking ERD tactical records and ARD restoration packages; shifting ecological baselines under coastal warming can still confound multi-decade restoration equivalency metrics [@NOAA_EVOS_Legacy; @NOAA_DIVER_2026].
+
+7. **Co-Produced Indigenous and Community Baseline Risk Governance:** Expand Arctic ERMA's Indigenous subsistence data and Tribal consultation approach [@NOAA_Arctic_ERMA] (alongside bibliographic scoping in @Merten_2014) across all eight regional portals with fine-grained tribal sovereignty access controls so sacred or subsistence sites shape protection booming without exposing restricted coordinates to public scraping.
+   - *Prerequisites & failure mode:* Formal co-stewardship agreements and row-level RBAC inside `prod-erma-api`; one-off initial consultation risks outliving active community stewardship unless paired with recurring update funding [@NOAA_Arctic_ERMA].
+
+## Open Governance, Offline Resilience, and Uncertainty Visualization (Paths 8–10) {#sec-paths-resilience}
+
+8. **Open-Core Publication Aligned with SHARE IT Act Governance (`PL 118-187`):** Separate non-sensitive ERMA Angular UI components, OpenLayers graticule tools, drawing schemas, and an open mobile SCAT capture client onto `NOAA-ORR-ERD` GitHub while keeping `arcgis_server_authentication`, credentials, and FOIA-exempt security configurations strictly protected under PL 118-187 Section 4 [@SHARE_IT_Act_2024; @NOAA_ERMA_57].
+   - *Prerequisites & failure mode:* Clean boundary refactoring aligned with Section 3 code-inventory metadata rules and Section 7 solicitation triggers; internal fork drift outpacing public GitHub mirrors (as documented in `adios_oil_database`; @NOAA_ORR_GitHub) would erode external contributions.
+
+9. **Cloud-Native Offline-First Standalone ERMA (`PMTiles` + `CRDT` Sync):** Rebuild Standalone ERMA [@NOAA_Standalone_2013] as an offline-capable browser Progressive Web App storing regional imagery as Cloud-Optimized GeoTIFFs (`COG`), vector overlays as `PMTiles`, and field edits via conflict-free replicated data types (`CRDTs`) for deterministic merge when ships reconnect via satellite links [@NOAA_Sandy_2012].
+   - *Prerequisites & failure mode:* Local browser storage sync client backed by PostGIS change-data-capture; concurrent conflicting polygon edits across partitioned command posts require deterministic conflict resolution rules.
+
+10. **Uncertainty-Aware Multi-Model Ensemble Display (`PyGnome` + `ADIOS` + `TAP`):** Surface trajectory particle spread, oil weathering uncertainty envelopes, and TAP strike probabilities natively inside ERMA dashboards alongside explicit cost-loss decision aids—eliminating legacy binary ingestion pain such as the 2010–2011 Navy BAG difficulty [@Schwehr_2011_COTF] and supporting senior FOSC trade-offs during the decisive first 24–36 hours [@NRT_SONS_2018_AAR; @NOAA_ORR_GitHub; @NOAA_3DNation_BCA].
+    - *Prerequisites & failure mode:* Standardized `WebGnomeAPI`, `gridded`, and `tap-viewer-api` uncertainty GeoJSON endpoints; dense probability plumes risk confusing Incident Command briefings without responder usability testing.
+
+| Path | Domain Focus | Core Technical Mechanism | Primary Implementation Risk |
+| :--- | :--- | :--- | :--- |
+| 1 | Prevention | Cerulean/GFW + MPSR STAC fusion | SAR wind-lookalike alert fatigue |
+| 2 | Prevention | `RULET 87` + pipeline AIS geofences | Dark vessels dragging anchors undetected |
+| 3 | Prevention | Minimal IHO `S-100` / `VDES` broadcasts | Standard bloat (`S-1xx` warning) |
+| 4 | Prevention | `libais` kinematic/static QA engine | False drops on damaged distress craft |
+| 5 | Prevention | `PyGnome` digital-twin readiness | Outdated >35-yr ESI shoreline maps |
+| 6 | Restoration | ERMA <-> DIVER provenance hashes | Shifting climate recovery baselines |
+| 7 | Co-Stewardship | Tiered Tribal/subsistence RBAC | Episodic unfunded consultations |
+| 8 | Governance | PL 118-187 modular open-core UI | Internal NOAA git mirror drift |
+| 9 | Resilience | PWA + `COG` + `PMTiles` + `CRDT` sync | Partitioned ICP polygon conflicts |
+| 10 | Response | Native `WebGnomeAPI` uncertainty layers | Watchstander chart visual overload |
+
+: Summary of ten recommended ERMA evolution paths prioritizing upstream spill prevention alongside restoration and response. {#tbl-future-paths .wide .wrap-first}

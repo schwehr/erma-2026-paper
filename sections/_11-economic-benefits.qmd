@@ -1,0 +1,32 @@
+# Economic Benefits Analysis and Value-of-Information Framing {#sec-economics}
+
+Estimating the economic return of an emergency common operational picture is notoriously easy to inflate and genuinely hard to measure cleanly. Isolated annual software engineering, AWS hosting, and operations budgets specifically attributable to ERMA inside OR&R appropriations were not found in sampled public OR&R, IAA, or accomplishment pages (`[Unverified/Non-Public]`, `C-038`). Rather than inventing an unsupported return-on-investment multiplier, this section establishes verifiable federal spatial-data Benefit-Cost Analysis (BCA) benchmarks, separates legal financial transfers from real economic welfare gains, and frames ERMA's cost-avoidance logic through a parameterized Value-of-Information (VoI) breakeven surface.
+
+## Federal Geospatial BCA Benchmarks and Oil-Spill Literature {#sec-econ-bca}
+
+<!-- claim:C-037 -->
+NOAA already possesses rigorous Benefit-Cost Analysis standards for maritime geospatial investments, published in Appendix K of the **3D Nation Elevation Requirements and Benefits Study** [@NOAA_3DNation_BCA]. Under its national baseline scenario, inland `QL0HD` Annual topography yields **$9.99 billion per year** in full-value benefits against **$3.35 billion per year** in cost (a full-value BCR of `2.98` and reduced-value BCR of `2.94`) [@NOAA_3DNation_BCA]. Directly relevant to coastal navigation and spill mapping, status-quo **Order 1a** nearshore hydrography updated on a **100-year cadence** yields **$163.8 million per year** in full-value benefits against **$70.4 million per year** in cost (**BCR `2.33` full / `1.48` reduced**), while uncrewed systems (`UxS`) force multipliers improve deeper Order 2 (`>100 m`) hydrographic BCRs across refresh cadences from **1.62 to 24.35** [@NOAA_3DNation_BCA]. Formal oil-spill response cost and prevention economics are also addressed in @Etkin_Neel_2001, @Etkin_2003, and @Etkin_2005 (all three cited strictly at verified CrossRef bibliographic metadata scope because full IOSC PDFs were gated).
+
+## Response Cost Scales, OSLTF Caps, and Settlement Transfers {#sec-econ-scales}
+
+Observed U.S. marine pollution costs demonstrate the order of magnitude at stake across ERMA's portfolio:
+- **Catastrophic response & damage scales:** By early 2011, BP estimated roughly **$16 billion** in direct DWH response expenditures [@BP2011], and the 2016 Deepwater Horizon Programmatic Damage Assessment and Restoration Plan (PDARP) finalized NRDA settlements totaling **up to $8.8 billion** [@NOAA_DWH_PDARP].
+- **Thirty-year DARRP recoveries:** Across more than 30 years through FY2023, NOAA's Damage Assessment, Remediation, and Restoration Program (DARRP) recovered **$10.7 billion** overall [@NOAA_FY23_ARD]—including **$22.3 million** for the Refugio Beach oil spill finalized on October 16, 2020 (falling in early FY2021 calendar and featured in OR&R's FY2020 Accomplishments report), more than **$130 million in FY2021**, **$114 million in FY2022**, and **$92.8 million in FY2023** [@NOAA_FY20_Acc; @NOAA_FY21_Acc; @NOAA_FY22_Acc; @NOAA_FY23_ARD], followed by **$18 million in FY2025** [@ORR_About_2026].
+- **Public fund liquidity constraints:** At the time of the 2018 SONS Executive Seminar, participants noted that out of an approximately **$6 billion** OSLTF balance, emergency response provisions allowed **$170 million immediately** plus **$100 million borrowable** following a report to Congress—meaning rapid tactical efficiency determines whether emergency cash bridges a large orphan or insolvent-RP incident before special Congressional legislation is needed [@NRT_SONS_2018_AAR].
+
+Two strict economic distinctions apply here. First, **NRDA settlements (`$10.7B`) are legal polluter-pays transfers for environmental restoration rather than net social welfare surpluses** produced by GIS software. ERMA's true economic contribution sits in **transaction-cost reduction and real resource savings**: shortening vessel/skimmer misallocation during the first 24–36 hours of an emergency, eliminating redundant GIS contractor map regeneration [@NOAA_Sandy_2012], preserving defensible chain-of-custody records in DIVER to lower litigation friction [@NOAA_DIVER_2026], and improving containment before oil reaches high-sensitivity wetlands. Second, no economic model can fit ERMA's net present value without knowing ERMA's isolated multi-year expenditure (`[Unverified/Non-Public]`).
+
+## Illustrative Value-of-Information Breakeven Surface {#sec-econ-voi}
+
+![**Illustrative** Value-of-Information (VoI) breakeven sensitivity surface ($V_{\text{annual}} = f_{\text{avoid}} \times C_{\text{addr}}$) across hypothetical ERMA O&M budgets ($1M–$25M/yr) and addressable annual response/coordination cost bases ($50M–$1,000M/yr). Right panel summarizes empirical financial context and the explicit non-public budget gap.](figures/fig-econ-breakeven.png){#fig-econ-breakeven fig-env="figure*" width="100%"}
+
+<!-- claim:C-038 -->
+To make those trade-offs concrete without fabricating missing NOAA accounting data, write the annual Value-of-Information breakeven threshold as:
+
+$$
+V_{\text{annual}} = N_{\text{inc}} \times f_{\text{avoid}} \times \bar{c}_{\text{addr}} = f_{\text{avoid}} \times C_{\text{addr}} \ge C_{\text{ERMA}}
+$$
+
+where $N_{\text{inc}}$ is annual activated spill and disaster responses (on the order of 130–200 OR&R responses per year across FY2020–FY2025; @ORR_About_2026), $C_{\text{addr}}$ is the total annual addressable operational response, vessel/aircraft tasking, SCAT field logistics, and evidentiary coordination cost base across those responses, $f_{\text{avoid}}$ is the fractional cost avoidance attributable to faster, unified COP coordination, and $C_{\text{ERMA}}$ is ERMA's hypothetical annual engineering and AWS cloud operating budget.
+
+As shown in @fig-econ-breakeven, if an average year across U.S. federal, state, and responsible-party marine response operations places **$500 million** in addressable tactical deployment and field-data logistics at stake, an ERMA platform budget in a hypothetical **$3M–$10M per year** band breaks even (`BCR = 1`) whenever unified situational awareness avoids **0.6 to 2.0 percent** of wasted vessel steaming, redundant survey flights, misrouted boom, or delayed containment. Across episodic billion-dollar spills, even smaller fractional avoidance clears plausible cloud software costs—though verifying exact agency ROI awaits public lifecycle budget disclosure alongside structured after-action timing metrics.

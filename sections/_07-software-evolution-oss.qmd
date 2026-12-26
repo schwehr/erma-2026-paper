@@ -13,15 +13,15 @@ Five months later, in **October 2019**, OR&R executed its largest architectural 
 ![(A) Live SPDX license and fork distribution across all 54 public repositories in `github.com/NOAA-ORR-ERD` (observed December 26, 2026). (B) Structural boundary separating OR&R's open scientific modeling stack and `schwehr/libais` from non-public ERMA web/API code and commercial Esri server coupling.](figures/fig-oss-ecosystem.png){#fig-oss-ecosystem fig-env="figure*" width="100%"}
 
 <!-- claim:C-026 -->
-To quantify how much of OR&R's software ecosystem is genuinely open source in 2026, I inventoried every public repository under `github.com/NOAA-ORR-ERD` on December 26, 2026 (`@NOAA_ORR_GitHub`, Figure `@fig-oss-ecosystem`). Across **54 public repositories**, **34 are original non-forks** and **20 are forks**; **9 repositories are archived**, **23 received pushes in 2026**, and **6 received pushes in December 2026**. Key active scientific packages include `PyGnome`, `gridded` (`CC0-1.0`), `WebGnomeAPI`, `WebGnomeClient`, `tap-viewer-api`, `PyNUCOS`, `libgoods`, `noaa-oil-data`, and `adios_oil_database`. Notably, the public `README.md` of `adios_oil_database` documents an important engineering workflow detail: primary development runs on an internal NOAA git repository synchronized outward to GitHub [@NOAA_ORR_GitHub].
+To quantify how much of OR&R's software ecosystem is genuinely open source in 2026, I inventoried every public repository under `github.com/NOAA-ORR-ERD` on December 26, 2026 [@NOAA_ORR_GitHub; see @fig-oss-ecosystem]. Across **54 public repositories**, **34 are original non-forks** and **20 are forks**; **9 repositories are archived**, **23 received pushes in 2026**, and **6 received pushes in December 2026**. Key active scientific packages include `PyGnome`, `gridded` (`CC0-1.0`), `WebGnomeAPI`, `WebGnomeClient`, `tap-viewer-api`, `PyNUCOS`, `libgoods`, `noaa-oil-data`, and `adios_oil_database`. As documented in its public `README.md`, `adios_oil_database` conducts primary development in an internal NOAA git repository synchronized outward to GitHub [@NOAA_ORR_GitHub].
 
-SPDX license metadata across the 54 public repositories reveals substantial administrative debt (`@fig-oss-ecosystem`A): **19 repositories report `None`**, **15 report `NOASSERTION`**, **7 carry `BSD-3-Clause`** (all 7 forks), **6 carry `CC0-1.0`** (all 6 originals), **6 carry `MIT`** (2 originals, 4 forks), and **1 carries `BSD-2-Clause`** (1 fork). Inspection of `PyGnome` illustrates how automated GitHub license detectors misread federal code: the API returns `NOASSERTION`, whereas `LICENSE.txt` inside the tree declares U.S. Government work in the public domain with a `CC0` link [@NOAA_ORR_GitHub].
+SPDX license metadata across the 54 public repositories reveals substantial administrative debt (@fig-oss-ecosystem, Panel A): **19 repositories report `None`**, **15 report `NOASSERTION`**, **7 carry `BSD-3-Clause`** (all 7 forks), **6 carry `CC0-1.0`** (all 6 originals), **6 carry `MIT`** (2 originals, 4 forks), and **1 carries `BSD-2-Clause`** (1 fork). Inspection of `PyGnome` illustrates how automated GitHub license detectors misread federal code: the API returns `NOASSERTION`, whereas `LICENSE.txt` inside the tree declares U.S. Government work in the public domain with a `CC0` link [@NOAA_ORR_GitHub].
 
 <!-- claim:C-027 -->
 Meanwhile, the AIS decoder created during Deepwater Horizon, `schwehr/libais`, remains active on GitHub through December 6, 2026 with **267 stars** [@libais]. Its repository `LICENSE` file carries Apache 2.0 terms with a 2010 copyright notice, differing from our April 2011 `ushydro.bib` metadata entry which listed `LGPLv3` [@libais; @Schwehr_2011_USHydro_src].
 
 ::: {.author-verify}
-`ushydro.bib` (`@Schwehr_2011_USHydro_src`, April 2011) cited `libais` under LGPLv3, whereas the live `schwehr/libais` GitHub repository carries an Apache 2.0 `LICENSE` file dated Copyright 2010 (`C-027`). Please verify whether `libais` was relicensed early in development or if the 2011 bibliography entry carried a legacy note before stating any historical reason.
+`ushydro.bib` (@Schwehr_2011_USHydro_src, April 2011) cited `libais` under LGPLv3, whereas the live `schwehr/libais` GitHub repository carries an Apache 2.0 `LICENSE` file dated Copyright 2010 (`C-027`). Please verify whether `libais` was relicensed early in development or if the 2011 bibliography entry carried a legacy note before stating any historical reason.
 :::
 
 <!-- claim:C-028 -->
@@ -42,7 +42,7 @@ Six concrete open-source gaps remain clear across the ecosystem:
 
 ## Integrated APIs vs. Sibling and Co-Deployed Tools {#sec-integrations}
 
-To keep architectural claims rigorous, Table @tbl-integrations distinguishes external platforms with documented live or automated ERMA push coupling from sibling OR&R and federal tools that operate alongside ERMA via file exports or separate browser workflows.
+To keep architectural claims rigorous, @tbl-integrations distinguishes external platforms with documented live or automated ERMA push coupling from sibling OR&R and federal tools that operate alongside ERMA via file exports or separate browser workflows.
 
 | Platform / Feed | Relationship to ERMA 2026 | Verified Mechanism | Primary Source |
 | :--- | :--- | :--- | :--- |

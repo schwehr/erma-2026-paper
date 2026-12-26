@@ -43,9 +43,9 @@ RULES: list[tuple[str, str, re.Pattern[str]]] = [
         "THROAT_CLEARING",
         "Announced importance / formulaic transition opener",
         re.compile(
-            r"(?:^|\.\s+)(?:It is worth noting that|The key insight is|What is new here is|"
-            r"It is important to remember|Crucially,|Notably,|Moreover,|Furthermore,|Consequently,|"
-            r"Nonetheless,|In summary,|In conclusion,|Taken together,)\b",
+            r"(?:^|\.\s+)(?:It is worth noting that\b|The key insight is\b|What is new here is\b|"
+            r"It is important to remember\b|(?:Crucially|Notably|Moreover|Furthermore|Consequently|"
+            r"Nonetheless|In summary|In conclusion|Taken together)(?:,|\b))",
             re.IGNORECASE | re.MULTILINE,
         ),
     ),

@@ -30,7 +30,24 @@ keywords: "AIS, Common Operational Picture, Deepwater Horizon, ERMA, NOAA OR&R, 
 
 {{< include sections/_08-operational-impact.qmd >}}
 
+{{< include sections/_09-collaborations.qmd >}}
+
+{{< include sections/_10-parallel-efforts.qmd >}}
+
+{{< include sections/_11-economic-benefits.qmd >}}
+
+{{< include sections/_12-future-ten-paths.qmd >}}
+
+{{< include sections/_13-conclusions.qmd >}}
+
 # References {.unnumbered}
 
 ::: {#refs}
 :::
+
+```{=latex}
+\clearpage
+\onecolumn
+```
+
+{{< include sections/_14-appendices.qmd >}}

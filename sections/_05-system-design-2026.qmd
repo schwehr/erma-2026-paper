@@ -1,6 +1,6 @@
 # System Design and Capabilities in 2026 {#sec-system-2026}
 
-Evaluating ERMA in 2026 requires separating three evidentiary layers that external readers often conflate: client behavior observable directly from public production portals, capabilities documented in official NOAA architecture diagrams and release notes, and internal backend infrastructure kept non-public for operational security. `@fig-arch-evolution` maps those exact boundaries side by side against the 2010 Deepwater Horizon baseline.
+Evaluating ERMA in 2026 requires separating three evidentiary layers that external readers often conflate: client behavior observable directly from public production portals, capabilities documented in official NOAA architecture diagrams and release notes, and internal backend infrastructure kept non-public for operational security. @fig-arch-evolution maps those exact boundaries side by side against the 2010 Deepwater Horizon baseline.
 
 ![Architectural shift from the coupled 2010 UNH Research Computing Center stack to the 2026 cloud-hosted SPA (`erma.noaa.gov`), with border styles separating live-observed client/API artifacts, NOAA-published documentation, and undisclosed internal backend components.](figures/fig-arch-evolution.png){#fig-arch-evolution fig-env="figure*" width="100%"}
 
