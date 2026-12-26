@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-12-26T10:05:53Z",
+  "figures": [
+    {
+      "figure": "figures/fig-timeline.png",
+      "script": "scripts/make_fig_timeline.py",
+      "inputs": [],
+      "sha256": "61d5052f230889e2e255aff393640868f447f8a83f27e7c13488f1318d4acc13",
+      "bytes": 492614,
+      "width_px": 4200,
+      "height_px": 1920,
+      "generated_at": "2026-12-26T10:05:53Z"
+    },
+    {
+      "figure": "figures/fig-arch-evolution.png",
+      "script": "scripts/make_fig_arch_evolution.py",
+      "inputs": [],
+      "sha256": "31271809330c06cb8a14d23272b4aaa565d0d34a6b82870106436425155cfc7d",
+      "bytes": 697181,
+      "width_px": 4080,
+      "height_px": 2100,
+      "generated_at": "2026-12-26T10:05:53Z"
+    },
+    {
+      "figure": "figures/fig-ais-evolution.png",
+      "script": "scripts/make_fig_ais_evolution.py",
+      "inputs": [
+        "data/venice_rx_dist_hist.dat"
+      ],
+      "sha256": "c4157b8a55f8c281a799ff6e83be6a71d51430473dcbafd786f8bf98626c5ec5",
+      "bytes": 530194,
+      "width_px": 3780,
+      "height_px": 1560,
+      "generated_at": "2026-12-26T10:06:07Z"
+    },
+    {
+      "figure": "figures/fig-oss-ecosystem.png",
+      "script": "scripts/make_fig_oss_ecosystem.py",
+      "inputs": [
+        "data/noaa_orr_erd_inventory.json"
+      ],
+      "sha256": "3635b1ab125b2e3801bd1002e9b2538fc13b144592cf9e5da61146e4eaf823af",
+      "bytes": 477345,
+      "width_px": 3540,
+      "height_px": 1470,
+      "generated_at": "2026-12-26T10:05:53Z"
+    },
+    {
+      "figure": "figures/fig-econ-breakeven.png",
+      "script": "scripts/make_fig_econ_breakeven.py",
+      "inputs": [],
+      "sha256": "1ae35b28639d025c12b42ed40dfaa059b3e993d05c4238564fa6710a0732d679",
+      "bytes": 701778,
+      "width_px": 3660,
+      "height_px": 1590,
+      "generated_at": "2026-12-26T10:05:53Z"
+    }
+  ]
+}

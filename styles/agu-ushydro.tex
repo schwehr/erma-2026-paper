@@ -46,7 +46,7 @@
 \sloppy
 \setlength{\emergencystretch}{2em}
 
-% Visible callout macro for [AUTHOR VERIFICATION REQUIRED] items
+% Visible callout macro and environment for [AUTHOR VERIFICATION REQUIRED] items
 \definecolor{VerifyBorder}{HTML}{B45309}
 \definecolor{VerifyBg}{HTML}{FFFBEB}
 \newcommand{\authorverify}[1]{%
@@ -57,4 +57,13 @@
     \end{minipage}%
   }
   \end{center}
+}
+\newsavebox{\verifybox}
+\newenvironment{authorverifybox}{%
+  \par\smallskip\noindent
+  \begin{lrbox}{\verifybox}\begin{minipage}{0.93\columnwidth}\small\textbf{[AUTHOR VERIFICATION REQUIRED]} %
+}{%
+  \end{minipage}\end{lrbox}%
+  \begin{center}\fcolorbox{VerifyBorder}{VerifyBg}{\usebox{\verifybox}}\end{center}%
+  \par\smallskip
 }
