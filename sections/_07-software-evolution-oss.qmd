@@ -1,0 +1,60 @@
+# Software Evolution, Open-Source Accounting, and Integrations {#sec-software-oss}
+
+Between 2007 and 2026, ERMA transitioned from a university-hosted open-source Mashup into a cloud-hosted federal portal combining public scientific modeling tools, private application services, and commercial geospatial server components [@Jacobi_2008; @ORR_ERMA_Tech; @Coady_2019_Upgrades; @NOAA_ERMA_57]. Auditing that split requires measuring OR&R's public code footprint directly rather than accepting outdated claims at face value.
+
+## Architectural Inflection Points (2010–2026) {#sec-sw-evolution}
+
+Following the May–July 2010 `libais` and GeoDjango stabilization in the Gulf [@Schwehr_2011_USHydro] and BSEE-funded **Standalone ERMA** development in 2013 [@NOAA_Standalone_2013], OR&R carried its legacy single-codebase web application through nearly twelve years of incremental patches [@Coady_2019_Upgrades]. As recently as **May 1, 2019**, OR&R's public technical information page still described ERMA purely as *"open-source software (PostgreSQL/PostGIS, MapServer, and OpenLayers)"* free of software licensing fees [@ORR_ERMA_Tech].
+
+Five months later, in **October 2019**, OR&R executed its largest architectural rewrite since PHRI: decoupling frontend UI code from backend server code, upgrading the API so trusted providers (`DIVER`, `ResponseLink`, and `NESDIS`) could push updates automatically, launching customizable interactive **Dashboards** built with the NOAA Marine Debris Program, and adding transient browser uploads for Excel (`XLSX`), `CSV`, `GPX`, `KML`, and shapefiles [@Coady_2019_Upgrades; @NOAA_FY20_Acc]. From 2020 through November 2026, that decoupled boundary supported migration into FISMA AWS hosting [@ERMA_Guide_v51], Angular `21.2.5` upgrades [@ERMA_Live_SPA], ERMA 5.5 table-copy external ingestion [@NOAA_ERMA_55], ERMA 5.6 administrative drawing profiles [@NOAA_ERMA_56], and ERMA 5.7 URL-embedded state and Esri-backed mobile photo integration [@NOAA_ERMA_57].
+
+## Empirical Audit of the `NOAA-ORR-ERD` Open-Source Portfolio {#sec-oss-audit}
+
+![(A) Live SPDX license and fork distribution across all 54 public repositories in `github.com/NOAA-ORR-ERD` (observed December 26, 2026). (B) Structural boundary separating OR&R's open scientific modeling stack and `schwehr/libais` from non-public ERMA web/API code and commercial Esri server coupling.](figures/fig-oss-ecosystem.png){#fig-oss-ecosystem fig-env="figure*" width="100%"}
+
+<!-- claim:C-026 -->
+To quantify how much of OR&R's software ecosystem is genuinely open source in 2026, I inventoried every public repository under `github.com/NOAA-ORR-ERD` on December 26, 2026 (`@NOAA_ORR_GitHub`, Figure `@fig-oss-ecosystem`). Across **54 public repositories**, **34 are original non-forks** and **20 are forks**; **9 repositories are archived**, **23 received pushes in 2026**, and **6 received pushes in December 2026**. Key active scientific packages include `PyGnome`, `gridded` (`CC0-1.0`), `WebGnomeAPI`, `WebGnomeClient`, `tap-viewer-api`, `PyNUCOS`, `libgoods`, `noaa-oil-data`, and `adios_oil_database`. Notably, the public `README.md` of `adios_oil_database` documents an important engineering workflow detail: primary development runs on an internal NOAA git repository synchronized outward to GitHub [@NOAA_ORR_GitHub].
+
+SPDX license metadata across the 54 public repositories reveals substantial administrative debt (`@fig-oss-ecosystem`A): **19 repositories report `None`**, **15 report `NOASSERTION`**, **7 carry `BSD-3-Clause`** (all 7 forks), **6 carry `CC0-1.0`** (all 6 originals), **6 carry `MIT`** (2 originals, 4 forks), and **1 carries `BSD-2-Clause`** (1 fork). Inspection of `PyGnome` illustrates how automated GitHub license detectors misread federal code: the API returns `NOASSERTION`, whereas `LICENSE.txt` inside the tree declares U.S. Government work in the public domain with a `CC0` link [@NOAA_ORR_GitHub].
+
+<!-- claim:C-027 -->
+Meanwhile, the AIS decoder created during Deepwater Horizon, `schwehr/libais`, remains active on GitHub through December 6, 2026 with **267 stars** [@libais]. Its repository `LICENSE` file carries Apache 2.0 terms with a 2010 copyright notice, differing from our April 2011 `ushydro.bib` metadata entry which listed `LGPLv3` [@libais; @Schwehr_2011_USHydro_src].
+
+::: {.author-verify}
+`ushydro.bib` (`@Schwehr_2011_USHydro_src`, April 2011) cited `libais` under LGPLv3, whereas the live `schwehr/libais` GitHub repository carries an Apache 2.0 `LICENSE` file dated Copyright 2010 (`C-027`). Please verify whether `libais` was relicensed early in development or if the 2011 bibliography entry carried a legacy note before stating any historical reason.
+:::
+
+<!-- claim:C-028 -->
+Against those 54 public modeling repositories, **zero repositories** contain ERMA's production Angular frontend or `prod-erma-api` backend [@ERMA_Live_SPA; @NOAA_ORR_GitHub]. Equally important, the May 2019 assertion that ERMA avoids proprietary GIS software licensing no longer describes the full operational stack. Live production JavaScript exposes `arcgis_server_authentication` hooks [@ERMA_Live_SPA], and NOAA's November 2026 ERMA 5.7 announcement explicitly states that the new standalone Photo Carousel is *"Powered by the OR&R Esri server"* and pairs directly with Esri Survey123, QuickCapture, and Field Maps [@NOAA_ERMA_57].
+
+## Open-Source Gaps and SHARE IT Act Governance {#sec-oss-gaps}
+
+<!-- claim:C-029 -->
+Congress enacted the **SHARE IT Act** (Public Law 118-187) on December 23, 2024 [@SHARE_IT_Act_2024]. Careful statutory reading avoids a common misconception: PL 118-187 does **not** unconditionally require agencies to publish ERMA's full source code onto public GitHub. Section 3(a) directs agencies within 210 days to store custom-developed source code and related artifacts in **public or private** government-accessible repositories while publishing code inventory metadata under Section 3(c) [@SHARE_IT_Act_2024]. Section 4 preserves automatic exemptions for classified, national-security, and FOIA-exempt code plus discretionary exemptions covering export controls, Sensitive Security Information, and individual privacy [@SHARE_IT_Act_2024]. Section 7 applies those rules prospectively to employee code developed or revised at least 180 days post-enactment (Section 7(1)) and to contracts awarded under solicitations issued at least 180 days post-enactment (Section 7(2)) [@SHARE_IT_Act_2024]. Opening non-sensitive ERMA frontend UI components and schemas is therefore a pragmatic resilience policy rather than an automatic statutory command.
+
+Six concrete open-source gaps remain clear across the ecosystem:
+1. **Non-sensitive ERMA UI and schema modularity:** Separating unclassified OpenLayers UI widgets, graticule calculators, drawing profile schemas, and `prod-erma-api` OpenAPI specifications from authentication and sensitive ACP feeds so academic and state partners can audit and contribute patches safely [@ERMA_Live_SPA; @SHARE_IT_Act_2024].
+2. **SPDX metadata normalization:** Cleaning the `34` repositories currently tagged `None` or `NOASSERTION` across `NOAA-ORR-ERD` so federal inventory crawlers parse government public-domain and permissive licenses accurately [@NOAA_ORR_GitHub; @SHARE_IT_Act_2024].
+3. **Open field-capture alternative to Esri mobile lock-in:** Providing an open-source mobile SCAT/overflight capture package alongside Survey123 and QuickCapture so unfunded local municipalities and tribal monitors do not hit named-user licensing walls during surges [@NOAA_ERMA_57].
+4. **Open IHO S-100 and VDES decoders:** Extending `libais`-era VHF decoding toward VDES and simplified S-100 hazard messaging to complete the bridge-broadcast loop envisioned in 2010 [@Schwehr_2010_OCS; @imo289].
+5. **Deterministic AIS kinematic and MMSI QA filters:** Shipping open anomaly-flagging filters for corrupted static metadata and impossible trajectories rather than passing raw vendor feeds into map layers [@Harati2007; @Paolo_2024].
+6. **Offline-first vector tiles and conflict-free synchronization:** Modernizing Standalone ERMA on Cloud-Optimized GeoTIFFs, PMTiles, and CRDT delta synchronization for intermittent satellite links [@NOAA_Standalone_2013].
+
+## Integrated APIs vs. Sibling and Co-Deployed Tools {#sec-integrations}
+
+To keep architectural claims rigorous, Table @tbl-integrations distinguishes external platforms with documented live or automated ERMA push coupling from sibling OR&R and federal tools that operate alongside ERMA via file exports or separate browser workflows.
+
+| Platform / Feed | Relationship to ERMA 2026 | Verified Mechanism | Primary Source |
+| :--- | :--- | :--- | :--- |
+| NOAA DIVER | Direct trusted API push | Automated environmental/NRDA updates + UAS rasters | @Coady_2019_Upgrades; @NOAA_FY23_ARD |
+| NOAA ResponseLink | Direct trusted API push | Automated OR&R emergency response sync | @Coady_2019_Upgrades |
+| NESDIS SAB (`MPSR`) | Direct trusted API push | Satellite oil-slick reports into Gulf ERMA | @Coady_2019_Upgrades; @NOAA_Gulf_ERMA |
+| NWS & `nowCOAST` | Live weather/marine feeds | Spot forecasts + ERMA 5.5 table-copy refresh | @NOAA_ERMA_55; @Schwehr_2010_OCS |
+| OR&R Esri Server & Mobile | Integrated field service | Auth (`arcgis_server_authentication`), Survey123/QuickCapture carousel | @ERMA_Live_SPA; @NOAA_ERMA_57 |
+| GNOME / WebGNOME / ADIOS | Sibling OR&R models | Forecast oil trajectory/weathering products uploaded to COP | @NOAA_Argo_Tools; @NOAA_ORR_GitHub |
+| NOAA RULET | Sibling wreck database | Priority potentially polluting wrecks outside `prod-erma-api` | @NOAA_RULET |
+| FEMA/USCG WebEOC | Co-deployed ICS logbook | ESF #15 external affairs alongside ERMA COP in SONS 2018 | @NRT_SONS_2018_AAR |
+| EPA-ERT VIPER | Co-deployed sensor system | Air/chemical wireless telemetry (KML/CAP/SQL) | @EPA_VIPER_ERT |
+| MarineCadastre.gov | Co-deployed planning atlas | 300+ BOEM/NOAA planning layers + AccessAIS | @BOEM_MarineCadastre |
+
+: Verified ERMA API integrations versus sibling OR&R and parallel federal systems. {#tbl-integrations .wide .wrap-first}

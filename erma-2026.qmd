@@ -5,7 +5,7 @@ author:
   - name: Kurt Schwehr
     affiliation: Independent Researcher (formerly University of New Hampshire, Center for Coastal and Ocean Mapping / Joint Hydrographic Center; 2026 affiliation subject to author verification)
 abstract: |
-  Emergency marine response depends on moving verified observations into command decisions faster than oil spreads on water. This retrospective examines the fifty-year institutional arc from the December 1976 *Argo Merchant* tanker grounding on Nantucket Shoals—which catalyzed NOAA's Spilled Oil Research team, Hazardous Material Response Division, and later Office of Response and Restoration (OR&R)—through the University of New Hampshire Portsmouth Harbor Response Initiative (PHRI, 2006–2007) and the 2010 *Deepwater Horizon* blowout, to the 2026 cloud-hosted Environmental Response Management Application (ERMA®). Grounded directly in my September 2010 UNH Center for Coastal and Ocean Mapping seminar, my April 2011 U.S. Hydrographic Conference technical paper, NOAA release notes through ERMA 5.7 (November 2026), live client-bundle inspection, U.S. Coast Guard doctrine, and an inventory of 54 public `NOAA-ORR-ERD` GitHub repositories, the study audits how ERMA matured across eight regional portals on Amazon Web Services with decoupled Angular `21.2.5`, OpenLayers, REST/WebSocket APIs, and `libais`-descended vessel tracking. Across Hurricanes Sandy and Ian, Refugio, *Golden Ray*, Huntington Beach, the 2023 Maui wildfires, and 2026 exercises, ERMA eliminated several 2010 single-site bottlenecks while retaining proprietary Esri server dependencies, non-public core web code, and unintegrated global dark-vessel satellite feeds. Pairing formal Value-of-Information economic framing with ten concrete evolution paths—weighted heavily toward prevention alongside damage assessment—outlines how open data standards, SHARE IT Act governance, automated AIS/SAR attribution, and offline-first architectures can close remaining response and prevention gaps.
+  Emergency marine response depends on moving verified observations into command decisions faster than oil spreads on water. This retrospective examines the fifty-year institutional arc from the December 1976 *Argo Merchant* tanker grounding on Nantucket Shoals, which helped drive creation of NOAA's Spilled Oil Research team, Hazardous Material Response Division, and later Office of Response and Restoration (OR&R), through the University of New Hampshire Portsmouth Harbor Response Initiative (PHRI, 2006–2007) and the 2010 *Deepwater Horizon* blowout, to the 2026 cloud-hosted Environmental Response Management Application (ERMA®). Grounded directly in my September 2010 UNH Center for Coastal and Ocean Mapping seminar, my April 2011 U.S. Hydrographic Conference technical paper, NOAA release notes through ERMA 5.7 (November 2026), live client-bundle inspection, U.S. Coast Guard doctrine, and an inventory of 54 public `NOAA-ORR-ERD` GitHub repositories, the study audits how ERMA matured across eight regional portals on Amazon Web Services with decoupled Angular `21.2.5`, OpenLayers, REST/WebSocket APIs, and `libais`-descended vessel tracking. Across Hurricanes Sandy and Ian, Refugio, *Golden Ray*, Huntington Beach, the 2023 Maui wildfires, and 2026 exercises, ERMA eliminated several 2010 single-site bottlenecks while retaining proprietary Esri server dependencies, non-public core web code, and unintegrated global dark-vessel satellite feeds. Pairing formal Value-of-Information economic framing with ten concrete evolution paths, weighted toward spill prevention alongside damage assessment, outlines how open data standards, SHARE IT Act governance, automated AIS/SAR attribution, and offline-first architectures can close remaining response and prevention gaps.
 keywords: "AIS, Common Operational Picture, Deepwater Horizon, ERMA, NOAA OR&R, Oil Spill Prevention, Open Source, SONS"
 ---
 
@@ -21,6 +21,14 @@ keywords: "AIS, Common Operational Picture, Deepwater Horizon, ERMA, NOAA OR&R, 
 {{< include sections/_03-phri-to-erma.qmd >}}
 
 {{< include sections/_04-dwh-turning-point.qmd >}}
+
+{{< include sections/_05-system-design-2026.qmd >}}
+
+{{< include sections/_06-training-and-sons.qmd >}}
+
+{{< include sections/_07-software-evolution-oss.qmd >}}
+
+{{< include sections/_08-operational-impact.qmd >}}
 
 # References {.unnumbered}
 
