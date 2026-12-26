@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:04:11Z",
+  "generated_at": "2026-12-26T15:33:41Z",
   "total_sources": 104,
   "fulltext_verified": 82,
   "metadata_or_secondary": 21,
@@ -1219,14 +1219,14 @@
     {
       "source_id": "M020",
       "citekey": "BP2011",
-      "url": "https://vislab-ccom.unh.edu/~schwehr/papers/2011-schwehr-ushydro-dwh.pdf",
-      "retrieved_at": "2026-12-26T09:05:26Z",
-      "sha256": "8c997932edfe45a372e3271e61f4fc762ac8dbecfecb3a5dc16c87542f577978",
-      "bytes": 2017278,
+      "url": "https://web.archive.org/web/20110404221651/http://www.bp.com/liveassets/bp_internet/globalbp/STAGING/global_assets/e_s_assets/e_s_assets_2010/downloads_pdfs/bp_sustainability_review_2010.pdf",
+      "retrieved_at": "2026-12-26T15:33:41Z",
+      "sha256": "6196b10e13977c76c96aa6e6bba2f2f6fe42ef4ae74d749d236285e7ca9ef25a",
+      "bytes": 5510851,
       "evidence_tier": "[Cited-Via-Primary]",
       "status": "cited_via_primary",
-      "local_scratch_file": "2011-schwehr-ushydro-dwh.pdf",
-      "notes": "BP 2010 $16B cost estimate cited in Schwehr 2011 ushydro.tex:105-107"
+      "local_scratch_file": "bp_sustainability_review_2010.pdf",
+      "notes": "BP 2010 $16B cost estimate cited in Schwehr 2011 ushydro.tex:105-107; original liveassets PDF archived via Wayback Machine (Apr 4, 2011 capture)"
     },
     {
       "source_id": "M021",
