@@ -79,11 +79,12 @@ def strip_non_prose(text: str) -> str:
             text = abstract_text + "\n" + parts[2]
     # Remove URLs, inline code spans, author middle initials (e.g. E. I.), and exact UI labels in quotes
     text = re.sub(r"https?://\S+", "", text)
+    text = re.sub(r"\[[^\]\n]*@[A-Za-z0-9_:-]+[^\]\n]*\]", "", text)
     text = re.sub(r"`[^`\n]+`", "", text)
     text = re.sub(r"\b[A-Z]\.\s*", "", text)
     text = (
-        text.replace('"My Location"', "")
-        .replace('"My Timeline of Global Fishing Watch"', "")
+        text.replace("My Location", "")
+        .replace("My Timeline of Global Fishing Watch", "")
         .replace("Find Me Spot", "")
     )
     return text

@@ -5,6 +5,7 @@ project:
 
 bibliography: references.bib
 cite-method: citeproc
+link-citations: true
 csl: styles/agu.csl
 filters:
   - filters/twocolumn-tables.lua

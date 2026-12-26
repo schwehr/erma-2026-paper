@@ -6,12 +6,12 @@ Every item below marks an author-specific detail, memory check, affiliation/conf
 
 | ID | Manuscript Location | Claim / Ref | Verification Needed from Kurt Schwehr |
 | :--- | :--- | :--- | :--- |
-| `AV-01` | YAML frontmatter (`erma-2026.qmd`) & Section 13 | Author Block / `C-040` | Confirm exact 2026 affiliation and correspondence details to replace the pending placeholder (note formerly UNH CCOM/JHC; joined Google in 2012). |
+| `AV-01` | YAML frontmatter (`erma-2026.qmd`) & Section 13 | Author Block / `C-040` | Dual affiliation updated per author review to `University of New Hampshire, Center for Coastal and Ocean Mapping / Joint Hydrographic Center (UNH CCOM/JHC) and Google`; confirm preferred correspondence address before publication. |
 | `AV-02` | Section 3.1 (`sections/_03-phri-to-erma.qmd`) | `C-005` | Confirm personal context connecting Nov 2006 Danvers, Nov 2007 *Cosco Busan* Google Earth/MISLE request, and Feb 2008 Boston LNG event beyond the archived 2010–2011 slide decks. |
 | `AV-03` | Section 3.4 (`sections/_03-phri-to-erma.qmd`) | `C-008` | Confirm whether any unrecorded UNH Research Computing Center (RCC) host specifications from 2008–2009 should be specified or left intentionally general. |
 | `AV-04` | Section 4.1 (`sections/_04-dwh-turning-point.qmd`) | `C-009`, `C-010` | Confirm whether additional firsthand context around the June 10, 2010 NOAA WOC `GeoPlatform` clone or Admiral Allen's June 11–14 responder-AIS display mandate should be added or kept strictly at `ushydro.tex` / `CCOM_2010_Report` scope. |
 | `AV-05` | Section 7.2 (`sections/_07-software-evolution-oss.qmd`) | `C-027` | Verify the `schwehr/libais` license history (`ushydro.bib` listed `LGPLv3` in April 2011 vs. `Apache 2.0` Copyright 2010 in the live GitHub `LICENSE` file). |
-| `AV-06` | Section 10.2 (`sections/_10-parallel-efforts.qmd`) | `C-040`, `@Schwehr_2017_GFW` | Verify phrasing for your January 2012 transition to Google and the September 2016 `DRAFT` slide deck on early Global Fishing Watch partner engineering. |
+| `AV-06` | Section 10.2 (`sections/_10-parallel-efforts.qmd`) | `C-040`, `@Schwehr_2017_GFW` | Verify phrasing for the January 2012 transition to Google and the September 2016 `DRAFT` slide deck on early Global Fishing Watch partner engineering, plus any 2026 conflict-of-interest disclosure. |
 | `AV-07` | Section 13.1 (`sections/_13-conclusions.qmd`) | `C-040`, `@Schwehr_2011_USHydro` | Review historical funding disclosure parity (approximately $65,000 BP 2004–2006 Ph.D. support with no BP/Transocean/NOAA OR&R funding used for `noaadata`/`libais`/DWH response; UNH NOAA grant `NA05NOS4001153`; OCS/Cornell Gateway-Neptune LNG/NASA JPL disclosures from Sept 2010 CCOM slides; USCG cooperation) and supply any 2026 conflict-of-interest or advisory disclosures. |
 
 ## 2. Explicit Non-Public Agency Gaps (Verified Intentionally Unclaimed)
