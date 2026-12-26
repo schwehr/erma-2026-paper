@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-26T10:31:33Z",
+  "generated_at": "2026-12-26T11:10:25Z",
   "figures": [
     {
       "figure": "figures/fig-timeline.png",
       "script": "scripts/make_fig_timeline.py",
       "inputs": [],
-      "sha256": "94237117c26ea9926a61b036448f008a40789454f01f4d4795fa5ed5f7abc7a9",
-      "bytes": 491455,
+      "sha256": "5b99965036284d4bca8e2ae04d2a43dab003a85a2ffbed1ebd35778172e3196f",
+      "bytes": 491789,
       "width_px": 4200,
       "height_px": 1920,
-      "generated_at": "2026-12-26T10:31:33Z"
+      "generated_at": "2026-12-26T11:10:25Z"
     },
     {
       "figure": "figures/fig-arch-evolution.png",
       "script": "scripts/make_fig_arch_evolution.py",
       "inputs": [],
-      "sha256": "69ee7acc95d018444e4b588de4d1855646e25e545b78b86a36d7457266e9f550",
-      "bytes": 698179,
+      "sha256": "ff7727b77c19b8848ce364e137d7faa6b53baa90d3d0edc0e1f2d4b2e41d2af1",
+      "bytes": 691336,
       "width_px": 4080,
       "height_px": 2100,
-      "generated_at": "2026-12-26T10:31:33Z"
+      "generated_at": "2026-12-26T11:10:25Z"
     },
     {
       "figure": "figures/fig-ais-evolution.png",
@@ -27,11 +27,11 @@
       "inputs": [
         "data/venice_rx_dist_hist.dat"
       ],
-      "sha256": "e9acc5440e6301f909b9755fd351e7977eada11b00b081b8e643b1763b8d3ecc",
-      "bytes": 528710,
+      "sha256": "e19f9d1d3a3e36900f5d5de76b2d3c2b9f0855d53ee116d3e89775f9ec929d42",
+      "bytes": 535323,
       "width_px": 3780,
       "height_px": 1560,
-      "generated_at": "2026-12-26T10:31:33Z"
+      "generated_at": "2026-12-26T11:10:25Z"
     },
     {
       "figure": "figures/fig-oss-ecosystem.png",
@@ -39,21 +39,21 @@
       "inputs": [
         "data/noaa_orr_erd_inventory.json"
       ],
-      "sha256": "3635b1ab125b2e3801bd1002e9b2538fc13b144592cf9e5da61146e4eaf823af",
-      "bytes": 477345,
+      "sha256": "9968cfc09ab25bcf34a6beeb7138e936d879bf3a2f8424c792ec73b5f79d3a0a",
+      "bytes": 475667,
       "width_px": 3540,
       "height_px": 1470,
-      "generated_at": "2026-12-26T10:31:33Z"
+      "generated_at": "2026-12-26T11:10:25Z"
     },
     {
       "figure": "figures/fig-econ-breakeven.png",
       "script": "scripts/make_fig_econ_breakeven.py",
       "inputs": [],
-      "sha256": "1ae35b28639d025c12b42ed40dfaa059b3e993d05c4238564fa6710a0732d679",
-      "bytes": 701778,
+      "sha256": "7458e98c4507c6669300a0df487210ce9e0fba87decd472cc7ab2f9f00da7461",
+      "bytes": 712629,
       "width_px": 3660,
       "height_px": 1590,
-      "generated_at": "2026-12-26T10:31:33Z"
+      "generated_at": "2026-12-26T11:10:25Z"
     }
   ]
 }

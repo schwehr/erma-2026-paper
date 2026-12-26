@@ -45,28 +45,28 @@ def main() -> None:
     ax1.grid(axis="y", ls=":", color="#CBD5E1", zorder=1)
 
     ax1.annotate(
-        "5 km: 176,910 pkts\n(nearshore hub traffic)",
-        xy=(5, 176910), xytext=(55, 225000),
+        "0–10 km bin (5 km):\n176,910 pkts",
+        xy=(5, 176910), xytext=(48, 228000),
         arrowprops=dict(arrowstyle="->", color="#0F172A", lw=1.0),
         fontsize=7.8, fontweight="bold", color="#0F172A",
     )
     ax1.annotate(
         "85 km: 95,352 pkts",
-        xy=(85, 95352), xytext=(115, 120000),
+        xy=(85, 95352), xytext=(112, 118000),
         arrowprops=dict(arrowstyle="->", color="#0F172A", lw=1.0),
         fontsize=7.7, color="#0F172A",
     )
-    # Place inside clean white callout box in open air above bars so zero overlap
+    # Place both >200 km callouts cleanly right of 200 km with zero crossing arrows
     ax1.annotate(
         "195 -> 225 km drop:\n8,658 -> 1,941 pkts",
-        xy=(225, 1941), xytext=(222, 13000),
+        xy=(225, 1941), xytext=(222, 16000),
         arrowprops=dict(arrowstyle="->", color="#D55E00", lw=1.2),
         fontsize=7.6, fontweight="bold", color="#9A3412",
         bbox=dict(boxstyle="round,pad=0.25", facecolor="white", edgecolor="#D55E00", lw=0.9),
     )
     ax1.annotate(
         "275 km bump: 5,294 pkts\n(physical cause unstated\nin Schwehr 2011)",
-        xy=(275, 5294), xytext=(305, 52000),
+        xy=(275, 5294), xytext=(330, 68000),
         arrowprops=dict(arrowstyle="->", color="#0F172A", lw=1.0),
         fontsize=7.6, color="#0F172A",
         bbox=dict(boxstyle="round,pad=0.25", facecolor="white", edgecolor="#94A3B8", lw=0.9),
@@ -81,12 +81,12 @@ def main() -> None:
     ax2.axis("off")
     ax2.set_xlim(0, 1)
     ax2.set_ylim(0, 1)
-    ax2.set_title("B. 2010 Single-Site VHF AIS vs. 2026 Multi-Modal Layers",
+    ax2.set_title("B. 2010 Offshore NAIS Horizon vs. 2026 Multi-Modal Ecosystem",
                   fontsize=10.2, fontweight="bold", color="#0F172A", pad=8)
 
     tiers = [
-        (0.75, 0.21, "#EFF6FF", "#0072B2", "1. Authorized Incident COP Feeds Inside ERMA (2026)",
-         "• USCG NAIS terrestrial & satellite AIS (vessel identity/tracks)\n"
+        (0.75, 0.21, "#EFF6FF", "#0072B2", "1. Documented Sensing Capabilities & Feeds in ERMA (2026)",
+         "• USCG NAIS ship search (Guide v5.1; decoder & S-AIS mix unverified)\n"
          "• NESDIS Marine Pollution Surveillance Reports (MPSR)\n"
          "• Mobile SCAT/overflights via Esri Survey123, QuickCapture, & UAS/DIVER"),
         (0.50, 0.21, "#ECFDF5", "#009E73", "2. Parallel External Open Detection & Dark-Fleet Analytics",
@@ -94,9 +94,9 @@ def main() -> None:
          "• Global Fishing Watch: SAR + optical + AIS ML (dark vessels, offshore rigs)\n"
          "• EMSA CleanSeaNet (EU/EFTA); distinct from native ERMA API coupling"),
         (0.25, 0.21, "#FFF7ED", "#D55E00", "3. 2010 Baseline Sensing Limits (DWH Incident)",
-         "• Single nearshore Venice VHF site missed offshore gaps up to 16 h\n"
-         "• Manual SQL / PDF vessel lookup & Find Me Spot; Good phones excluded\n"
-         "• No automated SAR+AIS dark-vessel / slick attribution inside 2010 ERMA"),
+         "• Offshore ships >200 km from shore NAIS receivers saw gaps up to 16 h\n"
+         "• Manual SQL / PDF lookup & Find Me Spot; Good phones excluded; 24 h stale\n"
+         "• Automated SAR+AIS attribution not documented in 2010–2011 DWH sources"),
         (0.03, 0.18, "#F8FAFC", "#475569", "4. Unfinished Protocol & Prevention Integration Gap",
          "• Cross-agency STAC/GeoJSON exchange between Cerulean/GFW & ERMA unverified\n"
          "• Automated kinematic/MMSI quality filtering & S-100/VDES remain open tasks"),

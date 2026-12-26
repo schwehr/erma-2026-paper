@@ -30,7 +30,7 @@ def main() -> None:
     # Alternating stem tiers (+1.0 / +2.15 above, -1.0 / -2.15 below) eliminate horizontal box overlap
     milestones = [
         (0.7, +1, 1.05, "catalyst", "Dec 1976", "Argo Merchant spill\n(7.7M gal; SOR liaison)"),
-        (1.6, -1, 1.05, "tech", "1979", "OSSM model & ESI\nmaps (IXTOC I)"),
+        (1.6, -1, 1.05, "tech", "1979", "OSSM model & ESI\nmaps (post-Ixtoc 1)"),
         (2.6, +1, 2.05, "catalyst", "Mar 1989 / 1990", "Exxon Valdez & OPA 90\n(SONS, OSLTF, NRDA)"),
         (3.5, -1, 2.05, "institution", "1999", "NOAA OR&R formed;\nGNOME trajectory suite"),
         (4.6, +1, 1.05, "institution", "2006–2007", "PHRI UNH workshop &\nPortsmouth demo"),
@@ -40,8 +40,8 @@ def main() -> None:
         (8.8, +1, 1.05, "institution", "2012–2013", "Sandy Photologger & BSEE\nStandalone ERMA"),
         (9.8, -1, 1.05, "institution", "2018", "USCG ALCOAST 120/18\n& SONS Exec Seminar"),
         (10.8, +1, 2.05, "modern", "Oct 2019", "Decoupled UI/API rewrite;\nDIVER/NESDIS & Dashboards"),
-        (11.8, -1, 2.05, "modern", "2024", "USCG–NOAA IAA (Feb 15)\n& SHARE IT Act (PL 118-187)"),
-        (12.8, +1, 1.05, "modern", "2025–2026", "AWS Angular 21.2.5 SPA:\nERMA 5.5, 5.6 & 5.7"),
+        (11.8, -1, 2.05, "modern", "2023–2024", "AWS Guide v5.1, USCG IAA\n& SHARE IT Act (PL 118-187)"),
+        (12.8, +1, 1.05, "modern", "2025–2026", "Angular 21.2.5 SPA:\nERMA 5.5, 5.6 & 5.7"),
     ]
 
     ax.axvspan(0.0, 4.05, color="#F1F5F9", alpha=0.85, zorder=0)
@@ -103,7 +103,7 @@ def main() -> None:
     )
 
     ax.set_title(
-        "Fifty Years from Argo Merchant (1976) to Cloud-Native ERMA 5.7 (2026)",
+        "Fifty Years from Argo Merchant (1976) to Cloud-Hosted ERMA 5.7 (2026)",
         fontsize=12.4,
         fontweight="bold",
         color="#0F172A",

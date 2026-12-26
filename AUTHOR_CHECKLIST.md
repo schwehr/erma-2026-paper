@@ -6,7 +6,7 @@ Every item below marks an author-specific detail, memory check, affiliation/conf
 
 | ID | Manuscript Location | Claim / Ref | Verification Needed from Kurt Schwehr |
 | :--- | :--- | :--- | :--- |
-| `AV-01` | YAML frontmatter (`erma-2026.qmd`) & Section 13 | Author Block / `C-040` | Confirm exact 2026 title, institutional affiliation, and correspondence details for publication. |
+| `AV-01` | YAML frontmatter (`erma-2026.qmd`) & Section 13 | Author Block / `C-040` | Confirm exact 2026 affiliation and correspondence details to replace the pending placeholder (note formerly UNH CCOM/JHC; joined Google in 2012). |
 | `AV-02` | Section 3.1 (`sections/_03-phri-to-erma.qmd`) | `C-005` | Confirm personal context connecting Nov 2006 Danvers, Nov 2007 *Cosco Busan* Google Earth/MISLE request, and Feb 2008 Boston LNG event beyond the archived 2010–2011 slide decks. |
 | `AV-03` | Section 3.4 (`sections/_03-phri-to-erma.qmd`) | `C-008` | Confirm whether any unrecorded UNH Research Computing Center (RCC) host specifications from 2008–2009 should be specified or left intentionally general. |
 | `AV-04` | Section 4.1 (`sections/_04-dwh-turning-point.qmd`) | `C-009`, `C-010` | Confirm whether additional firsthand context around the June 10, 2010 NOAA WOC `GeoPlatform` clone or Admiral Allen's June 11–14 responder-AIS display mandate should be added or kept strictly at `ushydro.tex` / `CCOM_2010_Report` scope. |
@@ -22,4 +22,4 @@ Every item below marks an author-specific detail, memory check, affiliation/conf
 - Isolated ERMA annual software/cloud O&M expenditures separated from aggregate NOAA OR&R budgets (`C-038`).
 
 ## 3. AI-Assisted Research, Drafting, and Multi-Model Review Disclosure
-All planning, primary-source acquisition (`research/source_manifest.json`), claim verification (`research/claim_register.jsonl`), reproducible figure scripting (`scripts/make_fig_*.py`), manuscript prose drafting, and blind multi-model adversarial reviews (across Gemini, Claude Fable 5.2, and GPT-6.3 Astra) are logged chronologically with parent commit hashes in `LEDGER.md` and validated via `scripts/validate_ledger.py`. Any statement requiring personal human memory or post-2016 organizational attestation remains bounded inside `AV-01`..`AV-07` above.
+Primary-source acquisition (`research/source_manifest.json`), bibliographic cross-checking, claim verification (`research/claim_register.jsonl`), reproducible figure scripting (`scripts/make_fig_*.py`), manuscript prose drafting, Quarto typesetting, and blind multi-model adversarial reviews (across Gemini, Claude Fable 5.2, and GPT-6.3 Astra) were conducted with AI coding assistants, with the originating prompt, verification decisions, review findings, and commit milestones logged chronologically in `LEDGER.md` and validated via `scripts/validate_ledger.py`. Any statement requiring personal human memory or post-2016 organizational attestation remains bounded inside `AV-01`..`AV-07` above.

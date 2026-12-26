@@ -19,7 +19,7 @@ def main() -> None:
     c_addr = np.linspace(50.0, 1000.0, 300)
     c_erma = np.linspace(1.0, 25.0, 300)
     X, Y = np.meshgrid(c_addr, c_erma)
-    Z = np.clip((Y / X) * 100.0, 0.0, 25.0)
+    Z = (Y / X) * 100.0
 
     fig, (ax, ax_note) = plt.subplots(
         1, 2, figsize=(12.2, 5.3), dpi=300, gridspec_kw={"width_ratios": [1.35, 1.0]}
@@ -27,21 +27,21 @@ def main() -> None:
     fig.patch.set_facecolor("white")
 
     im = ax.pcolormesh(X, Y, Z, shading="auto", cmap="cividis_r", vmin=0.0, vmax=20.0)
-    cbar = fig.colorbar(im, ax=ax, pad=0.025)
-    cbar.set_label("Breakeven Tactical Efficiency Gain (% of Addressable Base)", fontsize=8.5)
+    cbar = fig.colorbar(im, ax=ax, pad=0.025, extend="max")
+    cbar.set_label("Breakeven Efficiency Gain (% of Base; top >=20%, up to 50%)", fontsize=8.3)
 
-    levels = [0.5, 1.0, 2.0, 5.0, 10.0, 15.0]
+    levels = [0.5, 1.0, 2.0, 5.0, 10.0, 15.0, 20.0]
     cs = ax.contour(X, Y, Z, levels=levels, colors="white", linewidths=1.2, linestyles="-")
-    ax.clabel(cs, fmt="%.1f%%", inline=True, fontsize=8.2, colors="white")
+    ax.clabel(cs, fmt="%.1f%%", inline=True, fontsize=8.0, colors="white", manual=[(850, 4.25), (850, 8.5), (750, 15.0), (420, 21.0), (220, 22.0), (140, 21.0), (105, 21.0)])
 
     ax.axhspan(3.0, 10.0, facecolor="none", edgecolor="#D55E00", lw=1.5, ls="--")
-    # Place annotation cleanly in clear upper-right space pointing to the dashed band
+    # Place annotation cleanly in clear upper-right space well away from contour labels
     ax.annotate(
-        "Hypothetical $3M–$10M/yr O&M Band\n(<2% savings breaks even if C_addr >= $500M)",
-        xy=(650, 10.0), xytext=(595, 19.5),
+        "Hypothetical $3M–$10M/yr O&M Band\n(At $500M base, breakeven = 0.6–2.0%)",
+        xy=(640, 10.0), xytext=(695, 19.8),
         ha="center", va="center", fontsize=7.8, fontweight="bold", color="#FFFFFF",
         arrowprops=dict(arrowstyle="->", color="#D55E00", lw=1.6),
-        bbox=dict(boxstyle="round,pad=0.30", facecolor="#0F172A", alpha=0.82, edgecolor="#D55E00", lw=1.2),
+        bbox=dict(boxstyle="round,pad=0.30", facecolor="#0F172A", alpha=0.85, edgecolor="#D55E00", lw=1.2),
     )
 
     ax.set_xlabel("Hypothetical Annual Addressable Response & Coordination Cost Base ($M/yr)", fontsize=8.8)
@@ -63,8 +63,8 @@ def main() -> None:
          "• Surface on left is parametric sensitivity only (zero fitted ROI)."),
         (0.40, 0.27, "#EFF6FF", "#0072B2",
          "Verified Response, Settlement & OSLTF Scales",
-         "• DWH benchmarks: BP early response ~$16B; PDARP NRDA up to $8.8B\n"
-         "• DARRP 30-yr recovery through FY23: $10.7B (FY23 $92.8M; FY25 $18M)\n"
+         "• DWH scales: BP spill cost est. ~$16B (Schwehr 2011); NRDA up to $8.8B\n"
+         "• DARRP 30-yr recovery thru FY23: $10.7B (incl. Superfund & DWH overlap)\n"
          "• 2018 SONS AAR: OSLTF ~$6B balance; $170M (+$100M) emergency cap\n"
          "  [Note: NRDA awards are legal transfers, not direct welfare surpluses]"),
         (0.04, 0.32, "#ECFDF5", "#009E73",

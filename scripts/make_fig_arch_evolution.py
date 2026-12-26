@@ -76,13 +76,13 @@ def main() -> None:
         "Client & Public Mirror",
         "• OpenLayers 2.x web map + GeoDjango admin (Jul 2010)\n"
         "• NOAA WOC GeoPlatform mirror launched Jun 10, 2010\n"
-        "• Offline ICP gaps; separate Find Me Spot / Simile tools",
+        "• Integrated Find Me Spot NRDA; separate Simile timeline",
         "published",
     )
     draw_box(
         ax, 0.035, 0.49, 0.415, 0.15,
         "Coupled App & GIS Stack",
-        "• MapServer + FeatureServer + PostgreSQL/PostGIS CGI\n"
+        "• MapServer + FeatureServer + PostgreSQL/PostGIS\n"
         "• Tight UI/server coupling on UNH RCC hosts + Nagios\n"
         "• Static ACP/ESI layers + nowCOAST 30 dynamic WMS",
         "published",
@@ -106,9 +106,9 @@ def main() -> None:
     # Right stack
     draw_box(
         ax, 0.545, 0.68, 0.420, 0.16,
-        "Frontend Client (8 Regional Portals)",
-        "• Angular 21.2.5 SPA + OpenLayers + shareable URL state\n"
-        "• Dashboards, dynamic graticules, ERMA 5.5–5.7 Photo Carousel\n"
+        "Observed Live SPA Bundle (8 Portals)",
+        "• Angular 21.2.5 SPA + OpenLayers (ol/proj) client bundle\n"
+        "• 8 regional portals served on shared web client\n"
         "• RBAC flags (admin.site, arcgis_server_authentication)",
         "observed",
     )
@@ -117,21 +117,21 @@ def main() -> None:
         "Publicly Observed API & GIS Edge",
         "• Decoupled REST: prod-erma-api & prod-esi-api endpoints\n"
         "• Realtime WebSocket: wss://prod-erma-api.orr.noaa.gov/ws\n"
-        "• Auto-refresh table copy + large raster imports (5.5–5.7)",
+        "• Client-API boundary decoupled since Oct 2019 rewrite",
         "observed",
     )
     draw_box(
         ax, 0.545, 0.32, 0.420, 0.14,
-        "Documented Cloud Host & External Integrations",
-        "• FISMA Amazon Cloud (AWS) + PostgreSQL/PostGIS + MapServer\n"
-        "• API pushes: DIVER, ResponseLink, NESDIS; live NWS feeds\n"
-        "• OR&R Esri Server + Survey123/QuickCapture + Standalone ERMA",
+        "Documented Cloud Stack & Release Features",
+        "• FISMA AWS + PostGIS/MapServer (Guide v5.1 by May 2023)\n"
+        "• API pushes: DIVER, ResponseLink, NESDIS; Standalone ERMA\n"
+        "• Dashboards, graticules, 5.5 table-copy, 5.7 Photo Carousel",
         "published",
     )
     draw_box(
         ax, 0.545, 0.15, 0.420, 0.135,
-        "Non-Public Internal Core [Unverified / Gap]",
-        "• Core ERMA UI & API repos not on public GitHub\n"
+        "Non-Public Internal Core [Unverified / Non-Public]",
+        "• 0 ERMA UI/API repos in sampled public GitHub orgs\n"
         "• Internal backend runtime, DB schema, & AWS orchestration\n"
         "  unavailable; p99 latency & uptime SLAs undisclosed",
         "unverified",
