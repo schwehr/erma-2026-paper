@@ -21,7 +21,7 @@ What public inspection cannot confirm matters just as much. No core ERMA web-UI 
 | Hosting | UNH RCC hosts + Nagios monitoring | FISMA Amazon Cloud (AWS) [@ERMA_Guide_v51] | Internal AWS IaC non-public |
 | Web Client | OpenLayers + Jul 2010 GeoDjango admin | Angular 21.2.5 SPA + OpenLayers (`ol/proj`) [@ERMA_Live_SPA] | Core UI repo non-public |
 | API & Push | Coupled MapServer/FeatureServer + PostGIS | Decoupled `prod-erma-api` REST + `wss://` WebSocket config [@ERMA_Live_SPA] | Internal server code non-public |
-| Data Ingestion | `noaadata` → `libais` NAIS; static ACP/ESI | DIVER, ResponseLink, NESDIS API pushes; table-copy feeds [@Coady_2019_Upgrades; @NOAA_ERMA_55] | Private layer schemas non-public |
+| Data Ingestion | `noaadata` → `libais` NAIS; static ACP/ESI | DIVER, ResponseLink, National Environmental Satellite, Data, and Information Service (NESDIS) API pushes; table-copy feeds [@Coady_2019_Upgrades; @NOAA_ERMA_55] | Private layer schemas non-public |
 | Mobile & Photo | Physical handoff / Find Me Spot | Esri Survey123, QuickCapture, Field Maps + Photo Carousel [@NOAA_ERMA_57] | Uses OR&R Esri server |
 | Portals | GOMEX, Caribbean, PHRI instances | 8 regional portals on shared SPA [@ORR_ERMA_Hub] | Account audit logs non-public |
 
