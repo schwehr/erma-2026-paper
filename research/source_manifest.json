@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:08:52Z",
+  "generated_at": "2026-12-26T14:04:11Z",
   "total_sources": 104,
   "fulltext_verified": 82,
   "metadata_or_secondary": 21,
@@ -1124,25 +1124,25 @@
       "source_id": "M012",
       "citekey": "Harati2007",
       "url": "https://doi.org/10.1017/S0373463307004298",
-      "retrieved_at": "2026-12-26T09:14:45Z",
-      "sha256": "9a36fed9a1880e64dd2a0acf2223109ddd6b3ab48a0fb812d2043b83560dcb62",
-      "bytes": 8752,
+      "retrieved_at": "2026-12-26T14:04:10Z",
+      "sha256": "c7150971adf6c0c25bd6c593fda59aa0885d174b8a6608e45c23ed7449a90af7",
+      "bytes": 7561,
       "evidence_tier": "[Cited-Via-Primary]",
       "status": "cited_via_primary",
-      "local_scratch_file": "ushydro_src/2011-schwehr-ushydro-dwh/ushydro.bib",
-      "notes": "Cited and discussed in Schwehr 2011 US Hydro; CrossRef metadata verified"
+      "local_scratch_file": "crossref_harati2007.json",
+      "notes": "Cited and discussed in Schwehr 2011 US Hydro (ushydro.bib); CrossRef works/10.1017/S0373463307004298 JSON archived"
     },
     {
       "source_id": "M013",
       "citekey": "hatch2008a",
       "url": "https://doi.org/10.1007/s00267-008-9169-4",
-      "retrieved_at": "2026-12-26T09:14:45Z",
-      "sha256": "9a36fed9a1880e64dd2a0acf2223109ddd6b3ab48a0fb812d2043b83560dcb62",
-      "bytes": 8752,
+      "retrieved_at": "2026-12-26T14:04:11Z",
+      "sha256": "21c871bb89fd504ea6492158b6817da95261150efeaa90ca007da8f428268b77",
+      "bytes": 28112,
       "evidence_tier": "[Cited-Via-Primary]",
       "status": "cited_via_primary",
-      "local_scratch_file": "ushydro_src/2011-schwehr-ushydro-dwh/ushydro.bib",
-      "notes": "Co-authored by Schwehr; CrossRef + KnowCoast/USHydro abstract verified"
+      "local_scratch_file": "crossref_hatch2008a.json",
+      "notes": "Co-authored by Schwehr; cited in ushydro.bib and CrossRef works/10.1007/s00267-008-9169-4 JSON archived"
     },
     {
       "source_id": "M014",
@@ -1183,14 +1183,14 @@
     {
       "source_id": "M017",
       "citekey": "imo289",
-      "url": "https://docs.google.com/presentation/d/1HEh7pjNTtrSfatzkjB65PFQK_Xuvp_jVDW14uO0X8YA/pub",
-      "retrieved_at": "2026-12-26T09:06:36Z",
-      "sha256": "1051927737aa887dd04c777bf64ed53d351fc0f950dd5eb9cee5e0e19194ff2e",
-      "bytes": 1649737,
+      "url": "https://vislab-ccom.unh.edu/~schwehr/papers/HEADER.html",
+      "retrieved_at": "2026-12-26T09:05:25Z",
+      "sha256": "c79a255305546e0ba70db0e7cf9f1c8c6b92825cb3d506d510dac446d74d2f5c",
+      "bytes": 65507,
       "evidence_tier": "[Cited-Via-Primary]",
       "status": "cited_via_primary",
-      "local_scratch_file": "ccom2010_bg_pub.html",
-      "notes": "IMO SN.1/Circ.289 (June 2, 2010) documented in ushydro.bib and AMSS slides"
+      "local_scratch_file": "HEADER.html",
+      "notes": "IMO SN.1/Circ.289 (June 2, 2010) documented in HEADER.html (S012, line 386), ushydro.bib, and AMSS slides"
     },
     {
       "source_id": "M018",
@@ -1232,12 +1232,12 @@
       "source_id": "M021",
       "citekey": "Paolo_2024",
       "url": "https://doi.org/10.1038/s41586-023-06825-8",
-      "retrieved_at": "2026-12-26T09:05:26Z",
-      "sha256": null,
-      "bytes": 0,
+      "retrieved_at": "2026-12-26T09:14:45Z",
+      "sha256": "9a36fed9a1880e64dd2a0acf2223109ddd6b3ab48a0fb812d2043b83560dcb62",
+      "bytes": 8752,
       "evidence_tier": "[CrossRef-Metadata]",
       "status": "metadata_only",
-      "local_scratch_file": null,
+      "local_scratch_file": "doi_bibtex_batch1.bib",
       "notes": "CrossRef DOI metadata for Paolo et al. (2024) Nature; quantitative metrics sourced via GFW_Paolo_2024_PR"
     },
     {
