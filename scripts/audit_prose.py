@@ -54,6 +54,15 @@ RULES: list[tuple[str, str, re.Pattern[str]]] = [
         "Double em-dash appositive interruption",
         re.compile(r"—[^—\n]{3,80}—"),
     ),
+    (
+        "FIRST_PERSON",
+        "First-person pronoun or determiner (formal third-person prose required)",
+        re.compile(
+            r"(?<!\bIxtoc )(?<!\bIXTOC )(?<!\bEra )(?<!\bPhase )(?<!\bPart )(?<!\bTitle )"
+            r"(?<!\bTier )(?<!\bWorld War )(?<!\bTable )"
+            r"\b(?:I|we|We|us|Us|our|Our|ours|Ours|ourselves|Ourselves|my|My|me|Me|mine|Mine|myself|Myself)\b"
+        ),
+    ),
 ]
 
 
@@ -63,9 +72,20 @@ def strip_non_prose(text: str) -> str:
     if text.startswith("---"):
         parts = text.split("---", 2)
         if len(parts) == 3:
-            text = parts[2]
-    # Remove URLs so words inside URLs don't trigger false positives
+            # Keep YAML abstract text so prose rules also check the abstract, while dropping raw YAML keys
+            front = parts[1]
+            abs_match = re.search(r"(?ms)^abstract:\s*\|\s*\n((?:\s+.*\n?)*)", front)
+            abstract_text = abs_match.group(1) if abs_match else ""
+            text = abstract_text + "\n" + parts[2]
+    # Remove URLs, inline code spans, author middle initials (e.g. E. I.), and exact UI labels in quotes
     text = re.sub(r"https?://\S+", "", text)
+    text = re.sub(r"`[^`\n]+`", "", text)
+    text = re.sub(r"\b[A-Z]\.\s*", "", text)
+    text = (
+        text.replace('"My Location"', "")
+        .replace('"My Timeline of Global Fishing Watch"', "")
+        .replace("Find Me Spot", "")
+    )
     return text
 
 

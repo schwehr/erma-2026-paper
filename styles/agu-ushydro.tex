@@ -67,3 +67,4 @@
   \begin{center}\fcolorbox{VerifyBorder}{VerifyBg}{\usebox{\verifybox}}\end{center}%
   \par\smallskip
 }
+\AtBeginDocument{\RenewDocumentCommand\citeproc{mm}{\begingroup\bfseries\color{blue}\def\citeproctext{#2}\cite{#1}\endgroup}}

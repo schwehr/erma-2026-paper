@@ -41,3 +41,10 @@ a {
   overflow-wrap: anywhere;
   word-break: break-word;
 }
+
+.citation,
+.citation a,
+a[role="doc-biblioref"] {
+  color: blue;
+  font-weight: 700;
+}
