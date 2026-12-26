@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-26T10:05:53Z",
+  "generated_at": "2026-12-26T10:31:33Z",
   "figures": [
     {
       "figure": "figures/fig-timeline.png",
       "script": "scripts/make_fig_timeline.py",
       "inputs": [],
-      "sha256": "61d5052f230889e2e255aff393640868f447f8a83f27e7c13488f1318d4acc13",
-      "bytes": 492614,
+      "sha256": "94237117c26ea9926a61b036448f008a40789454f01f4d4795fa5ed5f7abc7a9",
+      "bytes": 491455,
       "width_px": 4200,
       "height_px": 1920,
-      "generated_at": "2026-12-26T10:05:53Z"
+      "generated_at": "2026-12-26T10:31:33Z"
     },
     {
       "figure": "figures/fig-arch-evolution.png",
       "script": "scripts/make_fig_arch_evolution.py",
       "inputs": [],
-      "sha256": "31271809330c06cb8a14d23272b4aaa565d0d34a6b82870106436425155cfc7d",
-      "bytes": 697181,
+      "sha256": "69ee7acc95d018444e4b588de4d1855646e25e545b78b86a36d7457266e9f550",
+      "bytes": 698179,
       "width_px": 4080,
       "height_px": 2100,
-      "generated_at": "2026-12-26T10:05:53Z"
+      "generated_at": "2026-12-26T10:31:33Z"
     },
     {
       "figure": "figures/fig-ais-evolution.png",
@@ -27,11 +27,11 @@
       "inputs": [
         "data/venice_rx_dist_hist.dat"
       ],
-      "sha256": "c4157b8a55f8c281a799ff6e83be6a71d51430473dcbafd786f8bf98626c5ec5",
-      "bytes": 530194,
+      "sha256": "e9acc5440e6301f909b9755fd351e7977eada11b00b081b8e643b1763b8d3ecc",
+      "bytes": 528710,
       "width_px": 3780,
       "height_px": 1560,
-      "generated_at": "2026-12-26T10:06:07Z"
+      "generated_at": "2026-12-26T10:31:33Z"
     },
     {
       "figure": "figures/fig-oss-ecosystem.png",
@@ -43,7 +43,7 @@
       "bytes": 477345,
       "width_px": 3540,
       "height_px": 1470,
-      "generated_at": "2026-12-26T10:05:53Z"
+      "generated_at": "2026-12-26T10:31:33Z"
     },
     {
       "figure": "figures/fig-econ-breakeven.png",
@@ -53,7 +53,7 @@
       "bytes": 701778,
       "width_px": 3660,
       "height_px": 1590,
-      "generated_at": "2026-12-26T10:05:53Z"
+      "generated_at": "2026-12-26T10:31:33Z"
     }
   ]
 }

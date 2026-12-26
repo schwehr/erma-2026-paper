@@ -87,7 +87,7 @@ def main() -> None:
     tiers = [
         (0.75, 0.21, "#EFF6FF", "#0072B2", "1. Authorized Incident COP Feeds Inside ERMA (2026)",
          "• USCG NAIS terrestrial & satellite AIS (vessel identity/tracks)\n"
-         "• NESDIS Marine Pollution Surveillance Reports (MPSR) & RULET\n"
+         "• NESDIS Marine Pollution Surveillance Reports (MPSR)\n"
          "• Mobile SCAT/overflights via Esri Survey123, QuickCapture, & UAS/DIVER"),
         (0.50, 0.21, "#ECFDF5", "#009E73", "2. Parallel External Open Detection & Dark-Fleet Analytics",
          "• SkyTruth Cerulean: global automated Sentinel-1 SAR slick + AIS attribution\n"

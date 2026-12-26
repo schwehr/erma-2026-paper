@@ -124,7 +124,7 @@ def main() -> None:
         ax, 0.545, 0.32, 0.420, 0.14,
         "Documented Cloud Host & External Integrations",
         "• FISMA Amazon Cloud (AWS) + PostgreSQL/PostGIS + MapServer\n"
-        "• API pushes: DIVER, ResponseLink, NESDIS MPSR, NWS\n"
+        "• API pushes: DIVER, ResponseLink, NESDIS; live NWS feeds\n"
         "• OR&R Esri Server + Survey123/QuickCapture + Standalone ERMA",
         "published",
     )

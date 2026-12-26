@@ -40,7 +40,7 @@ def main() -> None:
         (8.8, +1, 1.05, "institution", "2012–2013", "Sandy Photologger & BSEE\nStandalone ERMA"),
         (9.8, -1, 1.05, "institution", "2018", "USCG ALCOAST 120/18\n& SONS Exec Seminar"),
         (10.8, +1, 2.05, "modern", "Oct 2019", "Decoupled UI/API rewrite;\nDIVER/NESDIS & Dashboards"),
-        (11.8, -1, 2.05, "modern", "2024", "USCG–NOAA IAA (Feb 15),\nKey Bridge & SHARE IT Act"),
+        (11.8, -1, 2.05, "modern", "2024", "USCG–NOAA IAA (Feb 15)\n& SHARE IT Act (PL 118-187)"),
         (12.8, +1, 1.05, "modern", "2025–2026", "AWS Angular 21.2.5 SPA:\nERMA 5.5, 5.6 & 5.7"),
     ]
 
