@@ -74,8 +74,8 @@ def main() -> None:
         (0.39, 0.28, "#EFF6FF", "#0072B2",
          "Observed Cost, Settlement & OSLTF Scales",
          "• DWH: BP spill cost ~$16B (US Hydro 2011); NRDA ≤$8.8B\n"
-         "• DARRP 30-yr (incl. Superfund & DWH overlap): $10.7B\n"
-         "• 2018 SONS: OSLTF ~$6B; $170M (+$100M) cap (legal transfers)"),
+         "• DARRP 30-yr (Superfund/DWH; legal transfers): $10.7B\n"
+         "• 2018 SONS: OSLTF ~$6B; $170M (+$100M) emergency cap"),
         (0.03, 0.32, "#ECFDF5", "#009E73",
          "Federal Geospatial BCA (3D Nation App. K)",
          "• Uniform QL/UF: $9.99B/yr vs $3.35B/yr (BCR 2.98/2.94)\n"

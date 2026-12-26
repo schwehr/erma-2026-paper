@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-26T12:42:49Z",
+  "generated_at": "2026-12-26T13:09:12Z",
   "figures": [
     {
       "figure": "figures/fig-timeline.png",
       "script": "scripts/make_fig_timeline.py",
       "inputs": [],
-      "sha256": "54eefd91b79c9c93b58df5dd1d6b5ef89f9ccb6e9e9d0470b0b9b0d05f4abc8f",
-      "bytes": 391467,
+      "sha256": "f61912d0803672239ca7fa0698f5b8ed8a2ae0209c0ab4d35f21570a83955590",
+      "bytes": 392077,
       "width_px": 2760,
       "height_px": 1470,
-      "generated_at": "2026-12-26T12:42:49Z"
+      "generated_at": "2026-12-26T13:09:12Z"
     },
     {
       "figure": "figures/fig-arch-evolution.png",
@@ -19,7 +19,7 @@
       "bytes": 508667,
       "width_px": 2760,
       "height_px": 1710,
-      "generated_at": "2026-12-26T12:42:49Z"
+      "generated_at": "2026-12-26T13:09:12Z"
     },
     {
       "figure": "figures/fig-ais-evolution.png",
@@ -31,7 +31,7 @@
       "bytes": 422570,
       "width_px": 2820,
       "height_px": 1410,
-      "generated_at": "2026-12-26T12:42:49Z"
+      "generated_at": "2026-12-26T13:09:12Z"
     },
     {
       "figure": "figures/fig-oss-ecosystem.png",
@@ -43,17 +43,17 @@
       "bytes": 405258,
       "width_px": 2820,
       "height_px": 1410,
-      "generated_at": "2026-12-26T12:42:49Z"
+      "generated_at": "2026-12-26T13:09:12Z"
     },
     {
       "figure": "figures/fig-econ-breakeven.png",
       "script": "scripts/make_fig_econ_breakeven.py",
       "inputs": [],
-      "sha256": "50222346616cfa3812b3d327a23da1eab92dffd721f57a5353bc9449233c3bb7",
-      "bytes": 571114,
+      "sha256": "5cff86b9b24a1cce5a4ee1cc48f64edcb026616dc1b68e261a6155ec2b2486e8",
+      "bytes": 572370,
       "width_px": 2820,
       "height_px": 1440,
-      "generated_at": "2026-12-26T12:42:49Z"
+      "generated_at": "2026-12-26T13:09:12Z"
     }
   ]
 }

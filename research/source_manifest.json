@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-26T09:52:00Z",
   "total_sources": 104,
-  "fulltext_verified": 81,
+  "fulltext_verified": 82,
   "metadata_or_secondary": 21,
   "sources": [
     {
@@ -415,7 +415,7 @@
     {
       "source_id": "S035",
       "citekey": "NOAA_Argo_Growth",
-      "url": "https://response.restoration.noaa.gov/about/media/argo-merchant-growth-scientific-support.html",
+      "url": "https://response.restoration.noaa.gov/oil-and-chemical-spills/significant-incidents/argo-merchant-oil-spill/argo-merchant-growth-scientifi",
       "retrieved_at": "2026-12-26T09:11:10Z",
       "sha256": "f325361931057b662711a9b5fa8876dbb452f29f35f9429ef71369c2b22f42cc",
       "bytes": 45985,
@@ -427,7 +427,7 @@
     {
       "source_id": "S036",
       "citekey": "NOAA_Argo_Birth",
-      "url": "https://response.restoration.noaa.gov/about/media/argo-merchant-birth-modern-oil-spill-response.html",
+      "url": "https://response.restoration.noaa.gov/oil-and-chemical-spills/significant-incidents/argo-merchant-oil-spill/argo-merchant-birth-modern-oil",
       "retrieved_at": "2026-12-26T09:11:10Z",
       "sha256": "f43358f7b8fe8f52a3205176fe37901b6cfe65663bbdd735f13c2bd35a0b0449",
       "bytes": 46664,
@@ -788,13 +788,13 @@
       "source_id": "S066",
       "citekey": "NRT_SONS_2018_AAR",
       "url": "https://nrt.org/sites/2/files/2018%20SONS_AAR_Final.pdf",
-      "retrieved_at": "2026-12-26T09:11:37Z",
-      "sha256": "bb2c757b26a322b1a0fdebe14ec96a1b95dc0a345f93b7b0263bafc0497a160f",
-      "bytes": 4847083,
+      "retrieved_at": "2026-12-26T13:08:52Z",
+      "sha256": "29a3e442e326f4ca64f4321b5104d7d5e6a1c6243c0193a90bd9af2c22ffe4f6",
+      "bytes": 5155148,
       "evidence_tier": "[Federal / Agency-Published]",
-      "status": "verified_excerpt",
+      "status": "verified",
       "local_scratch_file": "ext_sons_nrt_2018.dat",
-      "notes": "2018 SONS Executive Seminar AAR (truncated PDF: 4,847,083 of 5,155,148 bytes)"
+      "notes": "2018 SONS Executive Seminar AAR (complete 5,155,148-byte PDF retrieved cleanly)"
     },
     {
       "source_id": "S067",
@@ -871,10 +871,10 @@
     {
       "source_id": "S073",
       "citekey": "EMSA_CleanSeaNet",
-      "url": "https://www.emsa.europa.eu/we-do/sustainability/environment/earth-observation/cleanseanet-service.html",
-      "retrieved_at": "2026-12-26T09:11:41Z",
-      "sha256": "625e81ff1a85b06147585f09573463fa4dc6c9aadd584b37027b4bca5b8ac924",
-      "bytes": 219524,
+      "url": "https://www.emsa.europa.eu/csn-menu.html",
+      "retrieved_at": "2026-12-26T13:08:52Z",
+      "sha256": "d4eac67a3c5676e390ed8c2220379b25546b0da5501e9729a52f891d44b26a5f",
+      "bytes": 192459,
       "evidence_tier": "[Third-Party / Org-Summary]",
       "status": "verified",
       "local_scratch_file": "ext_emsa_csn.dat",
@@ -1253,5 +1253,5 @@
       "notes": "OR&R blog-index teaser excerpt posting Dec 4, 2026 FY2027 training schedule (>850 responders/planners over past year)"
     }
   ],
-  "verified_excerpt": 2
+  "verified_excerpt": 1
 }
