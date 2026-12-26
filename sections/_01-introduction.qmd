@@ -1,0 +1,3 @@
+# Introduction {#sec-intro}
+
+Draft pending Stage 2 primary-source verification.

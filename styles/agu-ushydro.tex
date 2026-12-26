@@ -1,0 +1,60 @@
+% AGU / US Hydro 2011 style preamble for LuaLaTeX two-column Quarto output
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{flafter}
+\usepackage{xurl}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{cuted}
+\usepackage{xcolor}
+\usepackage{framed}
+
+% Page headers matching Schwehr (2011) US Hydro layout
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textit{Schwehr (2026)}}
+\fancyhead[R]{\small\textit{NOAA ERMA Retrospective (1976--2026)}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyfoot[C]{\small\thepage}%
+  \renewcommand{\headrulewidth}{0pt}%
+}
+
+% Crisp figure and table captions
+\captionsetup{
+  font=small,
+  labelfont=bf,
+  justification=raggedright,
+  singlelinecheck=false
+}
+
+% Compact section spacing for technical paper density
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection.}{0.5em}{}
+\titleformat{\subsubsection}{\small\bfseries\itshape}{\thesubsubsection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{10pt plus 2pt minus 2pt}{4pt plus 1pt}
+\titlespacing*{\subsection}{0pt}{8pt plus 2pt minus 1pt}{3pt plus 1pt}
+
+% Tighter URL breaking and hyphenation tolerance in narrow columns
+\sloppy
+\setlength{\emergencystretch}{2em}
+
+% Visible callout macro for [AUTHOR VERIFICATION REQUIRED] items
+\definecolor{VerifyBorder}{HTML}{B45309}
+\definecolor{VerifyBg}{HTML}{FFFBEB}
+\newcommand{\authorverify}[1]{%
+  \begin{center}
+  \fcolorbox{VerifyBorder}{VerifyBg}{%
+    \begin{minipage}{0.94\columnwidth}
+    \small\textbf{[AUTHOR VERIFICATION REQUIRED]} #1
+    \end{minipage}%
+  }
+  \end{center}
+}

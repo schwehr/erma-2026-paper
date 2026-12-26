@@ -1,0 +1,36 @@
+project:
+  type: default
+  render:
+    - erma-2026.qmd
+
+bibliography: references.bib
+cite-method: citeproc
+csl: styles/agu.csl
+filters:
+  - filters/twocolumn-tables.lua
+
+format:
+  pdf:
+    pdf-engine: lualatex
+    documentclass: article
+    classoption:
+      - twocolumn
+      - 10pt
+    geometry:
+      - margin=0.72in
+      - columnsep=0.25in
+    colorlinks: true
+    linkcolor: blue
+    citecolor: blue
+    urlcolor: blue
+    include-in-header: styles/agu-ushydro.tex
+    keep-tex: false
+    number-sections: true
+    fig-pos: "tbp"
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    theme: cosmo
+    css: styles/custom.css
+    embed-resources: true

@@ -1,0 +1,21 @@
+---
+title: "NOAA ERMA Sixteen Years After Deepwater Horizon: Architecture, Operations, and Paths Toward Spill Prevention"
+author:
+  - name: Kurt Schwehr
+    affiliation: Independent Researcher (formerly University of New Hampshire, Center for Coastal and Ocean Mapping / Joint Hydrographic Center)
+abstract: |
+  Smoke-test abstract verifying two-column AGU/US Hydro formatting, LuaLaTeX Unicode support, table conversion, figure cross-references, and citeproc bibliography rendering.
+keywords: "AIS, COP, DWH, ERMA, NOAA, Oil Spill, SONS"
+---
+
+```{=latex}
+\noindent\textbf{Keywords:} AIS, COP, DWH, ERMA, NOAA, Oil Spill, SONS
+\vspace{0.5em}
+```
+
+{{< include sections/_01-introduction.qmd >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

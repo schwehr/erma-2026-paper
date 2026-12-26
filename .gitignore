@@ -1,0 +1,17 @@
+_site/
+.quarto/
+*_files/
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+__pycache__/
+.DS_Store
+*.pyc
+
+/.quarto/
+**/*.quarto_ipynb
