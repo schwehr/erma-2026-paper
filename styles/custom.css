@@ -46,5 +46,15 @@ a {
 .citation a,
 a[role="doc-biblioref"] {
   color: blue;
+  font-style: italic;
+  font-weight: normal;
+}
+
+.draft-banner {
+  text-align: center;
+  color: #c00000;
   font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 0.15em;
+  margin-bottom: 0.75rem;
 }

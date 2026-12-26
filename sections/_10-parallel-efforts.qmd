@@ -12,7 +12,7 @@ Sixteen years later, SkyTruth's open-source Cerulean platform operationalizes au
 ## Global Fishing Watch and Planetary Fleet Transparency {#sec-gfw}
 
 <!-- claim:C-040 -->
-Post-DWH engineering work carried directly into this adjacent transparency space. In January 2012 Schwehr joined Google, and by September 2016 assembled a draft retrospective slide deck titled *AIS and Ship Tracking For Good; My Timeline of Global Fishing Watch* [@Schwehr_2017_GFW] alongside broader AIS conservation synthesis [@Robards_2016]. Early scientific milestones by GFW collaborators examined high-seas governance and global vessel activity patterns in *Science* [@McCauley_2016; @Kroodsma_2018] and *Fish and Fisheries* [@Dunn_2018], all consulted here at bibliographic index scope.
+Post-DWH engineering work carried directly into this adjacent transparency space. In January 2012 Schwehr joined Google, and by September 2016 assembled a draft retrospective slide deck titled *AIS and Ship Tracking For Good; My Timeline of Global Fishing Watch* [@Schwehr_2017_GFW] alongside broader AIS conservation synthesis [@Robards_2016]. Early scientific milestones by GFW collaborators examined high-seas governance and global vessel activity patterns in *Science* [@McCauley_2016; @Kroodsma_2018] and *Fish and Fisheries* [@Dunn_2018].
 
 ::: {.author-verify}
 Reference @Schwehr_2017_GFW (*AIS and Ship Tracking For Good; My Timeline of Global Fishing Watch*, DRAFT September 2016 slide deck listed on `HEADER.html`) records the January 2012 transition to Google and early GFW engineering context. Author review is requested to confirm exact phrasing for that transition and verify any current 2026 conflict-of-interest disclosure beyond the dual UNH CCOM/JHC and Google title-block affiliation.

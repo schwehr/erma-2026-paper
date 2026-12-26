@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T17:20:44Z",
-  "total_sources": 132,
-  "fulltext_verified": 91,
+  "generated_at": "2026-12-26T20:17:37Z",
+  "total_sources": 143,
+  "fulltext_verified": 102,
   "metadata_or_secondary": 40,
   "sources": [
     {
@@ -1587,6 +1587,138 @@
       "status": "verified",
       "local_scratch_file": "marine_debris_act_2006.html",
       "notes": "Marine Debris Research, Prevention, and Reduction Act of 2006, Public Law 109-449, 120 Stat. 3333"
+    },
+    {
+      "source_id": "S112",
+      "citekey": "USCG_NAIS_ROD_2006",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2006-11-06/pdf/E6-18653.pdf",
+      "retrieved_at": "2026-12-26T20:17:37Z",
+      "sha256": "af07e71f85a3628b0cd40bfc8a58e562d191ced9a867f05682c61c66359499e1",
+      "bytes": 142890,
+      "evidence_tier": "[Federal / Agency-Published]",
+      "status": "verified",
+      "local_scratch_file": "uscg_nais_rod_2006.pdf",
+      "notes": "Federal Register 71 FR 64977 (Nov 6, 2006, Docket USCG-2005-22837): NAIS Final Programmatic EIS Record of Decision"
+    },
+    {
+      "source_id": "S113",
+      "citekey": "USCG_NAIS_Policy_2010",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2010-01-15/pdf/2010-632.pdf",
+      "retrieved_at": "2026-12-26T20:17:37Z",
+      "sha256": "d0d87704a68028733085c797e91667d6b1454274d99eb5f0d3c9c8f94ffaa50f",
+      "bytes": 144509,
+      "evidence_tier": "[Federal / Agency-Published]",
+      "status": "verified",
+      "local_scratch_file": "uscg_nais_policy_2010.pdf",
+      "notes": "Federal Register 75 FR 2557 (Jan 15, 2010, Docket USCG-2009-0701): Interim Policy for Sharing Information Collected by Coast Guard NAIS"
+    },
+    {
+      "source_id": "S114",
+      "citekey": "CSB_Danvers_2008",
+      "url": "https://www.csb.gov/assets/1/20/csbfinalreportcaiexplosion.pdf",
+      "retrieved_at": "2026-12-26T20:17:37Z",
+      "sha256": "499fed2564e0f9d322b8e85eccc4a5b351878d6ebc603b4792865478483bad38",
+      "bytes": 3568922,
+      "evidence_tier": "[Federal / Agency-Published]",
+      "status": "verified",
+      "local_scratch_file": "csb_danvers_2008.pdf",
+      "notes": "U.S. CSB Investigation Report No. 2007-03-I-MA (May 2008): CAI, Inc. and Arnel Company, Inc. Confined Vapor Cloud Explosion, Danvers, MA, Nov 22, 2006"
+    },
+    {
+      "source_id": "S115",
+      "citekey": "NTSB_CoscoBusan_2009",
+      "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR0901.pdf",
+      "retrieved_at": "2026-12-26T20:17:37Z",
+      "sha256": "fb18f3c3e2c4022627b89c0e84c72e76f3175b36c59d45b6e845ed61e6902e9c",
+      "bytes": 2179796,
+      "evidence_tier": "[Federal / Agency-Published]",
+      "status": "verified",
+      "local_scratch_file": "ntsb_cosco_busan_2009.pdf",
+      "notes": "NTSB Marine Accident Report NTSB/MAR-09/01 (Feb 18, 2009): Allision of M/V Cosco Busan with San Francisco-Oakland Bay Bridge Delta Tower, Nov 7, 2007"
+    },
+    {
+      "source_id": "S116",
+      "citekey": "MapServer_Zenodo",
+      "url": "https://zenodo.org/api/records/22551648",
+      "retrieved_at": "2026-12-26T20:17:37Z",
+      "sha256": "69a30232abaea68e77dae8f37935561e7b6b60c38b46c109c346525820c63a83",
+      "bytes": 5129,
+      "evidence_tier": "[Observed-Live 2026-12]",
+      "status": "verified",
+      "local_scratch_file": "zenodo_mapserver_22551648.json",
+      "notes": "Zenodo software release record for MapServer rel-8-6-6 (DOI 10.5281/zenodo.22551648, concept DOI 10.5281/zenodo.6994443)"
+    },
+    {
+      "source_id": "S117",
+      "citekey": "OpenLayers_Web",
+      "url": "https://openlayers.org/",
+      "retrieved_at": "2026-12-26T20:17:37Z",
+      "sha256": "b3326b1dbe33fe4da4c35a1379795c0e5567ec5868150b972ded7283672b0f92",
+      "bytes": 14109,
+      "evidence_tier": "[Observed-Live 2026-12]",
+      "status": "verified",
+      "local_scratch_file": "openlayers_org.html",
+      "notes": "OpenLayers project website (no project Zenodo DOI found in openlayers/openlayers or Zenodo search Dec 26, 2026)"
+    },
+    {
+      "source_id": "S118",
+      "citekey": "PostgreSQL_Web",
+      "url": "https://www.postgresql.org/",
+      "retrieved_at": "2026-12-26T20:17:37Z",
+      "sha256": "641f6c2e1d03f57c5d68d7a5fe962ffac1af8f00aa41868b92fe1fb385c0c989",
+      "bytes": 25442,
+      "evidence_tier": "[Observed-Live 2026-12]",
+      "status": "verified",
+      "local_scratch_file": "postgresql_org.html",
+      "notes": "PostgreSQL Global Development Group website (no core DBMS Zenodo DOI found in Zenodo search Dec 26, 2026)"
+    },
+    {
+      "source_id": "S119",
+      "citekey": "PostGIS_Zenodo",
+      "url": "https://zenodo.org/api/records/5879632",
+      "retrieved_at": "2026-12-26T20:17:37Z",
+      "sha256": "6b9a52c8488dd92ad1136a2c4cc3aef91c76552ee0b2f7390ddd99c7425f1b3e",
+      "bytes": 4042,
+      "evidence_tier": "[Observed-Live 2026-12]",
+      "status": "verified",
+      "local_scratch_file": "zenodo_postgis_5879632.json",
+      "notes": "Zenodo software release record for PostGIS 3.2.0 (DOI 10.5281/zenodo.5879632, concept DOI 10.5281/zenodo.5879631)"
+    },
+    {
+      "source_id": "S120",
+      "citekey": "FeatureServer_Archive",
+      "url": "https://web.archive.org/web/20080517043536/http://www.featureserver.org/",
+      "retrieved_at": "2026-12-26T20:17:37Z",
+      "sha256": "895984d90c4c655535e8103789f75edce05cecc70fc7622184bf2539be80adad",
+      "bytes": 11775,
+      "evidence_tier": "[Observed-Live 2026-12]",
+      "status": "verified",
+      "local_scratch_file": "featureserver_2008_wb.html",
+      "notes": "Internet Archive Wayback capture (May 17, 2008) of MetaCarta Labs FeatureServer project site (0 Zenodo hits)"
+    },
+    {
+      "source_id": "S121",
+      "citekey": "Schwehr_noaadata",
+      "url": "https://github.com/schwehr/noaadata",
+      "retrieved_at": "2026-12-26T20:17:37Z",
+      "sha256": "cea29db958f42eecde52b916a812ff2a6ec152147759640899f3cef38ae265cc",
+      "bytes": 5108,
+      "evidence_tier": "[Observed-Live 2026-12]",
+      "status": "verified",
+      "local_scratch_file": "gh_schwehr_noaadata.json",
+      "notes": "GitHub API metadata for https://github.com/schwehr/noaadata (pure Python AIS decode and encode)"
+    },
+    {
+      "source_id": "S122",
+      "citekey": "Allard_2006_nowCOAST",
+      "url": "https://studio.m-anage.com/ams/pdfpapers/103333.pdf",
+      "retrieved_at": "2026-12-26T20:17:37Z",
+      "sha256": "a7b57ddf85176a0706a054e219f0c93a484e36c8eef6c4fb3c19df057bbcec30",
+      "bytes": 990372,
+      "evidence_tier": "[Peer-Reviewed]",
+      "status": "verified",
+      "local_scratch_file": "allard_2006_nowcoast_103333.pdf",
+      "notes": "Allard et al. (2006) AMS 86th Annual Meeting Paper J4.3: NOAA's nowCOAST GIS-Web Mapping Portal"
     }
   ],
   "verified_excerpt": 1
