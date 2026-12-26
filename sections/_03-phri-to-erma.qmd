@@ -1,0 +1,39 @@
+# Portsmouth Harbor Response Initiative and Early ERMA (2006–2010) {#sec-phri}
+
+The Environmental Response Management Application did not start inside a national federal software procurement. It began as an experimental regional collaboration between NOAA OR&R scientists and UNH coastal mappers trying to fix mundane bottlenecks in New England harbors [@Jacobi_2008; @Schwehr_2010_CCOM_video].
+
+## Pre-ERMA Command-Post Friction {#sec-pre-erma}
+
+<!-- claim:C-005 -->
+In the mid-2000s, marine spill coordinators frequently tracked vessels and cleanup skimmers via periodic VHF radio voice check-ins—a 2006 coordinator briefing quoted in my 2011 US Hydro paper recalled updates occurring *"every 30 minutes"* [@Schwehr_2011_USHydro], while my 2010 CCOM seminar noted *"every 15 to 30 minutes"* [@Schwehr_2010_CCOM_slides]. Incident GIS itself sat behind two barriers. First, desktop ArcGIS installations required trained GIS specialists to query static databases and print paper situation maps whenever command wanted a revised overlay [@Schwehr_2010_CCOM_video; @Schwehr_2011_KnowCoast]. Second, earlier ArcIMS web mapping portals required browser plugins or Java runtimes and broke outside controlled intranets, while post-9/11 security reviews restricted public access to Area Contingency Plans (ACPs) [@Jacobi_2008; @Schwehr_2010_CCOM_video].
+
+Real incidents kept exposing the gap between available marine telemetry and command-post visibility. During the November 2006 Danvers, Massachusetts chemical facility explosion and the November 7, 2007 *Cosco Busan* bridge allision in San Francisco Bay (which spilled roughly 53,500 gallons of bunker fuel), coordination suffered across disconnected agencies; during *Cosco Busan*, Coast Guard personnel asked for my Google Earth AIS track visualization despite operating their internal MISLE database [@Schwehr_2011_KnowCoast; @Schwehr_2010_CCOM_bg]. In February 2008, an LNG carrier drifting off Boston triggered renewed concern over how quickly command teams could see real-time vessel vectors alongside environmental sensitivity boundaries [@Schwehr_2010_CCOM_slides].
+
+::: {.author-verify}
+The specific pairing of the Nov 2006 Danvers event, *Cosco Busan* MISLE-vs-Google-Earth request, and Feb 2008 Boston LNG vessel adrift event comes directly from my archived 2010–2011 UNH slide decks and transcripts (`@Schwehr_2011_KnowCoast`, `@Schwehr_2010_CCOM_slides`, `@Schwehr_2010_CCOM_bg`, `@Schwehr_HEADER`). Please confirm that any additional personal context connecting those New England and California incidents matches memory cleanly.
+:::
+
+## UNH Convergence and the Portsmouth Prototype {#sec-phri-proto}
+
+<!-- claim:C-006 -->
+In September 2006, UNH and NOAA convened a two-day PHRI workshop bringing together roughly 35 participants from local, state, and federal response agencies alongside UNH's five NOAA-affiliated marine centers, including CCOM/JHC and the Coastal Response Research Center (CRRC) [@Jacobi_2008; @CCOM_2007_Report]. Because responders could not count on identical commercial GIS licenses or locked-down federal laptops across every municipal fire boat and state wildlife office, UNH and OR&R committed to an open-source, zero-plugin web stack: University of Minnesota MapServer for WMS/raster rendering, OpenLayers for browser pan-zoom interaction, PostgreSQL with PostGIS for spatial queries, and FeatureServer for lightweight vector editing [@Jacobi_2008; @Braswell_2008_AAG; @Jacobi_2009_Geotools].
+
+Michele Jacobi, Nancy Kinner, Zachery Braswell, Rob Newman, Amy Merten, and I assembled the initial **Portsmouth Response** prototype covering the Piscataqua River, Seavey Island, and Great Bay estuary [@Schwehr_2007_PHRI; @Jacobi_2008]. On **June 27, 2007**, the team demonstrated live simulated response scenarios around Seavey Island and Great Bay [@Schwehr_2007_PHRI; @CCOM_2007_Report]. As the architecture proved usable beyond New Hampshire, NOAA renamed the platform **ERMA** and presented it at the April 2008 Association of American Geographers meeting [@Braswell_2008_AAG] and the May 2008 International Oil Spill Conference, where Jacobi and colleagues outlined the March 2008 launch schedule and June 2008 Portsmouth exercise [@Jacobi_2008].
+
+## Live AIS Telemetry, Binary Messaging, and `nowCOAST` {#sec-ais-nowcoast}
+
+<!-- claim:C-007 -->
+Alongside the web portal, my work at CCOM focused on turning raw maritime VHF radio packets into standardized operational layers. Starting with a single Shine Micro SR-162 dual-channel AIS receiver installed for Portsmouth Harbor, we outfitted UNH research vessels (*R/V Coastal Surveyor* and *R/V Cocheco*) and two Portsmouth Towing vessels with Class B transceivers and tapped into roughly 64 receive sites operated by the USCG Research and Development Center via my Python research decoder `noaadata` [@Schwehr_2006_USCG; @Schwehr_2011_KnowCoast; @Schwehr_2011_USHydro].
+
+Static vessel dots solved only half the problem. During exercises and research cruises, responders also needed dynamic exclusion zones, spill contours, and marine mammal alerts inside standardized maritime messages rather than emailed PDFs [@Schwehr_2011_KnowCoast; @Schwehr_2010_OCS]. Through IEEE Oceans 2007 spill simulations with USCG Pacific Area [@Schwehr_2007_Oceans], Stellwagen Bank North Atlantic right whale conservation telemetry [@hatch2008a; @McGillivary_2009], AIS traffic uncertainty modeling with Brian Calder [@calder2009], and international standardization culminating in IMO Safety of Navigation Circular `SN.1/Circ.289` on June 2, 2010 [@imo289], we demonstrated how Application-Specific Messages could carry environmental geometry cleanly across radio links. Meanwhile, CRRC funded integration of NOAA Coast Survey Development Laboratory's `nowCOAST` Web Map Service, streaming 30 dynamic meteorological, hydrodynamic, and buoy observation layers directly into ERMA [@Schwehr_2010_OCS].
+
+## Scaling to UNH RCC, Caribbean ERMA, and Portland SONS {#sec-scaling-2009}
+
+<!-- claim:C-008 -->
+By 2008–2009, ERMA had outgrown a desk Mac Mini in UNH lab space and migrated onto servers hosted at the UNH Research Computing Center (RCC) [@Schwehr_2011_USHydro; @CCOM_2008_Report]. NOAA stood up a regional Caribbean ERMA instance for Puerto Rico and connected it to the Coast Guard's emerging Nationwide Automatic Identification System (NAIS) feed [@Schwehr_2011_USHydro]. Parallel academic-agency preparedness also looked northward: in March 2008 CRRC co-directors Nancy Kinner and Amy Merten led the *Opening the Arctic Seas* workshop (published January 2009 for the Arctic Council's Arctic Marine Shipping Assessment), anticipating disaster mapping requirements as sea ice retreated [@CRRC_2009_Arctic] and laying conceptual groundwork for Arctic ERMA among today's eight regional sites [@NOAA_Arctic_ERMA; @ORR_ERMA_Hub].
+
+That operational progression culminated one month before Macondo. During the **March 2010 SONS drill** in Portland, Maine, ERMA ran live as a shared web COP for federal, state, and local exercise participants [@Schwehr_2011_USHydro; @NRT_SONS_2018_AAR]. Although some participants questioned the need for another catastrophic drill a month before any real emergency [@NRT_SONS_2018_AAR], the Portland exercise stressed database ingestion, user accounts, and multi-agency overlays just weeks before an actual blowout in the Gulf of Mexico [@Schwehr_2011_USHydro].
+
+::: {.author-verify}
+Specific operational details of the 2008–2009 Mac Mini to UNH RCC server migration and March 2010 Portland SONS preparation rest on `ushydro.tex` (`@Schwehr_2011_USHydro`), `@CCOM_2008_Report`, `@Schwehr_2011_AMSS`, and `@Schwehr_2011_COTF`. Confirm whether any unrecorded UNH RCC hardware specifications or host counts should be added or left intentionally general.
+:::
