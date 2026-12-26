@@ -83,8 +83,8 @@ def main() -> None:
         ax, 0.545, 0.68, 0.430, 0.16,
         "Observed Client Config (8 Portals)",
         "• Angular 21.2.5 SPA + OpenLayers (ol/proj)\n"
-        "• 8 regional portals on shared SPA\n"
-        "• RBAC: admin.site, arcgis_server_auth",
+        "• 8 regional portals; RBAC: admin.site &\n"
+        "  arcgis_server_authentication",
         "observed",
     )
     draw_box(
@@ -105,7 +105,7 @@ def main() -> None:
     )
     draw_box(
         ax, 0.545, 0.155, 0.430, 0.09,
-        "Unlocated Core Code [Unverified]",
+        "Unlocated Core Code [Unverified / Non-Public]",
         "0 ERMA UI/API repos in sampled orgs; SLAs gap.",
         "unverified",
     )

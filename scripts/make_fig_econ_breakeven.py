@@ -42,7 +42,7 @@ def main() -> None:
     high_levels = [10.0, 15.0, 20.0]
     cs_hi = ax.contour(X, Y, Z, levels=high_levels, colors="white", linewidths=1.25, linestyles="-")
     lbls_hi = ax.clabel(cs_hi, fmt="%.1f%%", inline=True, fontsize=8.4, colors="white",
-                        manual=[(215, 21.5), (140, 21.0), (105, 21.0)])
+                        manual=[(212, 21.2), (138, 20.8), (72, 14.5)])
     for t in lbls_hi:
         t.set_fontweight("bold")
         t.set_path_effects([pe.withStroke(linewidth=2.0, foreground="#0F172A")])
@@ -68,7 +68,7 @@ def main() -> None:
 
     notes = [
         (0.71, 0.25, "#FFF7ED", "#D55E00",
-         "Budget Disclosure Gap [Unverified]",
+         "Budget Disclosure Gap [Unverified / Non-Public]",
          "• Public OR&R/IAA pages do not isolate ERMA spend.\n"
          "• Left surface is parametric sensitivity only (no ROI fit)."),
         (0.39, 0.28, "#EFF6FF", "#0072B2",

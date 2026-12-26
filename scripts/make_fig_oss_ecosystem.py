@@ -66,12 +66,13 @@ def main() -> None:
         (0.515, 0.20, "#ECFDF5", "#009E73",
          "Companion Open AIS & Spatial Stack",
          "• schwehr/libais (Apache-2.0, 267 stars, Dec 6, 2026)\n"
-         "• ERMA web uses OpenLayers; backend uses PostGIS/MapServer"),
+         "• OpenLayers frontend; PostGIS/MapServer\n"
+         "  per ERMA Basic User Guide v5.1"),
         (0.27, 0.20, "#FFF7ED", "#D55E00",
          "Unlocated Core Code & Esri Coupling",
-         "• 0 ERMA UI/API repos in sampled public GitHub orgs\n"
-         "• ERMA 5.7 Esri Server + Survey123/QuickCapture\n"
-         "• Live SPA flags: admin.site & arcgis_server_auth"),
+         "• 0 ERMA UI/API repos in sampled GitHub orgs\n"
+         "• Esri Server + Survey123/QuickCapture (v5.7)\n"
+         "• Flags: admin.site, arcgis_server_authentication"),
         (0.025, 0.20, "#F8FAFC", "#475569",
          "SPDX Hygiene & SHARE IT Act (PL 118-187)",
          f"• {orig_counts['None']+fork_counts['None']} None + {orig_counts['NOASSERTION']+fork_counts['NOASSERTION']} NOASSERTION tags need cleanup\n"

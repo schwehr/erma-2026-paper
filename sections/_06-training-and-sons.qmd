@@ -33,4 +33,4 @@ Rigorous evaluation still encounters three clear public evidence gaps (`[Unverif
 
 1. Sampled NOAA accomplishment pages do not break out ERMA-101 enrollment counts, hands-on exam pass rates, or post-2023 USALearning completion statistics separate from overall OR&R training totals [@NOAA_Training_DPP; @NOAA_FY23_DPP].
 2. The Coast Guard's Spill of National Significance Exercise Reference Guide (SERG) was inaccessible via public federal links, and no post-2018 full-scale SONS AAR (2022–2026) was located in sampled public archives [@NRT_SONS_2018_AAR].
-3. The archived 2018 SONS After Action Report PDF on `nrt.org` was incomplete (allowing recovery of narrative text without full embedded visual figures) [@NRT_SONS_2018_AAR]. Published exercises therefore confirm functional tool-chain integration rather than longitudinal skill retention.
+3. The archived 2018 SONS After Action Report PDF on `nrt.org` was incomplete as retrieved (allowing recovery of narrative text without full embedded visual figures) [@NRT_SONS_2018_AAR]. Published exercises therefore confirm functional tool-chain integration rather than longitudinal skill retention.

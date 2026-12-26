@@ -43,15 +43,19 @@ def main() -> None:
 
     ax1.annotate(
         "0–10 km bin (5 km):\n176,910 pkts",
-        xy=(5, 176910), xytext=(55, 225000),
+        xy=(5, 176910), xytext=(24, 245000),
         arrowprops=dict(arrowstyle="->", color="#0F172A", lw=1.0),
         fontsize=8.3, fontweight="bold", color="#0F172A",
+        bbox=dict(boxstyle="round,pad=0.16", facecolor="white", edgecolor="none", alpha=0.92),
+        zorder=6,
     )
     ax1.annotate(
-        "85 km: 95,352 pkts",
-        xy=(85, 95352), xytext=(115, 118000),
+        "85 km:\n95,352 pkts",
+        xy=(85, 95352), xytext=(98, 118000),
         arrowprops=dict(arrowstyle="->", color="#0F172A", lw=1.0),
         fontsize=8.2, color="#0F172A",
+        bbox=dict(boxstyle="round,pad=0.16", facecolor="white", edgecolor="none", alpha=0.92),
+        zorder=6,
     )
     ax1.annotate(
         "195 → 225 km:\n8,658 → 1,941",

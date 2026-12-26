@@ -51,11 +51,11 @@ def main() -> None:
     ax.axvline(4.00, color="#94A3B8", ls="--", lw=1.0, zorder=1)
     ax.axvline(8.20, color="#94A3B8", ls="--", lw=1.0, zorder=1)
 
-    ax.text(2.00, 3.05, "Era I: Doctrine\n(1976–2005)", ha="center", va="center",
+    ax.text(2.00, 3.20, "Era I: Doctrine\n(1976–2005)", ha="center", va="center",
             fontsize=9.5, fontweight="bold", color="#334155")
-    ax.text(6.10, 3.05, "Era II: PHRI & DWH\n(2006–2011)", ha="center", va="center",
+    ax.text(6.10, 3.20, "Era II: PHRI & DWH\n(2006–2011)", ha="center", va="center",
             fontsize=9.5, fontweight="bold", color="#1E3A8A")
-    ax.text(10.88, 3.05, "Era III: Cloud SPA\n(2012–2026)", ha="center", va="center",
+    ax.text(10.88, 3.20, "Era III: Operational Scale &\nCloud SPA (2012–2026)", ha="center", va="center",
             fontsize=9.5, fontweight="bold", color="#334155")
 
     ax.plot([0.2, 13.35], [0, 0], color="#1E293B", lw=2.2, zorder=2)
@@ -75,7 +75,7 @@ def main() -> None:
         )
 
     ax.set_xlim(0.0, 13.55)
-    ax.set_ylim(-2.98, 3.38)
+    ax.set_ylim(-2.82, 3.55)
     ax.axis("off")
 
     legend_handles = [
@@ -98,7 +98,7 @@ def main() -> None:
         ha="center", fontsize=8.2, color="#475569",
     )
 
-    plt.tight_layout(rect=[0.01, 0.09, 0.99, 0.97])
+    plt.tight_layout(rect=[0.01, 0.055, 0.99, 0.97])
     out = Path("figures/fig-timeline.png")
     fig.savefig(out, dpi=300)
     plt.close(fig)

@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-26T09:52:00Z",
   "total_sources": 104,
-  "fulltext_verified": 82,
+  "fulltext_verified": 81,
   "metadata_or_secondary": 21,
   "sources": [
     {
@@ -338,7 +338,7 @@
       "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "p2_orr_about.raw",
-      "notes": "OR&R mandates, 1976/1999 origins, and FY2025 by-the-numbers"
+      "notes": "OR&R mandates, 1976/1999 origins, and 2025 Accomplishments by-the-numbers"
     },
     {
       "source_id": "S029",
@@ -792,7 +792,7 @@
       "sha256": "bb2c757b26a322b1a0fdebe14ec96a1b95dc0a345f93b7b0263bafc0497a160f",
       "bytes": 4847083,
       "evidence_tier": "[Federal / Agency-Published]",
-      "status": "verified",
+      "status": "verified_excerpt",
       "local_scratch_file": "ext_sons_nrt_2018.dat",
       "notes": "2018 SONS Executive Seminar AAR (truncated PDF: 4,847,083 of 5,155,148 bytes)"
     },
@@ -1253,5 +1253,5 @@
       "notes": "OR&R blog-index teaser excerpt posting Dec 4, 2026 FY2027 training schedule (>850 responders/planners over past year)"
     }
   ],
-  "verified_excerpt": 1
+  "verified_excerpt": 2
 }
