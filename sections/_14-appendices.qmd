@@ -1,19 +1,4 @@
-# Appendix A Inventory Summary of `HEADER.html` Archives {#sec-app-header .unnumbered}
-
-To ensure this retrospective draws systematically from my preserved UNH CCOM publications archive (`https://vislab-ccom.unh.edu/~schwehr/papers/HEADER.html`, retrieved December 26, 2026) [@Schwehr_HEADER], `research/header_manifest.json` pre-screened **66 out of 184 list entries** across the 1990–2018 index (59 included entries spanning 2006–2018 within the 66-item screened window `1998–2018`; 7 excluded control entries omitted as planetary robotics, adjacent GeoCoastPilot/wiki background, or three additional regional whale-detection and AIS presentations; and 118 unrelated robotics, geology, and unscreened annual/AIS items omitted prior to deep extraction). @tbl-app-header partitions all 66 screened entries by their exact manifest `header_li_index` values (`9 + 5 + 24 + 17 + 4 + 7 = 66`) across @sec-intro through @sec-parallel.
-
-| Cohort / Era | Count | Manifest `li` Indices & Anchors | Role in This Study |
-| :--- | :---: | :--- | :--- |
-| ERMA, DWH, & Hydrographic Keynotes (2007–2011) | 9 | `43–45, 47, 49, 50, 59, 62, 117` — [@Schwehr_2007_PHRI; @Schwehr_2010_CCOM_video; @Schwehr_2010_CCOM_slides; @Schwehr_2010_CCOM_bg; @Schwehr_2010_OCS; @Schwehr_2011_USHydro; @Schwehr_2011_KnowCoast; @Schwehr_2011_COTF; @Schwehr_2011_AMSS] | Primary PHRI/DWH empirical baselines and F1–F7 evidence |
-| UNH CCOM & CRRC Institutional Reports (2007–2011) | 5 | `39, 46, 74, 75, 92` — [@CCOM_2007_Report; @CCOM_2008_Report; @CRRC_2009_Arctic; @CCOM_2010_Report; @CCOM_2011_Report] | Independent annual dates (Jun 14 release; 2011 EM302 testing) |
-| PHRI Papers, AIS Binary Messaging, & IMO (2006–2011) | 24 | `41–42, 52–53, 55–56, 65–67, 69–70, 73, 76, 90–91, 106, 108–109, 111–113, 124–125, 130` — [@Schwehr_2006_USCG; @Schwehr_2007_Oceans; @Jacobi_2008; @Braswell_2008_AAG; @calder2009; @Jacobi_2009_Geotools; @McGillivary_2009; @imo289] | PHRI open stack, `noaadata` → IMO SN.1/Circ.289, `nowCOAST` layers |
-| WhaleAlert & Marine Conservation (2008–2016) | 17 | `8, 12, 14, 16, 19, 24, 33–34, 36, 40, 68, 72, 82, 88, 94–95, 101` — [@hatch2008a; @Robards_2016]; RTCM/NOAA right-whale AIS broadcasts | Operational AIS hazard broadcasts and maritime conservation |
-| Global Fishing Watch & Cloud (2015–2018) | 4 | `4, 6, 9, 11` — [@Schwehr_2017_GFW; @McCauley_2016; @Kroodsma_2018]; AIS Cloud Summit deck | Bridge from UNH AIS tracking to GFW/SkyTruth (@sec-parallel) |
-| Excluded Out-of-Scope / Duplicate Items (1998–2013) | 7 | `20, 77, 86, 100, 121, 160, 166` (Planetary robotics 1998/2000; GeoCoastPilot 2008; Whales & Wikis 2008; 3 regional whale-detection/AIS decks) | Logged transparently in `header_manifest.json` (`9+5+24+17+4+7 = 66`) |
-
-: Partition of the 66 pre-screened `HEADER.html` entries (out of 184 list items) inventoried in `research/header_manifest.json`. {#tbl-app-header tbl-colwidths="[26,8,38,28]"}
-
-# Appendix B Claim-Register Evidence Tier Audit (`C-001` to `C-041`) {#sec-app-claims .unnumbered}
+# Appendix A Claim-Register Evidence Tier Audit (`C-001` to `C-041`) {#sec-app-claims .unnumbered}
 
 The claim register (`research/claim_register.jsonl`) groups the manuscript's central thematic assertions and six explicit gap entries (five non-public agency gaps plus the `libais` license-provenance gap in `C-027`) alongside `AV-01`–`AV-07` author-check boundaries into 41 audited entries, summarized in @tbl-app-claims using the canonical evidence-tier labels defined in @tbl-evidence-tiers. All cited bibliography keys resolve cleanly against `references.bib`, while finer-grained supporting figures in @sec-intro through @sec-conclusions carry individual inline citations directly in prose and tables.
 
@@ -63,7 +48,7 @@ The claim register (`research/claim_register.jsonl`) groups the manuscript's cen
 
 : Audited entries (`C-001` to `C-041`) in `research/claim_register.jsonl` aligned to @tbl-evidence-tiers taxonomy. {#tbl-app-claims tbl-colwidths="[8,31,26,23,12]"}
 
-# Appendix C `NOAA-ORR-ERD` Public GitHub Repository Summary {#sec-app-oss .unnumbered}
+# Appendix B `NOAA-ORR-ERD` Public GitHub Repository Summary {#sec-app-oss .unnumbered}
 
 @tbl-app-oss provides the verified SPDX license accounting across all 54 public repositories observed under `https://github.com/NOAA-ORR-ERD` on December 26, 2026 [@NOAA_ORR_GitHub], including representative original packages active in NOAA spill response and modeling workflows.
 

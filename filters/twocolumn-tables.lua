@@ -1,7 +1,7 @@
 -- Convert Pandoc Table blocks in two-column LaTeX output from longtable into
 -- tabularx using \linewidth, while preserving AGU citeproc disambiguation inside
 -- table cells via an in-memory pandoc.utils.citeproc(tmp) pass.
--- Leave tables inside single-column Appendices (after #sec-app-header) as native
+-- Leave tables inside single-column Appendices (after any #sec-app-* heading) as native
 -- Pandoc longtables so multi-page tables split cleanly across pages.
 
 local function has_class(el, target)
@@ -194,7 +194,7 @@ function Pandoc(doc)
   return doc:walk({
     traverse = "topdown",
     Header = function(el)
-      if el.identifier == "sec-app-header" then
+      if el.identifier and el.identifier:match("^sec%-app%-") then
         in_appendix = true
       end
       return nil
