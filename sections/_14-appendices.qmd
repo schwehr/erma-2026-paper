@@ -4,9 +4,9 @@ To ensure this retrospective draws systematically from my preserved UNH CCOM pub
 
 | Cohort / Era | Count | Manifest `li` Indices & Anchors | Role in This Study |
 | :--- | :---: | :--- | :--- |
-| ERMA, DWH, & Hydrographic Keynotes (2007–2011) | 9 | `43–45, 47, 49, 50, 59, 62, 117` — [@Schwehr_2007_PHRI; @Schwehr_2010_CCOM_video; @Schwehr_2010_CCOM_slides; @Schwehr_2010_CCOM_bg; @Schwehr_2011_USHydro; @Schwehr_2011_KnowCoast; @Schwehr_2011_COTF; @Schwehr_2011_AMSS] | Primary PHRI/DWH empirical baselines and F1–F7 evidence |
+| ERMA, DWH, & Hydrographic Keynotes (2007–2011) | 9 | `43–45, 47, 49, 50, 59, 62, 117` — [@Schwehr_2007_PHRI; @Schwehr_2010_CCOM_video; @Schwehr_2010_CCOM_slides; @Schwehr_2010_CCOM_bg; @Schwehr_2010_OCS; @Schwehr_2011_USHydro; @Schwehr_2011_KnowCoast; @Schwehr_2011_COTF; @Schwehr_2011_AMSS] | Primary PHRI/DWH empirical baselines and F1–F7 evidence |
 | UNH CCOM & CRRC Institutional Reports (2007–2011) | 5 | `39, 46, 74, 75, 92` — [@CCOM_2007_Report; @CCOM_2008_Report; @CRRC_2009_Arctic; @CCOM_2010_Report; @CCOM_2011_Report] | Independent annual dates (Jun 14 release; 2011 EM302 testing) |
-| PHRI Papers, AIS Binary Messaging, & IMO (2006–2011) | 24 | `41–42, 52–53, 55–56, 65–67, 69–70, 73, 76, 90–91, 106, 108–109, 111–113, 124–125, 130` — [@Schwehr_2006_USCG; @Schwehr_2007_Oceans; @Jacobi_2008; @Braswell_2008_AAG; @calder2009; @Jacobi_2009_Geotools; @McGillivary_2009; @Schwehr_2010_OCS; @imo289] | PHRI open stack, `noaadata` -> IMO SN.1/Circ.289, `nowCOAST` layers |
+| PHRI Papers, AIS Binary Messaging, & IMO (2006–2011) | 24 | `41–42, 52–53, 55–56, 65–67, 69–70, 73, 76, 90–91, 106, 108–109, 111–113, 124–125, 130` — [@Schwehr_2006_USCG; @Schwehr_2007_Oceans; @Jacobi_2008; @Braswell_2008_AAG; @calder2009; @Jacobi_2009_Geotools; @McGillivary_2009; @imo289] | PHRI open stack, `noaadata` → IMO SN.1/Circ.289, `nowCOAST` layers |
 | WhaleAlert & Marine Conservation (2008–2016) | 17 | `8, 12, 14, 16, 19, 24, 33–34, 36, 40, 68, 72, 82, 88, 94–95, 101` — [@hatch2008a; @Robards_2016]; RTCM/NOAA right-whale AIS broadcasts | Operational AIS hazard broadcasts and maritime conservation |
 | Global Fishing Watch & Cloud (2015–2018) | 4 | `4, 6, 9, 11` — [@Schwehr_2017_GFW; @McCauley_2016; @Kroodsma_2018]; AIS Cloud Summit deck | Bridge from UNH AIS tracking to GFW/SkyTruth (@sec-parallel) |
 | Excluded Out-of-Scope / Duplicate Items (1998–2013) | 7 | `20, 77, 86, 100, 121, 160, 166` (Planetary robotics 1998/2000; GeoCoastPilot 2008; Whales & Wikis 2008; 3 regional whale-detection/AIS decks) | Logged transparently in `header_manifest.json` (`9+5+24+17+4+7 = 66`) |
@@ -15,51 +15,51 @@ To ensure this retrospective draws systematically from my preserved UNH CCOM pub
 
 # Appendix B Claim-Register Evidence Tier Audit (`C-001` to `C-041`) {#sec-app-claims .unnumbered}
 
-The claim register (`research/claim_register.jsonl`) groups the manuscript's central thematic assertions and six explicit gap entries (five non-public agency gaps plus the `libais` license-provenance gap in `C-027`) alongside `AV-01`–`AV-07` author-check boundaries into 41 audited entries, using the canonical evidence-tier labels defined in @tbl-evidence-tiers. All cited bibliography keys resolve cleanly against `references.bib`, while finer-grained supporting figures in @sec-intro through @sec-conclusions carry individual inline citations directly in prose and tables.
+The claim register (`research/claim_register.jsonl`) groups the manuscript's central thematic assertions and six explicit gap entries (five non-public agency gaps plus the `libais` license-provenance gap in `C-027`) alongside `AV-01`–`AV-07` author-check boundaries into 41 audited entries, summarized in @tbl-app-claims using the canonical evidence-tier labels defined in @tbl-evidence-tiers. All cited bibliography keys resolve cleanly against `references.bib`, while finer-grained supporting figures in @sec-intro through @sec-conclusions carry individual inline citations directly in prose and tables.
 
 | ID | Thematic Scope | Primary Citations | Evidence Tier | Flags |
 | :--- | :--- | :--- | :--- | :--- |
-| `C-001` | 1974–76 SOR team & Santa Barbara Cessna tests | @NOAA_Argo_Birth; @NOAA_Argo_Growth | `[NOAA / USCG-Published]` | — |
-| `C-002` | Dec 1976 *Argo Merchant* spill (~7.7M gal) | @NOAA_Argo_Incident; @NOAA_Argo_40yrs | `[NOAA / USCG-Published]` | — |
-| `C-003` | HAZMAT/SSCs, OSSM (1979), ESI post-Ixtoc 1 (1979), OR&R (1999) | @NOAA_Argo_Growth; @NOAA_Argo_Tools; @ORR_About_2026 | `[NOAA / USCG-Published]` | — |
-| `C-004` | *Exxon Valdez* (1989) -> OPA 90, OSLTF, NRDA | @NOAA_EVOS_Legacy; @ORR_About_2026; @NRT_SONS_Overview | `[NOAA / USCG-Published]` | — |
+| `C-001` | 1974–76 SOR team & Santa Barbara Cessna tests | @NOAA_Argo_Birth; @NOAA_Argo_Growth | `[Federal / Agency-Published]` | — |
+| `C-002` | Dec 1976 *Argo Merchant* spill (~7.7M gal) | @NOAA_Argo_Incident; @NOAA_Argo_40yrs | `[Federal / Agency-Published]` | — |
+| `C-003` | HAZMAT/SSCs, OSSM (1979), ESI post-Ixtoc 1 (1979), OR&R (1999) | @NOAA_Argo_Growth; @NOAA_Argo_Tools; @ORR_About_2026 | `[Federal / Agency-Published]` | — |
+| `C-004` | *Exxon Valdez* (1989) → OPA 90, OSLTF, NRDA | @NOAA_EVOS_Legacy; @ORR_About_2026; @NRT_SONS_Overview | `[Federal / Agency-Published]` | — |
 | `C-005` | Pre-ERMA VHF check-ins (15–30m), *Cosco Busan* | @Schwehr_2011_USHydro; @Schwehr_2010_CCOM_slides; @Schwehr_HEADER | `[Author-Archive]` | `Author Verify` |
-| `C-006` | Sept 2006 PHRI workshop & June 2007 demo | @Jacobi_2008; @Schwehr_2007_PHRI; @Braswell_2008_AAG; @CCOM_2007_Report | `[Peer-Reviewed; Author-Archive]` | — |
-| `C-007` | AIS binary msgs, IMO Circ.289, `nowCOAST` 30 layers | @Schwehr_2007_Oceans; @hatch2008a; @imo289; @Schwehr_2010_OCS | `[Peer-Reviewed; Author-Archive; Cited-Via-Primary]` | — |
+| `C-006` | Sept 2006 workshop, June 2007 demo, AAG framework & IOSC ERMA | @Jacobi_2008; @Schwehr_2007_PHRI; @Braswell_2008_AAG; @CCOM_2007_Report | `[Peer-Reviewed; Author-Archive]` | — |
+| `C-007` | AIS binary msgs, IMO Circ.289, `nowCOAST` 30 layers | @Schwehr_2007_Oceans; @McGillivary_2009; @hatch2008a; @imo289; @Schwehr_2010_OCS | `[Peer-Reviewed; Author-Archive; Cited-Via-Primary; CrossRef-Metadata]` | — |
 | `C-008` | 2008–09 RCC move, Caribbean ERMA, Portland SONS | @Schwehr_2011_USHydro; @CCOM_2008_Report; @CRRC_2009_Arctic | `[Author-Archive]` | `Author Verify` |
 | `C-009` | DWH Apr 24–Jul 2010: `libais` May 21, Jun 8/10 | @Schwehr_2011_USHydro; @Schwehr_2011_USHydro_src; @CCOM_2010_Report | `[Author-Archive]` | `Author Verify` |
 | `C-010` | Jun 11/14 Allen public responder-AIS mandate | @Schwehr_2011_USHydro; @CCOM_2010_Report | `[Author-Archive]` | `Author Verify` |
-| `C-011` | Five 2010 modes (`F1`–`F4`, `F6`) & benchmarks (`F5`, `F7`) | @Schwehr_2011_USHydro; @uscg-ispr-dwh2011; @Harati2007 | `[NOAA / USCG-Published; Author-Archive; Peer-Reviewed; Cited-Via-Primary]` | — |
-| `C-012` | Venice LA NAIS histogram (`176,910` at 0–10 km -> `1,941`; `5,294` at 275 km) | @Schwehr_2011_USHydro; @Schwehr_2011_USHydro_src | `[Author-Archive]` | — |
-| `C-013` | DIVER integration & Nixon (2014) index | @Nixon_2014; @NOAA_DIVER_2026 | `[NOAA / USCG-Published; CrossRef-Metadata]` | — |
+| `C-011` | Five 2010 modes (`F1`–`F4`, `F6`) & benchmarks (`F5`, `F7`) | @Schwehr_2011_USHydro; @uscg-ispr-dwh2011; @Harati2007 | `[Author-Archive; Peer-Reviewed; Cited-Via-Primary; Third-Party / Org-Summary]` | — |
+| `C-012` | Venice LA NAIS histogram (`176,910` at 0–10 km → `1,941`; `5,294` at 275 km) | @Schwehr_2011_USHydro; @Schwehr_2011_USHydro_src | `[Author-Archive]` | — |
+| `C-013` | DIVER integration & Nixon (2014) index | @Nixon_2014; @NOAA_DIVER_2026 | `[Federal / Agency-Published; CrossRef-Metadata]` | — |
 | `C-014` | Live SPA: Angular 21.2.5, REST, `wss://`, RBAC | @ERMA_Live_SPA | `[Observed-Live 2026-12]` | — |
-| `C-015` | 8 regional portals (incl. Gulf `/gulfofmexico/`) | @ORR_ERMA_Hub; @NOAA_Gulf_ERMA; @NOAA_Arctic_ERMA | `[NOAA / USCG-Published]` | — |
-| `C-016` | FISMA AWS architecture (v5.1 User Guide) | @ERMA_Guide_v51 | `[NOAA / USCG-Published]` | — |
-| `C-017` | Oct 2019 UI/API decouple & Dashboards | @ORR_ERMA_Tech; @Coady_2019_Upgrades; @NOAA_FY20_Acc | `[NOAA / USCG-Published]` | — |
-| `C-018` | ERMA 5.5, 5.6, and 5.7 (Nov 2026) features | @NOAA_ERMA_55; @NOAA_ERMA_56; @NOAA_ERMA_57 | `[NOAA / USCG-Published]` | — |
+| `C-015` | 8 regional portals (incl. Gulf `/gulfofmexico/`) | @ORR_ERMA_Hub; @NOAA_Gulf_ERMA; @NOAA_Arctic_ERMA | `[Federal / Agency-Published]` | — |
+| `C-016` | FISMA AWS architecture (v5.1 User Guide) | @ERMA_Guide_v51 | `[Federal / Agency-Published]` | — |
+| `C-017` | Oct 2019 UI/API decouple & Dashboards | @ORR_ERMA_Tech; @Coady_2019_Upgrades; @NOAA_FY20_Acc | `[Federal / Agency-Published]` | — |
+| `C-018` | ERMA 5.5, 5.6, and 5.7 (Nov 2026) features | @NOAA_ERMA_55; @NOAA_ERMA_56; @NOAA_ERMA_57 | `[Federal / Agency-Published]` | — |
 | `C-019` | Non-public ERMA core UI/API GitHub code gap | @ERMA_Live_SPA; @NOAA_ORR_GitHub | `[Unverified / Non-Public]` | `Explicit Gap` |
-| `C-020` | OR&R >2,000/yr, 1,100 (2025), & >850/yr cohorts | @NOAA_Training_DPP; @ORR_Training_Pages; @ORR_About_2026; @NOAA_FY27_Training_Blog | `[NOAA / USCG-Published]` | — |
-| `C-021` | FY20–23 training totals (4,016 -> 2,286/yr) | @NOAA_FY20_Acc; @NOAA_FY21_Acc; @NOAA_FY22_Acc; @NOAA_FY23_Acc; @NOAA_FY23_DPP | `[NOAA / USCG-Published]` | — |
+| `C-020` | OR&R >2,000/yr, 1,100 (2025), & >850/yr cohorts | @NOAA_Training_DPP; @ORR_Training_Pages; @ORR_About_2026; @NOAA_FY27_Training_Blog | `[Federal / Agency-Published]` | — |
+| `C-021` | FY20–23 training totals (4,016 → 2,286/yr) | @NOAA_FY20_Acc; @NOAA_FY21_Acc; @NOAA_FY22_Acc; @NOAA_FY23_Acc; @NOAA_FY23_DPP | `[Federal / Agency-Published]` | — |
 | `C-022` | Unpublished ERMA-101 pass rates / LMS metrics | @NOAA_Training_DPP; @NOAA_FY23_DPP | `[Unverified / Non-Public]` | `Explicit Gap` |
-| `C-023` | Pre-2010 & Portland 2010 SONS drill lineage | @NRT_SONS_Overview; @O_Malley_1999; @Drieu_2003; @Schwehr_2011_USHydro | `[NOAA / USCG-Published; Author-Archive; CrossRef-Metadata]` | — |
-| `C-024` | 2018 SONS AAR (80 pax, 17 agencies, Obs. 1.5) | @NRT_SONS_2018_AAR | `[NOAA / USCG-Published]` | — |
+| `C-023` | Pre-2010 & Portland 2010 SONS drill lineage | @NRT_SONS_Overview; @O_Malley_1999; @Drieu_2003; @Schwehr_2011_USHydro | `[Federal / Agency-Published; Author-Archive; CrossRef-Metadata]` | — |
+| `C-024` | 2018 SONS AAR (80 pax, 17 agencies, Obs. 1.5) | @NRT_SONS_2018_AAR | `[Federal / Agency-Published]` | — |
 | `C-025` | Post-2018 SONS AAR, inaccessible SERG & truncated PDF gap | @NRT_SONS_2018_AAR | `[Unverified / Non-Public]` | `Explicit Gap` |
 | `C-026` | 54 `NOAA-ORR-ERD` repos SPDX/fork/activity audit | @NOAA_ORR_GitHub | `[Observed-Live 2026-12]` | — |
 | `C-027` | `libais` Apache 2.0 (267 stars) vs. 2011 LGPLv3 | @libais; @Schwehr_2011_USHydro_src | `[Observed-Live 2026-12; Author-Archive]` | `Gap + Verify` |
-| `C-028` | Commercial Esri Server & Survey123/Carousel dependency | @ERMA_Live_SPA; @NOAA_ERMA_57; @ORR_ERMA_Tech | `[Observed-Live 2026-12; NOAA / USCG-Published]` | — |
+| `C-028` | Commercial Esri Server & Survey123/Carousel dependency | @ERMA_Live_SPA; @NOAA_ERMA_57; @ORR_ERMA_Tech | `[Observed-Live 2026-12; Federal / Agency-Published]` | — |
 | `C-029` | SHARE IT Act (PL 118-187 Secs. 3, 4, 7) | @SHARE_IT_Act_2024 | `[Statutory 2024]` | — |
-| `C-030` | ERMA-confirmed vs. broader OR&R incident record | @NOAA_Sandy_2012; @NOAA_Huntington_2021; @NOAA_ERMA_57 | `[NOAA / USCG-Published; CrossRef-Metadata]` | — |
-| `C-031` | FY20–23 & 2025 Accomplishments response/DARRP totals | @NOAA_DWH_PDARP; @NOAA_FY20_Acc; @NOAA_FY23_ARD; @ORR_About_2026 | `[NOAA / USCG-Published]` | — |
-| `C-032` | Verified field outages & standardization friction | @NOAA_Public_2015; @NOAA_Sandy_2012; @NOAA_Standalone_2013 | `[NOAA / USCG-Published]` | — |
+| `C-030` | ERMA-confirmed vs. broader OR&R incident record | @NOAA_Sandy_2012; @NOAA_Huntington_2021; @NOAA_ERMA_57 | `[Federal / Agency-Published; CrossRef-Metadata]` | — |
+| `C-031` | FY20–23 & 2025 Accomplishments response/DARRP totals | @NOAA_DWH_PDARP; @NOAA_FY20_Acc; @NOAA_FY23_ARD; @ORR_About_2026 | `[Federal / Agency-Published]` | — |
+| `C-032` | Verified field outages & standardization friction | @NOAA_Public_2015; @NOAA_Sandy_2012; @NOAA_Standalone_2013 | `[Federal / Agency-Published]` | — |
 | `C-033` | Undisclosed ERMA uptime SLAs & p99 API latency | @ORR_ERMA_Hub; @NRT_SONS_2018_AAR | `[Unverified / Non-Public]` | `Explicit Gap` |
-| `C-034` | USCG ALCOAST 120/18 & Feb 15, 2024 IAA signing | @USCG_ALCOAST_2018; @NOAA_IAA_2024 | `[NOAA / USCG-Published]` | — |
-| `C-035` | Interagency, GLCOE, FEMA, indigenous & API couplings | @Coady_2019_Upgrades; @NOAA_FY23_ERD; @NOAA_Arctic_ERMA; @NOAA_RULET | `[NOAA / USCG-Published; CrossRef-Metadata]` | — |
-| `C-036` | SkyTruth Cerulean, GFW Paolo summary, CleanSeaNet | @SkyTruth_Cerulean; @GFW_Paolo_2024_PR; @Paolo_2024; @EMSA_CleanSeaNet | `[Third-Party / Org-Summary; CrossRef-Metadata]` | — |
-| `C-037` | 3D Nation BCA, BP $16B & settlement transfer scales | @NOAA_3DNation_BCA; @NOAA_DWH_PDARP; @BP2011; @Etkin_2005 | `[NOAA / USCG-Published; CrossRef-Metadata]` | — |
+| `C-034` | USCG ALCOAST 120/18 & Feb 15, 2024 IAA signing | @USCG_ALCOAST_2018; @NOAA_IAA_2024 | `[Federal / Agency-Published]` | — |
+| `C-035` | Interagency, GLCOE, FEMA, indigenous & API couplings | @Coady_2019_Upgrades; @NOAA_FY23_ERD; @NOAA_Arctic_ERMA; @NOAA_RULET | `[Federal / Agency-Published; CrossRef-Metadata]` | — |
+| `C-036` | SkyTruth Cerulean, GFW Paolo summary, CleanSeaNet | @SkyTruth_About; @SkyTruth_DWH_2010; @SkyTruth_Cerulean; @GFW_Paolo_2024_PR; @Paolo_2024; @EMSA_CleanSeaNet; @Robards_2016 | `[Peer-Reviewed; Third-Party / Org-Summary; CrossRef-Metadata]` | — |
+| `C-037` | 3D Nation BCA, BP $16B & settlement transfer scales | @NOAA_3DNation_BCA; @NOAA_DWH_PDARP; @BP2011; @Schwehr_2011_USHydro; @Etkin_2005 | `[Federal / Agency-Published; Cited-Via-Primary; CrossRef-Metadata]` | — |
 | `C-038` | Undisclosed isolated ERMA lifecycle O&M budget | @ORR_About_2026; @NOAA_IAA_2024 | `[Unverified / Non-Public]` | `Explicit Gap` |
-| `C-039` | RULET 87 priority wrecks monitored by NESDIS SAB | @NOAA_RULET; @NOAA_Gulf_ERMA | `[NOAA / USCG-Published]` | — |
+| `C-039` | RULET 87 priority wrecks monitored by NESDIS SAB | @NOAA_RULET; @NOAA_Gulf_ERMA | `[Federal / Agency-Published]` | — |
 | `C-040` | Google 2012 transition, GFW 2016 deck, 2026 COI | @Schwehr_2017_GFW; @Schwehr_2011_USHydro; @Robards_2016 | `[Author-Archive; Peer-Reviewed]` | `Author Verify` |
-| `C-041` | Ten prevention-prioritized evolution pathways | @Paolo_2024; @SkyTruth_Cerulean; @SHARE_IT_Act_2024; @NOAA_ORR_GitHub | `[Observed-Live 2026-12; Third-Party / Org-Summary; CrossRef-Metadata; Statutory 2024]` | — |
+| `C-041` | Ten prevention-prioritized evolution pathways | @GFW_Paolo_2024_PR; @SkyTruth_Cerulean; @SHARE_IT_Act_2024; @NOAA_ORR_GitHub | `[Observed-Live 2026-12; Federal / Agency-Published; Author-Archive; Third-Party / Org-Summary; CrossRef-Metadata; Statutory 2024]` | — |
 
 : Audited entries (`C-001` to `C-041`) in `research/claim_register.jsonl` aligned to @tbl-evidence-tiers taxonomy. {#tbl-app-claims tbl-colwidths="[8,31,26,23,12]"}
 

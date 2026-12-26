@@ -2,7 +2,7 @@
   "generated_at": "2026-12-26T09:52:00Z",
   "total_sources": 104,
   "fulltext_verified": 82,
-  "metadata_or_secondary": 20,
+  "metadata_or_secondary": 21,
   "sources": [
     {
       "source_id": "S001",
@@ -11,7 +11,7 @@
       "retrieved_at": "2026-12-26T09:05:26Z",
       "sha256": "8c997932edfe45a372e3271e61f4fc762ac8dbecfecb3a5dc16c87542f577978",
       "bytes": 2017278,
-      "evidence_tier": "[Author-Archive 2011]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "2011-schwehr-ushydro-dwh.pdf",
       "notes": "Primary US Hydro 2011 PDF paper"
@@ -23,7 +23,7 @@
       "retrieved_at": "2026-12-26T09:05:26Z",
       "sha256": "bf62be71ed106c3a5f75df2ed809130d05a82a94946c6917e9a5cc748f65ef32",
       "bytes": 5445867,
-      "evidence_tier": "[Author-Archive 2011]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "2011-schwehr-ushydro-dwh.tar.bz2",
       "notes": "US Hydro 2011 LaTeX, BibTeX, LICENSE, and empirical data archive"
@@ -35,7 +35,7 @@
       "retrieved_at": "2026-12-26T09:05:43Z",
       "sha256": "ffabd110460d8a2f37bc2e3afb9436c4a98dbf186945b1fc4e4e4257bfa69faf",
       "bytes": 5534585,
-      "evidence_tier": "[Author-Archive 2011]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "ushydro2011_slides.pdf",
       "notes": "US Hydro 2011 Google Slides PDF export"
@@ -47,7 +47,7 @@
       "retrieved_at": "2026-12-26T09:05:44Z",
       "sha256": "e78039c8452eee14f6739c61700018853b27145c4191742979c2fd95374aca8a",
       "bytes": 41853,
-      "evidence_tier": "[Author-Archive 2010]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "ccom2010_erma_slides.txt",
       "notes": "Sept 24, 2010 CCOM Seminar ERMA slides and speaker notes"
@@ -59,7 +59,7 @@
       "retrieved_at": "2026-12-26T09:06:36Z",
       "sha256": "1051927737aa887dd04c777bf64ed53d351fc0f950dd5eb9cee5e0e19194ff2e",
       "bytes": 1649737,
-      "evidence_tier": "[Author-Archive 2010]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "ccom2010_bg_pub.html",
       "notes": "Sept 24, 2010 CCOM Seminar BackgroundSlides (69 slides decoded)"
@@ -71,7 +71,7 @@
       "retrieved_at": "2026-12-26T09:06:06Z",
       "sha256": "327b0e1a673799fe84edbc4359461a445c282190966c48b2e295e5f6c18bb9d9",
       "bytes": 88153,
-      "evidence_tier": "[Author-Archive 2010]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "ccom2010_video_transcript.txt",
       "notes": "YouTube VTT caption transcript (66m26s) of CCOM Sept 24, 2010 seminar"
@@ -83,7 +83,7 @@
       "retrieved_at": "2026-12-26T09:07:27Z",
       "sha256": "2762e9945bfd494d3d8b5e15be95e920e009d0ef1ddcb1bcabd1a2259709bc6a",
       "bytes": 3933,
-      "evidence_tier": "[Author-Archive 2010]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "ocs2010_pub_slides_decoded.txt",
       "notes": "CCOM NOAA OCS Review slides (30 nowCOAST WMS layers)"
@@ -95,7 +95,7 @@
       "retrieved_at": "2026-12-26T09:07:26Z",
       "sha256": "df6e8b9820ccdf160301b1d1568ab5e86f17974b2e9db42f5ff94c02f53dc9a4",
       "bytes": 4735,
-      "evidence_tier": "[Author-Archive 2007]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "phri2007_pub_slides_decoded.txt",
       "notes": "Portsmouth Harbor Response Initiative demo slides (2007)"
@@ -107,7 +107,7 @@
       "retrieved_at": "2026-12-26T09:07:27Z",
       "sha256": "137ee4e4387a6848be67304d2240179ee7f52b47c6d58e1757156cda58105be4",
       "bytes": 2318,
-      "evidence_tier": "[Author-Archive 2006]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "uscg2006_pub_slides_decoded.txt",
       "notes": "Marine AIS USCG Portsmouth NH 2006 slides"
@@ -119,7 +119,7 @@
       "retrieved_at": "2026-12-26T09:06:12Z",
       "sha256": "d0233083ec232c8f46d323fa813e2995f6349fd047f4a5e3b9563f95b3f4fa32",
       "bytes": 6943,
-      "evidence_tier": "[Author-Archive 2011]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "cotf2011_update.txt",
       "notes": "CCOM COTF May 11, 2011 update (S-1xx, Navy BAG, SONS 2010)"
@@ -131,7 +131,7 @@
       "retrieved_at": "2026-12-26T09:06:04Z",
       "sha256": "a702521168746c91ac94d79241a6712b3c4137e86e7a9ac3fe6937427433b83d",
       "bytes": 13301,
-      "evidence_tier": "[Author-Archive 2011]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "knowcoast2011_erma.txt",
       "notes": "UNH Know the Coast 2011 ERMA slides (Class B & Cosco Busan)"
@@ -143,7 +143,7 @@
       "retrieved_at": "2026-12-26T09:05:25Z",
       "sha256": "c79a255305546e0ba70db0e7cf9f1c8c6b92825cb3d506d510dac446d74d2f5c",
       "bytes": 65507,
-      "evidence_tier": "[Author-Archive 2017]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "HEADER.html",
       "notes": "Kurt Schwehr UNH CCOM publications index"
@@ -155,7 +155,7 @@
       "retrieved_at": "2026-12-26T09:05:27Z",
       "sha256": "b772a5d6826be74ac9833a03b50ba79e0d46c3ddf92f1a1a41d57b4086cc6a10",
       "bytes": 3648613,
-      "evidence_tier": "[Peer-Reviewed 2008]",
+      "evidence_tier": "[Peer-Reviewed]",
       "status": "verified",
       "local_scratch_file": "20080507-Jacobi_IOSC_paper.pdf",
       "notes": "Jacobi et al. (2008) IOSC ERMA paper (DOI: 10.7901/2169-3358-2008-1-881)"
@@ -167,7 +167,7 @@
       "retrieved_at": "2026-12-26T09:05:29Z",
       "sha256": "78dc8e00585013ab22102e7ba424885c4074e7f4414922d47ddac2ea3acb6048",
       "bytes": 3032,
-      "evidence_tier": "[Author-Archive 2009]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "2009-jacobi-geotools.txt",
       "notes": "Jacobi et al. (2009) Coastal GeoTools abstract"
@@ -179,7 +179,7 @@
       "retrieved_at": "2026-12-26T09:05:29Z",
       "sha256": "1022e2b5b16fd8bd42a158eb216a958673ffb39fcba13b2eaec426d6b86f85b4",
       "bytes": 1800,
-      "evidence_tier": "[Author-Archive 2008]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "braswell2008-aag.txt",
       "notes": "Braswell et al. (2008) AAG Open Geoscience abstract"
@@ -191,7 +191,7 @@
       "retrieved_at": "2026-12-26T09:05:29Z",
       "sha256": "4ceb0c2e2e7a2141428423e5f09203cfe5fab078b0471b62ec938a7ac5bcff91",
       "bytes": 849499,
-      "evidence_tier": "[Peer-Reviewed 2007]",
+      "evidence_tier": "[Peer-Reviewed]",
       "status": "verified",
       "local_scratch_file": "SchwehrMcGillivaryOceansMTS2007.pdf",
       "notes": "Schwehr & McGillivary (2007) Oceans MTS/IEEE paper"
@@ -203,7 +203,7 @@
       "retrieved_at": "2026-12-26T09:05:31Z",
       "sha256": "7a8d18098b7281cba56a7c9d793da470fc441af473365dfa0d481902317a7be5",
       "bytes": 654230,
-      "evidence_tier": "[Peer-Reviewed 2009]",
+      "evidence_tier": "[Peer-Reviewed]",
       "status": "verified",
       "local_scratch_file": "2009ushydro-calder_schwehr_AIS_Traffic_Analysis.pdf",
       "notes": "Calder & Schwehr (2009) US Hydro AIS Traffic Analysis"
@@ -215,7 +215,7 @@
       "retrieved_at": "2026-12-26T09:05:32Z",
       "sha256": "779d5d441cf499af37af1a1b341cc2d36e000fc56ec1fa8da746b94e934de4ac",
       "bytes": 22722584,
-      "evidence_tier": "[Author-Archive 2011]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "2011-schwehr-amss-dwh-lessons.pptx",
       "notes": "Schwehr (Jan 19, 2011) AMSS ERMA & GeoPlatform slides"
@@ -227,7 +227,7 @@
       "retrieved_at": "2026-12-26T09:05:33Z",
       "sha256": "13971076e49b3709036543683bcfc89a5078abe1d3d1561ba84765ffaf315009",
       "bytes": 8022706,
-      "evidence_tier": "[Peer-Reviewed 2016]",
+      "evidence_tier": "[Peer-Reviewed]",
       "status": "verified",
       "local_scratch_file": "2016-RobardsEtAl-AIS-conservation.pdf",
       "notes": "Robards et al. (2016) Bulletin of Marine Science AIS review"
@@ -239,7 +239,7 @@
       "retrieved_at": "2026-12-26T09:05:30Z",
       "sha256": "c34c84b0a79b0dce4cc6567fd8ce47b7119f65d75f4c8e97f3f0d26ffd72ea9d",
       "bytes": 5003857,
-      "evidence_tier": "[NOAA-Published 2009]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "200901-arctic_summit_report_final.pdf",
       "notes": "UNH CRRC Opening the Arctic Seas workshop report"
@@ -251,7 +251,7 @@
       "retrieved_at": "2026-12-26T09:05:37Z",
       "sha256": "02d764b9509086144c0640ecdd1b413d65d7c03161775d5989f1fe77b19e3932",
       "bytes": 245741,
-      "evidence_tier": "[Academic-Report 2008]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "2007_ccom_progressReport.txt",
       "notes": "UNH CCOM/JHC 2007 Performance and Progress Report"
@@ -263,7 +263,7 @@
       "retrieved_at": "2026-12-26T09:05:36Z",
       "sha256": "a760d06f6230a6ae6baab327cd09447e505acba0e9464980e9a0b03b9117f302",
       "bytes": 273705,
-      "evidence_tier": "[Academic-Report 2009]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "2008_ccom_progressReport.txt",
       "notes": "UNH CCOM/JHC 2008 Performance and Progress Report"
@@ -275,7 +275,7 @@
       "retrieved_at": "2026-12-26T09:05:37Z",
       "sha256": "b73cce805696927e9a3d7868804a42cf3052d474a5f8563d18d9b491194b2e9e",
       "bytes": 391004,
-      "evidence_tier": "[Academic-Report 2011]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "2010_ccom_progressReport.txt",
       "notes": "UNH CCOM/JHC 2010 Performance and Progress Report"
@@ -287,7 +287,7 @@
       "retrieved_at": "2026-12-26T09:05:36Z",
       "sha256": "4a634e4b434a19ec33981a6b0a7bd96c29dbfefb56a96f58fd320f83eaaf6319",
       "bytes": 425386,
-      "evidence_tier": "[Academic-Report 2012]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "2011_ccom_progressReport.txt",
       "notes": "UNH CCOM/JHC 2011 Performance and Progress Report"
@@ -299,7 +299,7 @@
       "retrieved_at": "2026-12-26T09:06:19Z",
       "sha256": "6366f5d532b7c0abb2b693222d0c97fce8fdea4459fc59839c4d3eaa6028b4fa",
       "bytes": 13219,
-      "evidence_tier": "[Author-Archive 2016]",
+      "evidence_tier": "[Author-Archive]",
       "status": "verified",
       "local_scratch_file": "gfw2017_timeline.txt",
       "notes": "AIS and Ship Tracking For Good / My Timeline of Global Fishing Watch (draft Sept 2016)"
@@ -323,7 +323,7 @@
       "retrieved_at": "2026-12-26T09:08:49Z",
       "sha256": "a31f63e00a28d8740e4d432c60f13e67508038eadb853164a3ab2f3c45202a0a",
       "bytes": 10371143,
-      "evidence_tier": "[NOAA-Published 2023/2025]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "ERMA_Basic_User_Guide.pdf",
       "notes": "ERMA Basic User Guide Version 5.1"
@@ -335,7 +335,7 @@
       "retrieved_at": "2026-12-26T09:14:47Z",
       "sha256": "2352600089f4c810df3f8e4ab800edb367864ee7e19128333673ab0f08d5d157",
       "bytes": 47444,
-      "evidence_tier": "[NOAA-Published 2026]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "p2_orr_about.raw",
       "notes": "OR&R mandates, 1976/1999 origins, and FY2025 by-the-numbers"
@@ -347,7 +347,7 @@
       "retrieved_at": "2026-12-26T09:18:06Z",
       "sha256": "e668f8811af7aa63dca0f6c0299a70d73ccdc503a2c69606ce339c7df4185f4a",
       "bytes": 46319,
-      "evidence_tier": "[NOAA-Published 2026]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "p6_erma_hub.raw",
       "notes": "ERMA overview and 8 live regional portals"
@@ -359,7 +359,7 @@
       "retrieved_at": "2026-12-26T09:08:48Z",
       "sha256": "633839c2f7e634ebf29eb1c4e068272de102f7122a4f274a2be0f8bd94d06936",
       "bytes": 4173,
-      "evidence_tier": "[NOAA-Published 2019]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "orr_tech_info_clean.txt",
       "notes": "Technical Information about ERMA (May 1, 2019 baseline)"
@@ -371,7 +371,7 @@
       "retrieved_at": "2026-12-26T09:15:01Z",
       "sha256": "ef511832c2f660ff328524f563d84ce9cdc5fd025cdc9477412a4452250474b6",
       "bytes": 161815,
-      "evidence_tier": "[NOAA-Published 2019]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "redir2_acc_7.raw",
       "notes": "Oct 2019 ERMA UI/server decoupling, API & Dashboards"
@@ -383,7 +383,7 @@
       "retrieved_at": "2026-12-26T09:11:14Z",
       "sha256": "451eea11a838cc8ab33f15bb9dd8d6c9c307bad09ef20f15d922a04310d7d87d",
       "bytes": 45358,
-      "evidence_tier": "[NOAA-Published 2025]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "ext_erma_55.dat",
       "notes": "ERMA 5.5 Release (May 5, 2025)"
@@ -395,7 +395,7 @@
       "retrieved_at": "2026-12-26T09:47:51Z",
       "sha256": "01c4dc0d9dced80c8d2ac6319e2a4414efc84f890aea5c8cd8b480518289ca4b",
       "bytes": 161206,
-      "evidence_tier": "[NOAA-Published 2026]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "p8_erma56_post.raw",
       "notes": "ERMA 5.6 Release (March 3, 2026 direct post)"
@@ -407,7 +407,7 @@
       "retrieved_at": "2026-12-26T09:11:12Z",
       "sha256": "df253aa26eae5c70b62afd9914df166ac3ff113c378993b4a45141571bae757b",
       "bytes": 158695,
-      "evidence_tier": "[NOAA-Published 2026]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "ext_erma_57_a.dat",
       "notes": "ERMA 5.7 Release (Nov 5, 2026)"
@@ -419,7 +419,7 @@
       "retrieved_at": "2026-12-26T09:11:10Z",
       "sha256": "f325361931057b662711a9b5fa8876dbb452f29f35f9429ef71369c2b22f42cc",
       "bytes": 45985,
-      "evidence_tier": "[NOAA-Published 2016/2024]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "ext_argo_growth.dat",
       "notes": "Argo Merchant 1976 & SSC/SOR/HAZMAT origin"
@@ -431,7 +431,7 @@
       "retrieved_at": "2026-12-26T09:11:10Z",
       "sha256": "f43358f7b8fe8f52a3205176fe37901b6cfe65663bbdd735f13c2bd35a0b0449",
       "bytes": 46664,
-      "evidence_tier": "[NOAA-Published 2016/2024]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "ext_argo_birth.dat",
       "notes": "Jerry Galt & Peter Grose 1974-1976 SOR team narrative"
@@ -443,7 +443,7 @@
       "retrieved_at": "2026-12-26T09:11:11Z",
       "sha256": "b843f256553d93e0823d5903b5e175b160112cc2266fa6ac8866afcb4f9db376",
       "bytes": 42024,
-      "evidence_tier": "[NOAA-Published 2016/2024]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "ext_argo_40yrs.dat",
       "notes": "40 years after Argo Merchant (ERD, ARD, DARRP)"
@@ -455,7 +455,7 @@
       "retrieved_at": "2026-12-26T09:11:11Z",
       "sha256": "db849fa6dd29368015945108a32edc55da626c9ca8bdd6db0430b794ec3fd92a",
       "bytes": 45359,
-      "evidence_tier": "[NOAA-Published 2016/2024]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "ext_argo_tools.dat",
       "notes": "40 years of spill technology (OSSM 1979 -> GNOME 1999, ESI, UAS)"
@@ -467,7 +467,7 @@
       "retrieved_at": "2026-12-26T09:08:51Z",
       "sha256": "8b51ee34a05b48202a39032efad8fc3ddb43de173412ac81e5aced08f3d17f34",
       "bytes": 3343,
-      "evidence_tier": "[NOAA-Published 2026]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "orr_argo_merchant_clean.txt",
       "notes": "Argo Merchant grounding and spill facts (183,000 bbl No. 6)"
@@ -479,7 +479,7 @@
       "retrieved_at": "2026-12-26T09:15:04Z",
       "sha256": "0c445dacd0703fb6cebb4f727d77fafb399d4c89b310370159d32a703442cd09",
       "bytes": 42147,
-      "evidence_tier": "[NOAA-Published 2019]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "redir2_ev_1.raw",
       "notes": "Exxon Valdez & OPA 90 legacy"
@@ -491,7 +491,7 @@
       "retrieved_at": "2026-12-26T09:11:16Z",
       "sha256": "4dc9f980a13e75f6b15f001dc2522332db7743f70b2420234c35bbc5d138718b",
       "bytes": 14046,
-      "evidence_tier": "[USCG-Published 2018]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "ext_erma_2018_alcoast.dat",
       "notes": "ACN 120/18 USCG-NOAA ERMA Interagency Agreement (Nov 7, 2018)"
@@ -503,7 +503,7 @@
       "retrieved_at": "2026-12-26T09:11:15Z",
       "sha256": "aaa1ae1c081e422fe124b50d945d9e69c6b931a4795c903cfd19ea1910364edb",
       "bytes": 41008,
-      "evidence_tier": "[NOAA-Published 2024]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "ext_erma_2024_iaa.dat",
       "notes": "Feb 15, 2024 USCG-NOAA ERMA Interagency Agreement commemoration"
@@ -515,7 +515,7 @@
       "retrieved_at": "2026-12-26T09:11:19Z",
       "sha256": "2a75afc9433f0054d17d6416913450930f49849538c22b9d5f28709b087a86d9",
       "bytes": 48687,
-      "evidence_tier": "[NOAA-Published 2013]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "ext_erma_standalone.dat",
       "notes": "Standalone ERMA / BSEE development & planned Sept 2013 Arctic Shield"
@@ -527,7 +527,7 @@
       "retrieved_at": "2026-12-26T09:14:15Z",
       "sha256": "d925bd671233698bfde837152a73b6db74ad300bcfbb460deb0ac2546d0c5a20",
       "bytes": 46458,
-      "evidence_tier": "[NOAA-Published 2015]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "redir_noaa_erma_gaps.raw",
       "notes": "Public ERMA layers (>1,500 DWH, >5,000 total) & USCG Arctic Technology Evaluation"
@@ -539,7 +539,7 @@
       "retrieved_at": "2026-12-26T09:14:03Z",
       "sha256": "ede684b90de4023981667089a806435bd0fd8754dba35e669dbe257dbf44984c",
       "bytes": 50324,
-      "evidence_tier": "[NOAA-Published 2012]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "redir_orr_sandy_3.raw",
       "notes": "Hurricane Sandy Atlantic ERMA & Photologger workflow"
@@ -551,7 +551,7 @@
       "retrieved_at": "2026-12-26T09:14:01Z",
       "sha256": "352f2566ae1c8c1790a4cddef110521051bf156befffcc6f1865f0b4f23f2293",
       "bytes": 53897,
-      "evidence_tier": "[NOAA-Published 2019]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "redir_orr_golden_ray_1.raw",
       "notes": "M/V Golden Ray capsizing ERMA COP deployment"
@@ -563,7 +563,7 @@
       "retrieved_at": "2026-12-26T09:11:17Z",
       "sha256": "f0897ef6c5f3c7d5fb5ea43e2611b2be4db50116942a1640bf3fc50f49664bf8",
       "bytes": 43554,
-      "evidence_tier": "[NOAA-Published 2021]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "ext_erma_huntington.dat",
       "notes": "Oct 2021 Huntington Beach ERMA SCAT Dashboard & UAS"
@@ -575,7 +575,7 @@
       "retrieved_at": "2026-12-26T09:15:03Z",
       "sha256": "ddc964d53191291cf226b688e750bd7fd8b4c844e1520c3b106c4cad13512e94",
       "bytes": 20166,
-      "evidence_tier": "[NOAA-Published 2022]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "redir2_ever_9.raw",
       "notes": "M/V Ever Forward grounding IncidentNews 10428 (SSC notification)"
@@ -587,7 +587,7 @@
       "retrieved_at": "2026-12-26T09:15:01Z",
       "sha256": "955bdaf1ce3f0a45c3c19d7b41edb01dc1264920e0793d7892aa364efe44f49f",
       "bytes": 168785,
-      "evidence_tier": "[NOAA-Published 2023]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "redir2_maui_3.raw",
       "notes": "Hurricane Idalia ERMA Area Command, Lahaina, Pacific Producer"
@@ -599,7 +599,7 @@
       "retrieved_at": "2026-12-26T09:31:38Z",
       "sha256": "9f6ecf9c653de324c7d858f6f767e3f7e35ce9f9dd79c8dff46d00d073dcdb72",
       "bytes": 182316,
-      "evidence_tier": "[NOAA-Published 2024]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "p7_ops_maui_blog.raw",
       "notes": "CY2023 OR&R summary (162 incidents, 87 fire-damaged Lahaina vessels)"
@@ -611,7 +611,7 @@
       "retrieved_at": "2026-12-26T09:15:03Z",
       "sha256": "f07c20521cb4094b76f53ccb17f360c3d8f50b803480bf973e4f45de491a6b3f",
       "bytes": 46331,
-      "evidence_tier": "[NOAA-Published 2023]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "redir2_mpog_5.raw",
       "notes": "MPOG 11015 offshore pipeline spill (~1.1M gal potential)"
@@ -623,7 +623,7 @@
       "retrieved_at": "2026-12-26T09:11:18Z",
       "sha256": "de5fa6a9c55bf52a7a620b356e53654ffde20068f00c07ba35eaede6eed469af",
       "bytes": 188388,
-      "evidence_tier": "[NOAA-Published 2024]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "ext_erma_key_bridge.dat",
       "notes": "Francis Scott Key Bridge NOS IMT / SSC response"
@@ -635,7 +635,7 @@
       "retrieved_at": "2026-12-26T09:14:58Z",
       "sha256": "c570f48ce1f1666741bc811df37b4ef854cc84b82d3c3a7c79766df996c7d907",
       "bytes": 84846,
-      "evidence_tier": "[NOAA-Published 2020]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "redir2_acc_1.raw",
       "notes": "OR&R FY2020 Accomplishments Report"
@@ -647,7 +647,7 @@
       "retrieved_at": "2026-12-26T09:14:59Z",
       "sha256": "a1ff7cd8ac636fd859e88c640b198c3b6ef087684a9d8f9b84bbbdcab68dfb67",
       "bytes": 82248,
-      "evidence_tier": "[NOAA-Published 2021]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "redir2_acc_2.raw",
       "notes": "OR&R FY2021 Accomplishments Report"
@@ -659,7 +659,7 @@
       "retrieved_at": "2026-12-26T09:15:56Z",
       "sha256": "364d5523834acd35bd77c781c2017a14d5b74ce228e32be06cce657807dcb9fe",
       "bytes": 43745,
-      "evidence_tier": "[NOAA-Published 2022]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "p4_acc_2022.raw",
       "notes": "OR&R FY2022 Accomplishments Report"
@@ -671,7 +671,7 @@
       "retrieved_at": "2026-12-26T09:15:57Z",
       "sha256": "1aa413f61289a0e835921d43ca6dd8ab4d26ebe9aba2b016298600c57d3a9e62",
       "bytes": 44303,
-      "evidence_tier": "[NOAA-Published 2023]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "p4_acc_2023.raw",
       "notes": "OR&R FY2023 Accomplishments summary page"
@@ -683,7 +683,7 @@
       "retrieved_at": "2026-12-26T09:16:24Z",
       "sha256": "0be5c14d7e3aeaa417b6294d95cfabc75cb7ac4c929266197d0ca4d91b6afba0",
       "bytes": 53021,
-      "evidence_tier": "[NOAA-Published 2023]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "p5_fy23_spills.raw",
       "notes": "OR&R FY2023 Emergency Response Division subpage"
@@ -695,7 +695,7 @@
       "retrieved_at": "2026-12-26T09:16:25Z",
       "sha256": "74df8d1d1ebfa084a811baeadb5fcd7b0ff9498ba435a2fd108aaca53282bd21",
       "bytes": 51599,
-      "evidence_tier": "[NOAA-Published 2023]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "p5_fy23_restor.raw",
       "notes": "OR&R FY2023 Assessment and Restoration Division subpage"
@@ -707,7 +707,7 @@
       "retrieved_at": "2026-12-26T09:16:25Z",
       "sha256": "550dc984442b6bae42523dcfcb610abbdf22ebe57b6ae81e074cc21e9f51e39b",
       "bytes": 47422,
-      "evidence_tier": "[NOAA-Published 2023]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "p5_fy23_prep.raw",
       "notes": "OR&R FY2023 Disaster Preparedness Program subpage"
@@ -719,7 +719,7 @@
       "retrieved_at": "2026-12-26T09:15:57Z",
       "sha256": "311853643e2c6d95159c2dff09356f0fb83caf231eac2668b3c2c9c79c799631",
       "bytes": 89172,
-      "evidence_tier": "[NOAA-Published 2026]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "p4_diver_spec.raw",
       "notes": "DIVER Data Catalog, Explorer, ERDDAP, and ERMA links"
@@ -731,7 +731,7 @@
       "retrieved_at": "2026-12-26T09:18:04Z",
       "sha256": "e52f07fc510d882089b5cdf6c491a50a1d10d5dce110652b288ecf8d96f88eb9",
       "bytes": 32224,
-      "evidence_tier": "[NOAA-Published 2016]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "p6_dwh_nrda.raw",
       "notes": "DWH up to $8.8B NRDA settlement & PDARP"
@@ -743,7 +743,7 @@
       "retrieved_at": "2026-12-26T09:18:05Z",
       "sha256": "7b3cc300b0f4e8e2a247a90b81dbad3031439243f52202edac18d98db95c3cf1",
       "bytes": 78139,
-      "evidence_tier": "[NOAA-Published 2018]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "p6_diver_mc20.raw",
       "notes": "DIVER MC20 Taylor Energy site data archive"
@@ -755,7 +755,7 @@
       "retrieved_at": "2026-12-26T09:08:50Z",
       "sha256": "a723e0cbbbfe0b5a729874fb210dd83814a61bec50004c51f9bbe86d3126dc7b",
       "bytes": 3873,
-      "evidence_tier": "[NOAA-Published 2022]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "orr_arctic_erma_clean.txt",
       "notes": "Arctic ERMA regional portal capabilities"
@@ -767,7 +767,7 @@
       "retrieved_at": "2026-12-26T09:08:50Z",
       "sha256": "e9b3cf3f6f5114ed34fca6063855e34da94d22f4d0e8c9e43e9c4c3d433ee6fc",
       "bytes": 3539,
-      "evidence_tier": "[NOAA-Published 2025]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "orr_gulf_erma_clean.txt",
       "notes": "Gulf of America ERMA portal & NESDIS MPSR feed"
@@ -779,7 +779,7 @@
       "retrieved_at": "2026-12-26T09:14:10Z",
       "sha256": "1e5ab6ee2c687d58d648093630f08ebb4429ba6f2327a65ba0770b18c4b1960f",
       "bytes": 92998,
-      "evidence_tier": "[USCG/NRT-Published 2002]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "redir_nrt_sons_1.raw",
       "notes": "National Response Team SONS 1997/1998/2002 history"
@@ -791,7 +791,7 @@
       "retrieved_at": "2026-12-26T09:11:37Z",
       "sha256": "bb2c757b26a322b1a0fdebe14ec96a1b95dc0a345f93b7b0263bafc0497a160f",
       "bytes": 4847083,
-      "evidence_tier": "[USCG/NRT-Published 2018]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "ext_sons_nrt_2018.dat",
       "notes": "2018 SONS Executive Seminar AAR (truncated PDF: 4,847,083 of 5,155,148 bytes)"
@@ -803,7 +803,7 @@
       "retrieved_at": "2026-12-26T09:14:14Z",
       "sha256": "0705bc125b8e32814a00ed5fe87592db4965b751d48cc19638d1ad25ec17edbc",
       "bytes": 42141,
-      "evidence_tier": "[NOAA-Published 2026]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "redir_noaa_dpp_train.raw",
       "notes": "OR&R DPP instructor-led trainings including ERMA 101 & NRPT/CRRC"
@@ -815,7 +815,7 @@
       "retrieved_at": "2026-12-26T09:08:28Z",
       "sha256": "ab6f7b7f104f1fb8002cf8995bca00f7926070394c42aae8865f7b09e36e2324",
       "bytes": 3911,
-      "evidence_tier": "[NOAA-Published 2026]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "orr_training_clean.txt",
       "notes": "OR&R training catalog (>2,000 trainees/yr)"
@@ -827,7 +827,7 @@
       "retrieved_at": "2026-12-26T09:15:17Z",
       "sha256": "80463c3991722e48953ace90c54b00b89c63abd752f5f55d14b25f0fc0b4385f",
       "bytes": 48918,
-      "evidence_tier": "[DHS/CISA-Published]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "redir2_cisa_erma.raw",
       "notes": "CISA MTS Resilience Matrix ERMA profile"
@@ -839,7 +839,7 @@
       "retrieved_at": "2026-12-26T09:14:04Z",
       "sha256": "36185d1e49057211343efc7cadd2004affbf54e4c989150a5076e5132506aa7c",
       "bytes": 68493,
-      "evidence_tier": "[DOI/BOEM-Published]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "redir_mc_boem.raw",
       "notes": "MarineCadastre.gov interagency BOEM-NOAA portal"
@@ -851,7 +851,7 @@
       "retrieved_at": "2026-12-26T09:14:57Z",
       "sha256": "bbaa182440eaf1338f59be4c088f5f98045b231cbb7fb25fc6e1088e78f7e6b4",
       "bytes": 614893,
-      "evidence_tier": "[EPA-Published]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "p2_epa_viper_ert.raw",
       "notes": "USEPA-ERT VIPER real-time wireless sensor communication system"
@@ -863,7 +863,7 @@
       "retrieved_at": "2026-12-26T09:11:38Z",
       "sha256": "3672d44a058056b41ef9d37d3a22a801e3c874adeb0bb5e96dea7372d8f88e2f",
       "bytes": 40293,
-      "evidence_tier": "[NOAA-Published 2026]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "ext_rulet_noaa.dat",
       "notes": "RULET 20,000 wrecks -> 87 high-risk wrecks & NESDIS SAB monitoring"
@@ -875,7 +875,7 @@
       "retrieved_at": "2026-12-26T09:11:41Z",
       "sha256": "625e81ff1a85b06147585f09573463fa4dc6c9aadd584b37027b4bca5b8ac924",
       "bytes": 219524,
-      "evidence_tier": "[Third-Party/EU 2026]",
+      "evidence_tier": "[Third-Party / Org-Summary]",
       "status": "verified",
       "local_scratch_file": "ext_emsa_csn.dat",
       "notes": "EMSA CleanSeaNet SAR oil spill & vessel detection service"
@@ -887,7 +887,7 @@
       "retrieved_at": "2026-12-26T09:15:32Z",
       "sha256": "4da624dc62f1584d43ad43ddab1b4075735992151ab59485d17c7cedc808462e",
       "bytes": 103023,
-      "evidence_tier": "[Third-Party 2026]",
+      "evidence_tier": "[Third-Party / Org-Summary]",
       "status": "verified",
       "local_scratch_file": "p3_skytruth_about.raw",
       "notes": "SkyTruth organization history since 2001"
@@ -899,7 +899,7 @@
       "retrieved_at": "2026-12-26T09:08:11Z",
       "sha256": "7b5adac4e2f33bc62bb885d4ea17a347a4eb982c72934980275ecea210ed1902",
       "bytes": 137149,
-      "evidence_tier": "[Third-Party 2026]",
+      "evidence_tier": "[Third-Party / Org-Summary]",
       "status": "verified",
       "local_scratch_file": "skytruth_cerulean.html",
       "notes": "SkyTruth Cerulean AI satellite slick detection (1.58M km2/yr)"
@@ -911,7 +911,7 @@
       "retrieved_at": "2026-12-26T09:15:18Z",
       "sha256": "f77216657a23d3b6b0276b47a63489b0079850356abbd8f7123be2abd88873a2",
       "bytes": 152533,
-      "evidence_tier": "[Third-Party 2010]",
+      "evidence_tier": "[Third-Party / Org-Summary]",
       "status": "verified",
       "local_scratch_file": "redir2_sky_herald.raw",
       "notes": "SkyTruth (25,000 bbl/day rock-bottom) & MacDonald (10M gal) May 1, 2010 report"
@@ -923,7 +923,7 @@
       "retrieved_at": "2026-12-26T09:10:47Z",
       "sha256": "2c68bba7d47563324b565634aef08ca0114eee57b9cf225013705a6c2b44713d",
       "bytes": 7485,
-      "evidence_tier": "[Third-Party 2021]",
+      "evidence_tier": "[Third-Party / Org-Summary]",
       "status": "verified",
       "local_scratch_file": "gfw_marine_manager_clean.txt",
       "notes": "GFW Marine Manager launch"
@@ -947,7 +947,7 @@
       "retrieved_at": "2026-12-26T09:14:07Z",
       "sha256": "68c1535934b4d44ac69fcc00fb23f29ef4ab58e84b405230915d71a8ebd6ede2",
       "bytes": 345083,
-      "evidence_tier": "[NOAA-Published 2022]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified",
       "local_scratch_file": "redir_noaa_hyd_voi.raw",
       "notes": "NOAA 3D Nation Study Appendix K BCA results"
@@ -995,7 +995,7 @@
       "retrieved_at": "2026-12-26T09:14:45Z",
       "sha256": "9a36fed9a1880e64dd2a0acf2223109ddd6b3ab48a0fb812d2043b83560dcb62",
       "bytes": 8752,
-      "evidence_tier": "[CrossRef-Metadata 2014]",
+      "evidence_tier": "[CrossRef-Metadata]",
       "status": "metadata_only",
       "local_scratch_file": "doi_bibtex_batch1.bib",
       "notes": "IOSC 2014 Arctic ERMA Traditional Knowledge; full PDF gated"
@@ -1007,7 +1007,7 @@
       "retrieved_at": "2026-12-26T09:14:45Z",
       "sha256": "9a36fed9a1880e64dd2a0acf2223109ddd6b3ab48a0fb812d2043b83560dcb62",
       "bytes": 8752,
-      "evidence_tier": "[CrossRef-Metadata 2014]",
+      "evidence_tier": "[CrossRef-Metadata]",
       "status": "metadata_only",
       "local_scratch_file": "doi_bibtex_batch1.bib",
       "notes": "IOSC 2014 DWH Shoreline Data Management; full PDF gated"
@@ -1019,7 +1019,7 @@
       "retrieved_at": "2026-12-26T09:14:45Z",
       "sha256": "9a36fed9a1880e64dd2a0acf2223109ddd6b3ab48a0fb812d2043b83560dcb62",
       "bytes": 8752,
-      "evidence_tier": "[CrossRef-Metadata 2014]",
+      "evidence_tier": "[CrossRef-Metadata]",
       "status": "metadata_only",
       "local_scratch_file": "doi_bibtex_batch1.bib",
       "notes": "IOSC 2014 Hurricane Sandy; full PDF gated"
@@ -1031,7 +1031,7 @@
       "retrieved_at": "2026-12-26T09:14:45Z",
       "sha256": "9a36fed9a1880e64dd2a0acf2223109ddd6b3ab48a0fb812d2043b83560dcb62",
       "bytes": 8752,
-      "evidence_tier": "[CrossRef-Metadata 2003]",
+      "evidence_tier": "[CrossRef-Metadata]",
       "status": "metadata_only",
       "local_scratch_file": "doi_bibtex_batch1.bib",
       "notes": "IOSC 2003 SONS 2002 GOMEX lessons; full PDF gated"
@@ -1043,7 +1043,7 @@
       "retrieved_at": "2026-12-26T09:14:45Z",
       "sha256": "9a36fed9a1880e64dd2a0acf2223109ddd6b3ab48a0fb812d2043b83560dcb62",
       "bytes": 8752,
-      "evidence_tier": "[CrossRef-Metadata 1999]",
+      "evidence_tier": "[CrossRef-Metadata]",
       "status": "metadata_only",
       "local_scratch_file": "doi_bibtex_batch1.bib",
       "notes": "IOSC 1999 SONS 1997; full PDF gated"
@@ -1055,7 +1055,7 @@
       "retrieved_at": "2026-12-26T09:14:45Z",
       "sha256": "9a36fed9a1880e64dd2a0acf2223109ddd6b3ab48a0fb812d2043b83560dcb62",
       "bytes": 8752,
-      "evidence_tier": "[CrossRef-Metadata 2003]",
+      "evidence_tier": "[CrossRef-Metadata]",
       "status": "metadata_only",
       "local_scratch_file": "doi_bibtex_batch1.bib",
       "notes": "IOSC 2003 Spill Response Tech Benefits; full PDF gated"
@@ -1067,7 +1067,7 @@
       "retrieved_at": "2026-12-26T09:14:45Z",
       "sha256": "9a36fed9a1880e64dd2a0acf2223109ddd6b3ab48a0fb812d2043b83560dcb62",
       "bytes": 8752,
-      "evidence_tier": "[CrossRef-Metadata 2005]",
+      "evidence_tier": "[CrossRef-Metadata]",
       "status": "metadata_only",
       "local_scratch_file": "doi_bibtex_batch1.bib",
       "notes": "IOSC 2005 WA Spill Costs/Damages; full PDF gated"
@@ -1079,7 +1079,7 @@
       "retrieved_at": "2026-12-26T09:11:49Z",
       "sha256": "ee149528b317935fdcf3db4acc4c01e2c154c212819c2982c4b6e715f9057e83",
       "bytes": 28547,
-      "evidence_tier": "[CrossRef-Metadata 2001]",
+      "evidence_tier": "[CrossRef-Metadata]",
       "status": "metadata_only",
       "local_scratch_file": "crossref_results.json",
       "notes": "IOSC 2001 WA Spill Prevention; full PDF gated"
@@ -1091,7 +1091,7 @@
       "retrieved_at": "2026-12-26T09:11:49Z",
       "sha256": "ee149528b317935fdcf3db4acc4c01e2c154c212819c2982c4b6e715f9057e83",
       "bytes": 28547,
-      "evidence_tier": "[CrossRef-Metadata 2011]",
+      "evidence_tier": "[CrossRef-Metadata]",
       "status": "metadata_only",
       "local_scratch_file": "crossref_results.json",
       "notes": "IOSC 2011 WA Transboundary Resource Tracking; full PDF gated"
@@ -1103,7 +1103,7 @@
       "retrieved_at": "2026-12-26T09:11:49Z",
       "sha256": "ee149528b317935fdcf3db4acc4c01e2c154c212819c2982c4b6e715f9057e83",
       "bytes": 28547,
-      "evidence_tier": "[CrossRef-Metadata 2011]",
+      "evidence_tier": "[CrossRef-Metadata]",
       "status": "metadata_only",
       "local_scratch_file": "crossref_results.json",
       "notes": "IOSC 2011 Oregon Spill Response Mapping; full PDF gated"
@@ -1115,7 +1115,7 @@
       "retrieved_at": "2026-12-26T09:11:49Z",
       "sha256": "ee149528b317935fdcf3db4acc4c01e2c154c212819c2982c4b6e715f9057e83",
       "bytes": 28547,
-      "evidence_tier": "[CrossRef-Metadata 2009]",
+      "evidence_tier": "[CrossRef-Metadata]",
       "status": "metadata_only",
       "local_scratch_file": "crossref_results.json",
       "notes": "Oceans 2009 AIS Whale Collision & Maritime Security"
@@ -1127,9 +1127,9 @@
       "retrieved_at": "2026-12-26T09:14:45Z",
       "sha256": "9a36fed9a1880e64dd2a0acf2223109ddd6b3ab48a0fb812d2043b83560dcb62",
       "bytes": 8752,
-      "evidence_tier": "[Cited-Via-Primary 2011]",
+      "evidence_tier": "[Cited-Via-Primary]",
       "status": "cited_via_primary",
-      "local_scratch_file": "doi_bibtex_batch1.bib",
+      "local_scratch_file": "ushydro_src/2011-schwehr-ushydro-dwh/ushydro.bib",
       "notes": "Cited and discussed in Schwehr 2011 US Hydro; CrossRef metadata verified"
     },
     {
@@ -1139,9 +1139,9 @@
       "retrieved_at": "2026-12-26T09:14:45Z",
       "sha256": "9a36fed9a1880e64dd2a0acf2223109ddd6b3ab48a0fb812d2043b83560dcb62",
       "bytes": 8752,
-      "evidence_tier": "[Cited-Via-Primary 2011]",
+      "evidence_tier": "[Cited-Via-Primary]",
       "status": "cited_via_primary",
-      "local_scratch_file": "doi_bibtex_batch1.bib",
+      "local_scratch_file": "ushydro_src/2011-schwehr-ushydro-dwh/ushydro.bib",
       "notes": "Co-authored by Schwehr; CrossRef + KnowCoast/USHydro abstract verified"
     },
     {
@@ -1151,7 +1151,7 @@
       "retrieved_at": "2026-12-26T09:14:28Z",
       "sha256": "1780078cff7ee499f43caa469e2c65da2116d1606909b3a3ac3f0ec4e7ce8c06",
       "bytes": 9719,
-      "evidence_tier": "[CrossRef-Metadata 2016]",
+      "evidence_tier": "[CrossRef-Metadata]",
       "status": "metadata_only",
       "local_scratch_file": "crossref_batch2.json",
       "notes": "Science 2016 GFW launch; CrossRef metadata verified"
@@ -1163,7 +1163,7 @@
       "retrieved_at": "2026-12-26T09:14:45Z",
       "sha256": "9a36fed9a1880e64dd2a0acf2223109ddd6b3ab48a0fb812d2043b83560dcb62",
       "bytes": 8752,
-      "evidence_tier": "[CrossRef-Metadata 2018]",
+      "evidence_tier": "[CrossRef-Metadata]",
       "status": "metadata_only",
       "local_scratch_file": "doi_bibtex_batch1.bib",
       "notes": "Science 2018 Global Footprint of Fisheries; CrossRef metadata verified"
@@ -1175,7 +1175,7 @@
       "retrieved_at": "2026-12-26T09:14:45Z",
       "sha256": "9a36fed9a1880e64dd2a0acf2223109ddd6b3ab48a0fb812d2043b83560dcb62",
       "bytes": 8752,
-      "evidence_tier": "[CrossRef-Metadata 2018]",
+      "evidence_tier": "[CrossRef-Metadata]",
       "status": "metadata_only",
       "local_scratch_file": "doi_bibtex_batch1.bib",
       "notes": "Fish and Fisheries 2018 High Seas AIS; CrossRef metadata verified"
@@ -1187,7 +1187,7 @@
       "retrieved_at": "2026-12-26T09:06:36Z",
       "sha256": "1051927737aa887dd04c777bf64ed53d351fc0f950dd5eb9cee5e0e19194ff2e",
       "bytes": 1649737,
-      "evidence_tier": "[Cited-Via-Primary 2010/2011]",
+      "evidence_tier": "[Cited-Via-Primary]",
       "status": "cited_via_primary",
       "local_scratch_file": "ccom2010_bg_pub.html",
       "notes": "IMO SN.1/Circ.289 (June 2, 2010) documented in ushydro.bib and AMSS slides"
@@ -1199,7 +1199,7 @@
       "retrieved_at": "2026-12-26T09:18:55Z",
       "sha256": "1c1ef4cd37338edf6019fb8ab6a8d81ec94c5f400ca027fd1946be38f27c2dc2",
       "bytes": 29436,
-      "evidence_tier": "[Cited-Via-Primary 2011]",
+      "evidence_tier": "[Cited-Via-Primary]",
       "status": "cited_via_primary",
       "local_scratch_file": "ushydro_clean.bib",
       "notes": "National Commission report cited in Schwehr 2011 ushydro.tex (Murray first name verified)"
@@ -1211,7 +1211,7 @@
       "retrieved_at": "2026-12-26T09:05:26Z",
       "sha256": "8c997932edfe45a372e3271e61f4fc762ac8dbecfecb3a5dc16c87542f577978",
       "bytes": 2017278,
-      "evidence_tier": "[Cited-Via-Primary 2011]",
+      "evidence_tier": "[Cited-Via-Primary]",
       "status": "cited_via_primary",
       "local_scratch_file": "2011-schwehr-ushydro-dwh.pdf",
       "notes": "USCG DWH ISPR verbatim quotes embedded in Schwehr 2011 ushydro.tex"
@@ -1223,10 +1223,10 @@
       "retrieved_at": "2026-12-26T09:05:26Z",
       "sha256": "8c997932edfe45a372e3271e61f4fc762ac8dbecfecb3a5dc16c87542f577978",
       "bytes": 2017278,
-      "evidence_tier": "[Cited-Via-Primary 2011]",
+      "evidence_tier": "[Cited-Via-Primary]",
       "status": "cited_via_primary",
       "local_scratch_file": "2011-schwehr-ushydro-dwh.pdf",
-      "notes": "BP 2010 $16B cost estimate cited in Schwehr 2011 ushydro.tex:112"
+      "notes": "BP 2010 $16B cost estimate cited in Schwehr 2011 ushydro.tex:105-107"
     },
     {
       "source_id": "M021",
@@ -1247,10 +1247,11 @@
       "retrieved_at": "2026-12-26T09:08:12Z",
       "sha256": "88b3fe5bb9f9c3429340f3b1d144970c6e3a5a505f72e2794b5101f526e5ac6c",
       "bytes": 172711,
-      "evidence_tier": "[NOAA / USCG-Published]",
+      "evidence_tier": "[Federal / Agency-Published]",
       "status": "verified_excerpt",
       "local_scratch_file": "ext_erma_57_b.dat",
       "notes": "OR&R blog-index teaser excerpt posting Dec 4, 2026 FY2027 training schedule (>850 responders/planners over past year)"
     }
-  ]
+  ],
+  "verified_excerpt": 1
 }

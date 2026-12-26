@@ -32,10 +32,10 @@ Equally instructive was the human-privacy boundary (F2). While Natural Resource 
 | :--- | :--- | :--- | :--- |
 | F1 | Offshore VHF horizon & stale track masking | Empirical (2010): Venice LA NAIS dropped 8,658 (195 km) to 1,941 (225 km); ships >200 km from shore NAIS receivers saw gaps up to 16 h (24 h stale timeout) | @Schwehr_2011_USHydro; @Schwehr_2011_USHydro_src |
 | F2 | Fleet ID ambiguity & phone-privacy risk | Empirical (2010): PDF command lists omitted MMSIs; Find Me Spot ingested for NRDA while USCG Good phone tracking was kept out after privacy warning | @Schwehr_2011_USHydro |
-| F3 | Corrupted AIS metadata & positions | Empirical (2010): Literature cited in Schwehr (2011) reported up to 50% AIS data errors; invalid MMSIs observed directly on DWH vessels | @Schwehr_2011_USHydro; @Harati2007; @calder2009 |
+| F3 | Corrupted AIS metadata & positions | Empirical (2010): Literature cited in @Schwehr_2011_USHydro reported up to 50% AIS data errors; invalid MMSIs observed directly on DWH vessels | @Schwehr_2011_USHydro; @Harati2007; @calder2009 |
 | F4 | Pre-cutover ingest overload & manual SQL | Empirical (2010): `noaadata` dropped packets and slowed queries until May 21 `libais` cutover; manual SQL edits until July GeoDjango UI | @Schwehr_2011_USHydro |
 | F5 | Printed situation map distribution lag | Retrospective synthesis: 2011 presentation notes warned handed-out printed overflight maps *"may"* reach readers over the next 24–48 hours | @Schwehr_2011_KnowCoast |
-| F6 | Divergent ICP COPs & format friction | Empirical (2010): USCG ISPR (quoted in 2011 paper): *"several versions of a COP were developed independently"* + proprietary friction; Navy BAG hard to import | @uscg-ispr-dwh2011; @Schwehr_2011_USHydro; @Schwehr_2011_COTF |
+| F6 | Divergent ICP COPs & format friction | Empirical (2010): USCG ISPR (cited in @Schwehr_2011_USHydro): *"several versions of a COP were developed independently"* + proprietary friction; Navy BAG hard to import | @uscg-ispr-dwh2011; @Schwehr_2011_USHydro; @Schwehr_2011_COTF |
 | F7 | Automated SAR+AIS slick attribution | Retrospective benchmark: not documented in the 2010–2011 sources reviewed; external May 2010 SAR estimates and 2024 global ML benchmarks highlight gap | @SkyTruth_DWH_2010; @GFW_Paolo_2024_PR |
 
 : Baseline 2010 empirical constraints (F1–F4, F6) and retrospective comparison benchmarks (F5, F7) used to evaluate ERMA 2026 in @sec-operational. {#tbl-failure-taxonomy .wide}

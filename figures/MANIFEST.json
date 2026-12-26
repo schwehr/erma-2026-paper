@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-26T11:41:35Z",
+  "generated_at": "2026-12-26T12:16:46Z",
   "figures": [
     {
       "figure": "figures/fig-timeline.png",
       "script": "scripts/make_fig_timeline.py",
       "inputs": [],
-      "sha256": "8f63692a5724bd4f0f96530c0f3ced6a94d8293340d35a45042f22731524f550",
-      "bytes": 486338,
-      "width_px": 4200,
-      "height_px": 1920,
-      "generated_at": "2026-12-26T11:41:35Z"
+      "sha256": "ae9c24c189c9f33dee172cff7395e5678b04db07697a30ce2cd8b52dc884c179",
+      "bytes": 379301,
+      "width_px": 2760,
+      "height_px": 1470,
+      "generated_at": "2026-12-26T12:16:46Z"
     },
     {
       "figure": "figures/fig-arch-evolution.png",
       "script": "scripts/make_fig_arch_evolution.py",
       "inputs": [],
-      "sha256": "d23f16a7f92afdb61696e4c4b504a366797846b96e9be684e5fdb59487cd7a17",
-      "bytes": 694876,
-      "width_px": 4080,
-      "height_px": 2100,
-      "generated_at": "2026-12-26T11:41:35Z"
+      "sha256": "de8be1444ca00ce3161743b166cbda814cd0867c7b4fcfe58289fa8d64902b28",
+      "bytes": 506139,
+      "width_px": 2760,
+      "height_px": 1710,
+      "generated_at": "2026-12-26T12:16:46Z"
     },
     {
       "figure": "figures/fig-ais-evolution.png",
@@ -27,11 +27,11 @@
       "inputs": [
         "data/venice_rx_dist_hist.dat"
       ],
-      "sha256": "43d3324a4af19565f4b7826f876d971e8f8df37eeb66fc13211fc18f7bccf4ab",
-      "bytes": 530779,
-      "width_px": 3780,
-      "height_px": 1560,
-      "generated_at": "2026-12-26T11:41:35Z"
+      "sha256": "148096bfad17d73c987c3daa6547026fdb67c8bd60be9cdc9c04b54006218035",
+      "bytes": 423357,
+      "width_px": 2820,
+      "height_px": 1410,
+      "generated_at": "2026-12-26T12:16:46Z"
     },
     {
       "figure": "figures/fig-oss-ecosystem.png",
@@ -39,21 +39,21 @@
       "inputs": [
         "data/noaa_orr_erd_inventory.json"
       ],
-      "sha256": "5d0373ea1d65fbc15ac150f71a8c9261c0ce260e5d89e66e46d6bb5ca38bba36",
-      "bytes": 476653,
-      "width_px": 3540,
-      "height_px": 1470,
-      "generated_at": "2026-12-26T11:41:35Z"
+      "sha256": "e4513b6922e8cdc316247f2af5af6abe88ff72e5568d099610772a48586cd74d",
+      "bytes": 402119,
+      "width_px": 2820,
+      "height_px": 1410,
+      "generated_at": "2026-12-26T12:16:46Z"
     },
     {
       "figure": "figures/fig-econ-breakeven.png",
       "script": "scripts/make_fig_econ_breakeven.py",
       "inputs": [],
-      "sha256": "10ddf4393678a987854bcd84e846cc5532df9f8f58611214b9f0764b109a36c7",
-      "bytes": 730855,
-      "width_px": 3660,
-      "height_px": 1590,
-      "generated_at": "2026-12-26T11:41:35Z"
+      "sha256": "bc51d9ab6eff3499e911f5afa272eb8f09eb59f8dd6e93cfe869af46e9a997af",
+      "bytes": 568490,
+      "width_px": 2820,
+      "height_px": 1440,
+      "generated_at": "2026-12-26T12:16:46Z"
     }
   ]
 }

@@ -11,7 +11,7 @@ from matplotlib.patches import FancyBboxPatch
 
 
 def main() -> None:
-    plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8.8})
+    plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9.0, "text.parse_math": False})
 
     repos = json.loads(Path("data/noaa_orr_erd_inventory.json").read_text(encoding="utf-8"))
     total = len(repos)
@@ -27,65 +27,63 @@ def main() -> None:
     pushed_dec2026 = sum(1 for r in repos if (r["pushed_at"] or "").startswith("2026-12"))
 
     fig, (ax1, ax2) = plt.subplots(
-        1, 2, figsize=(11.8, 4.9), dpi=300, gridspec_kw={"width_ratios": [1.15, 1.0]}
+        1, 2, figsize=(9.4, 4.7), dpi=300, gridspec_kw={"width_ratios": [1.05, 1.0]}
     )
     fig.patch.set_facecolor("white")
 
     y_pos = list(range(len(order)))[::-1]
     ax1.barh(y_pos, orig_vals, color="#0072B2", edgecolor="#0F172A", lw=0.4,
-             label=f"Original Non-Forks ({sum(orig_vals)})")
+             label=f"Originals ({sum(orig_vals)})")
     ax1.barh(y_pos, fork_vals, left=orig_vals, color="#E69F00", edgecolor="#0F172A", lw=0.4,
-             label=f"Forked Repositories ({sum(fork_vals)})")
+             label=f"Forks ({sum(fork_vals)})")
 
     for y, o, f in zip(y_pos, orig_vals, fork_vals):
         tot = o + f
-        ax1.text(tot + 0.4, y, f"{tot}  ({o} orig, {f} fork)", va="center", ha="left",
-                 fontsize=8.0, fontweight="bold", color="#0F172A")
+        ax1.text(tot + 0.4, y, f"{tot} ({o}o, {f}f)", va="center", ha="left",
+                 fontsize=8.6, fontweight="bold", color="#0F172A")
 
     ax1.set_yticks(y_pos)
-    ax1.set_yticklabels(order, fontsize=8.6, fontweight="bold")
+    ax1.set_yticklabels(order, fontsize=8.8, fontweight="bold")
     ax1.set_xlim(0, 27.5)
-    ax1.set_xlabel("Repository Count (Out of 54 Public NOAA-ORR-ERD Repos)", fontsize=8.8)
-    ax1.set_title("A. GitHub SPDX License & Fork Status (Dec 26, 2026)",
-                  fontsize=10.2, fontweight="bold", color="#0F172A", pad=8)
+    ax1.set_xlabel("Repositories (of 54 Public NOAA-ORR-ERD Repos)", fontsize=8.8)
+    ax1.set_title("A. GitHub SPDX & Fork Split (Dec 26, 2026)",
+                  fontsize=10.2, fontweight="bold", color="#0F172A", pad=7)
     ax1.grid(axis="x", ls=":", color="#CBD5E1")
-    ax1.legend(loc="lower right", fontsize=8.0, frameon=True, facecolor="white", edgecolor="#CBD5E1")
+    ax1.legend(loc="lower right", fontsize=8.4, frameon=True, facecolor="white", edgecolor="#CBD5E1")
 
-    # Panel B: Boundary summary
     ax2.axis("off")
     ax2.set_xlim(0, 1)
     ax2.set_ylim(0, 1)
-    ax2.set_title("B. Open-Source Portfolio vs. Non-Public ERMA Boundary",
-                  fontsize=10.2, fontweight="bold", color="#0F172A", pad=8)
+    ax2.set_title("B. Public Modeling vs. Unlocated ERMA Core",
+                  fontsize=10.2, fontweight="bold", color="#0F172A", pad=7)
 
     cards = [
-        (0.74, 0.205, "#EFF6FF", "#0072B2",
-         f"Public Scientific Modeling & Data Portfolio ({total} Repos)",
-         f"• {sum(orig_vals)} originals / {sum(fork_vals)} forks; {archived} archived; {pushed_2026} pushed 2026 ({pushed_dec2026} in December)\n"
-         "• Key tools: PyGnome, gridded (CC0-1.0), WebGnomeAPI/Client,\n"
-         "  PyNUCOS, libgoods, tap-viewer-api, adios_oil_database (internal sync)"),
-        (0.50, 0.205, "#ECFDF5", "#009E73",
-         "Companion Open AIS & Spatial Foundations",
-         "• schwehr/libais (Apache-2.0 LICENSE; active Dec 6, 2026, 267 stars)\n"
-         "• ERMA web client uses OpenLayers; documented backend uses PostGIS/MapServer"),
-        (0.26, 0.205, "#FFF7ED", "#D55E00",
-         "Non-Public ERMA Core & Commercial Server Coupling",
-         "• 0 ERMA web-UI or API repos in sampled public GitHub orgs\n"
-         "• ERMA 5.7 relies on OR&R Esri server + Survey123/QuickCapture/Field Maps\n"
-         "• Live SPA embeds arcgis_server_authentication alongside RBAC admin flags"),
-        (0.02, 0.205, "#F8FAFC", "#475569",
-         "Metadata Hygiene & SHARE IT Act (PL 118-187) Implications",
-         f"• {orig_counts['None']+fork_counts['None']} 'None' + {orig_counts['NOASSERTION']+fork_counts['NOASSERTION']} 'NOASSERTION' SPDX tags need normalization\n"
-         "• PL 118-187 requires private or public storage + code metadata\n"
-         "  (subject to Sec. 4 security/FOIA exemptions)"),
+        (0.76, 0.20, "#EFF6FF", "#0072B2",
+         f"Public Modeling & Data Portfolio ({total} Repos)",
+         f"• {sum(orig_vals)} orig / {sum(fork_vals)} forks; {archived} arch; {pushed_2026} pushed 2026 ({pushed_dec2026} Dec)\n"
+         "• PyGnome, gridded, WebGnomeAPI/Client, libgoods,\n"
+         "  PyNUCOS, tap-viewer-api, adios_oil_database"),
+        (0.515, 0.20, "#ECFDF5", "#009E73",
+         "Companion Open AIS & Spatial Stack",
+         "• schwehr/libais (Apache-2.0, 267 stars, Dec 6, 2026)\n"
+         "• ERMA web uses OpenLayers; backend uses PostGIS/MapServer"),
+        (0.27, 0.20, "#FFF7ED", "#D55E00",
+         "Unlocated Core Code & Esri Coupling",
+         "• 0 ERMA UI/API repos in sampled public GitHub orgs\n"
+         "• ERMA 5.7 Esri Server + Survey123/QuickCapture\n"
+         "• Live SPA flags: admin.site & arcgis_server_auth"),
+        (0.025, 0.20, "#F8FAFC", "#475569",
+         "SPDX Hygiene & SHARE IT Act (PL 118-187)",
+         f"• {orig_counts['None']+fork_counts['None']} None + {orig_counts['NOASSERTION']+fork_counts['NOASSERTION']} NOASSERTION tags need cleanup\n"
+         "• Requires storage + metadata (Sec. 4 exemptions)"),
     ]
     for y, h, bg, ec, hdr, body in cards:
-        ax2.add_patch(FancyBboxPatch((0.02, y), 0.96, h, boxstyle="round,pad=0.012",
+        ax2.add_patch(FancyBboxPatch((0.02, y), 0.96, h, boxstyle="round,pad=0.010",
                                      facecolor=bg, edgecolor=ec, lw=1.4))
-        ax2.text(0.04, y + h - 0.022, hdr, ha="left", va="top",
-                 fontsize=8.3, fontweight="bold", color="#0F172A")
-        ax2.text(0.04, y + h - 0.068, body, ha="left", va="top",
-                 fontsize=7.3, linespacing=1.22, color="#1E293B")
+        ax2.text(0.04, y + h - 0.014, hdr, ha="left", va="top",
+                 fontsize=8.8, fontweight="bold", color="#0F172A")
+        ax2.text(0.04, y + h - 0.060, body, ha="left", va="top",
+                 fontsize=8.1, linespacing=1.18, color="#1E293B")
 
     plt.tight_layout()
     out = Path("figures/fig-oss-ecosystem.png")
