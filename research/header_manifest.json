@@ -1,0 +1,628 @@
+{
+  "source_url": "https://vislab-ccom.unh.edu/~schwehr/papers/HEADER.html",
+  "retrieved_at": "2026-12-26T00:55:00Z",
+  "items_inventoried": 60,
+  "included_count": 53,
+  "items": [
+    {
+      "header_li_index": 4,
+      "year": null,
+      "citation_text": "[ WWW ] Kroodsma et al. Tracking the global footprint of fisheries , Science . [Unnamed engineering contributor]",
+      "links": [
+        "http://science.sciencemag.org/content/359/6378/904"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 6,
+      "year": null,
+      "citation_text": "[ SLIDES ] SLIDES ] --> AIS and Ship Tracking For Good; My Timeline of Global Fishing Watch , ,-->. DRAFT",
+      "links": [
+        "http://goo.gl/MbNhWh",
+        "https://docs.google.com/presentation/d/1bQDued8CHYi3qHLvkW4N93DG7ydGly2SOr6zPQukw3s/edit?usp=sharing"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 8,
+      "year": 2015,
+      "citation_text": "[ PDF ] Robards, M.D., G. K. Silber, J.D. Adams, J. Arroyo, D. Lorenzini, K. Schwehr, and J. Amos, Conservation Science and Policy Applications of the Marine Vessel Automatic Identification System (AIS) - A Review , Bull Mar Sci. , v 92(1). doi:10.5343/bms.2015.1034",
+      "links": [
+        "2016-RobardsEtAl-AIS-conservation.pdf",
+        "http://dx.doi.org/10.5343/bms.2015.1034"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 9,
+      "year": null,
+      "citation_text": "PDF ]-->[ WWW ] Douglas J. McCauley, Paul Woods, Brian Sullivan, Bjorn Bergman, Caroline Jablonicky, Aaron Roan, Michael Hirshfield, Kristina Boerder, Boris Worm, Ending hide and seek at sea , Science , Vol. 351, Issue 6278, pp. 1148-1150. doi:10.1126/science.aad5686 [Unnamed contributor]",
+      "links": [
+        "http://science.sciencemag.org/content/351/6278/1148.full.pdf+html",
+        "http://dx.doi.org/10.1126/science.aad5686"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 11,
+      "year": 2015,
+      "citation_text": "[ SLIDES ] Data at All Scales with the Google Cloud , AIS Summit , Hamburg, Germany, 2015.",
+      "links": [
+        "https://docs.google.com/presentation/d/1IRR9zV-7Ss3_fLvOIPIsTG0yk6Q1zUQVzYNdAFuaIWs/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 12,
+      "year": 2015,
+      "citation_text": "[ WWW ] Whale Alert: A Tool for Reducing Collisions Between Ships and Endangered Whales , AAAS Annual Meeting , 2015.",
+      "links": [
+        "https://aaas.confex.com/aaas/2015/webprogram/Paper14714.html"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 14,
+      "year": null,
+      "citation_text": "whalealert.org - Android version",
+      "links": [
+        "http://www.whalealert.org/"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 16,
+      "year": 2015,
+      "citation_text": "] -->David Wiley, Roland Arsenault, Moira Brown, Michael Carver, Patrick Ramage, Kurt Schwehr, Michael Thompson, Brad Winney, Jaime Jahncke, Whale Alert: Updates and enhancements to a tool for reducing collisions between ships and endangered whales , Society for Marine Mammalogy , San Francisco, CA, Dec, 2015.",
+      "links": [],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 19,
+      "year": 2013,
+      "citation_text": "[ PDF Abstract ][ Abstract ] David Wiley; Roland Arsenault; Christopher W. Clark; Tim Cole, Peter DeCola, Deborah Hadden, Beth Josephson, Christin Khan, Jake Levenson, Patrick Ramage, Kurt Schwehr, Michael Thompson, Brad Wellock, Brad Winney, WhaleAlert: A mobile app for transmitting right whale conservation and management information to the maritime industry , Society of Marine Mammology Conference , Dec, 2013.",
+      "links": [
+        "2013-WhaleAlertAbstractSMM.pdf",
+        "https://docs.google.com/document/d/1KK-sn4Q3akl7ujcHos-13PXrYSTY9XVJv2IkFYva6Eo/pub"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 20,
+      "year": 2013,
+      "citation_text": "[ SLIDES ] David Wiley, Roland Arsenault, Moira Brown, Christin Khan, Patrick Ramage, Kurt Schwehr, Michael Thompson, Brad Winney, April Wobst, WhaleAlert: Improvements and updates to a mobile app for transmitting right whale conservation and management information to the maritime industry , NARWC North Atlantic Right Whale Consortium Meeting , Nov, 2013.",
+      "links": [
+        "https://docs.google.com/presentation/d/1YuAfPeAKzc6hQ9X-9LQkpCQw9GjWS98QHpX9MQ3dOms/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": false,
+      "rationale": "Excluded duplicate/regional WhaleAlert talk; representative peer-reviewed and archival items included."
+    },
+    {
+      "header_li_index": 24,
+      "year": 2013,
+      "citation_text": "[ PDF ][ PDF USCG ] David Wiley, Leila Hatch, Lindy Johnson, Kurt Schwehr, Michael Thompson, Craig MacDonald, Marine Spatial Planning to Protect Endangered Whales - Realigning the Boston Traffic Separation Scheme and other MSP actions to reduce the risk of collisions between ships and North Atlantic right whales , US Coast Guard Proceedings , 2013.",
+      "links": [
+        "Vol70_No3_Fall2013.pdf",
+        "http://www.uscg.mil/proceedings/archive/2013/Vol70_No3_Fall2013.pdf"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 33,
+      "year": 2012,
+      "citation_text": "[ TXT ] David Wiley, et al., Whale Alert: A mobile app for transmitting right whale conservation and management information to the maritime industry , Annual Meeting of the 2012 North Atlantic Right Whale Consortium , 13-14 November, New Bedford, MA",
+      "links": [
+        "201211-managing-risk-of-whale-strikes.txt"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 34,
+      "year": null,
+      "citation_text": "[ TXT ] David Wiley, et al., Whale Alert: A mobile app for transmitting right whale conservation and management information to the maritime industry , Workshop on Maritime Transport and Biodiversity Conservation: Concerting Efforts for a Coherent Management of the Risk of Whale-Ship Strikes , Canary Islands (Spain) on October 25th - 26th.",
+      "links": [
+        "201210-managing-risk-of-whale-strikes.txt"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 36,
+      "year": null,
+      "citation_text": "[ VIDEO ][ SLIDES ] K. Schwehr, Right whale AIS Project for Whale Alert , YouTube , self published, 48 minutes.",
+      "links": [
+        "http://youtu.be/MQBj9tlcqU0",
+        "https://docs.google.com/presentation/d/1o4bzmYoPS3lluLV5RAYYSr2SfJPIrpxDIX9eixT9-gA/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 40,
+      "year": 2012,
+      "citation_text": "[ SLIDES ] K. Schwehr, WhaleAlert , US Congressional Workshop , Washington DC, 2012",
+      "links": [
+        "https://docs.google.com/presentation/d/1xwcZMsfUd2lq5CbHJZoL-N2UBhWsAkY2SmZCzF5q_dY/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 41,
+      "year": null,
+      "citation_text": "[ TXT ] Eric S. Raymond and Kurt Schwehr, The Toils of AIS: A Case Study in Application Protocol Design and Analysis",
+      "links": [
+        "https://gitorious.org/toils-of-ais/toils-of-ais"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 42,
+      "year": 2011,
+      "citation_text": "[ TXT ] K. Schwehr, J.A. Foulkes, D. Lorenzini, M. Kanawati, Global Coastal and Marine Spatial Planning (CMSP) from Space Based AIS Ship Tracking , Fall AGU , San Francisco, Dec, 2011.",
+      "links": [
+        "2011-schwehr-agu-cmsp-ais.txt"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 43,
+      "year": 2011,
+      "citation_text": "[ SLIDES ][ PDF ][ SRC ] K. Schwehr, Vessel Tracking Using the Automatic Identification System (AIS) During Emergency Response: Lessons from the Deepwater Horizon Incident , US Hydro , Tampa, FL, 26 April 2011.",
+      "links": [
+        "https://docs.google.com/presentation/d/1hEnzVMWCCgAP-7HjX_LGEuBHQ-8INYvmeBQVvwvlsHU/pub?start=false&loop=false&delayms=3000",
+        "2011-schwehr-ushydro-dwh.pdf",
+        "2011-schwehr-ushydro-dwh.tar.bz2"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 44,
+      "year": 2011,
+      "citation_text": "[ SLIDEs ] K. Schwehr, 4D Non-bathy Data in Support of Hydrographic Planning , 3D/4D Visualization Techniques for Quality Control and Processing workshop, US Hydro , Tampa, FL, 26 April 2011.",
+      "links": [
+        "https://docs.google.com/presentation/d/16NXZGJM3-MjmhO2ZYqtFqbBZEI-Vf9m0b3KaSGARrWg/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 45,
+      "year": 2011,
+      "citation_text": "[ SLIDES ][ PPTX ] K. Schwehr, Response Logistics: ERMA and GeoPlatform , Lessons Learned from the Gulf of Mexico oil spill, Alaska Marine Science Symposium , Anchorage, AK, 19 Jan 2011. ( Session talks )",
+      "links": [
+        "https://docs.google.com/presentation/d/1WV5ZuZeY5YzZLK-OlAZgFe4WPZZ1VggyHsxHwgZxDdg/pub?start=false&loop=false&delayms=3000",
+        "2011-schwehr-amss-dwh-lessons.pptx",
+        "http://tinyurl.com/BpLessons"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 47,
+      "year": 2011,
+      "citation_text": "[ SLIDES ] K. Schwehr, COTF Update: Mobile devices, ERMA/GeoPlatform, AIS, SensorNetworks, Bridge and Simulator studies , CCOM VisLab Meeting , 2011.",
+      "links": [
+        "https://docs.google.com/presentation/d/1XhfcAX42qm3kmHEfuTMMf2oUy_bPixCDwrpZfbmI988/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 49,
+      "year": 2011,
+      "citation_text": "[ SLIDES ] K. Schwehr, ERMA: Environmental Response Management Application , UNH Know the Coast , 2011.",
+      "links": [
+        "https://docs.google.com/presentation/d/1-kjXlE0ppO1tfj1QIOLlKpdFjQ5Czbd9mHIm_19BX0o/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 50,
+      "year": 2010,
+      "citation_text": "[ VIDEO ][ SLIDES ][ BackgroundSlides ] K. Schwehr, Environmental Response Management Application (ERMA): From Portsmouth Response to NOAA's GeoPlatform Gulf Response , CCOM Seminar , Durham, NH, 24 Sept 2010.",
+      "links": [
+        "http://youtu.be/t5xfs7z2VJY",
+        "https://docs.google.com/presentation/d/11wU4IzEQnp0VQvtGDan27P6Ug5sYaIWtHwBX1YCBYWc/pub?start=false&loop=false&delayms=3000",
+        "https://docs.google.com/presentation/d/1HEh7pjNTtrSfatzkjB65PFQK_Xuvp_jVDW14uO0X8YA/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 52,
+      "year": 2010,
+      "citation_text": "[ PDF ] IMO, Guidance for the Presentation and Display of AIS Application-Specific Messages Information , IMO , SN.1/Circ.290, Ref. T2-OSS/2.7.1, 2 June 2010. (Unnamed contributor)",
+      "links": [
+        "2010-IMO-SN.1-Circ.290.pdf"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 53,
+      "year": 2010,
+      "citation_text": "[ PDF ] IMO, Guidance on the Use of AIS Application-Specific Messages , IMO , SN.1/Circ.289, Ref. T2-OSS/2.7.1, 2 June 2010. (Unnamed contributor)",
+      "links": [
+        "2010-IMO-SN.1-Circ.289.pdf"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 55,
+      "year": 2010,
+      "citation_text": "[ PDF ] Alexander, L., K. Schwehr, New Standards for Providing Meteorological and Hydrographic Information via AIS Application-Specific Messages , International Hydrographic Review , No. 3, pp 37-44, 2010.",
+      "links": [
+        "201005-alexander-schwehr-IHR-MetHydro-ais.pdf"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 56,
+      "year": 2010,
+      "citation_text": "[ PDF ] Alexander, L., K. Schwehr, R. Zetterberg, Establishing an IALA AIS Binary Message Register: Recommended Process , 17th IALA CONFERENCE , pp. 108-115, Cape Town, South Africa, 22 - 27 March 2010.",
+      "links": [
+        "201003-iala-7th-conf-regional-ais.pdf"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 59,
+      "year": 2010,
+      "citation_text": "[ SLIDES ] K. Schwehr, Chart of the Future , UNH Know the Coast , 2010.",
+      "links": [
+        "https://docs.google.com/presentation/d/1Kv3EpwPm203_TYkS0Sf7UodQPYkiGpsqFNiAD_hQzYI/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 62,
+      "year": 2010,
+      "citation_text": "[ SLIDES ] K. Schwehr, Bathymetry Attributed Grids (BAGs) and Environmental Response Management Application (ERMA & nowCOAST) , CCOM NOAA OCS Review , 2010.",
+      "links": [
+        "https://docs.google.com/presentation/d/1cej3ohVVqnGveq-t6uxT0oj6vIx9X3mRxV18vb4OsW0/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 65,
+      "year": 2009,
+      "citation_text": "[ PDF ][ VIDEO ] Plumlee, M., Schwehr (presenter), K., Alexander, L., Sullivan, B., Ware C., GeoCoastPilot Better ways of organizing and displaying information in support of port familiarization , MTS/IEEE , Biloxi, MI, Oct 26-29, 2009.",
+      "links": [
+        "2009-plumlee-geocoastpilot.pdf",
+        "http://www.youtube.com/watch?v=FZqDNQouh7s"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 66,
+      "year": 2009,
+      "citation_text": "[ PDF ][ SLIDES ] McGillivary, P., Schwehr (presenter), K., Fall, K., Enhancing AIS to Improve Whale-Ship Collision Avoidance and Maritime Security , MTS/IEEE , Biloxi, MI, Oct 26-29, 2009.",
+      "links": [
+        "2009-mcgillivary-IEEEOceans-MTS.pdf",
+        "https://docs.google.com/presentation/d/1XhFtjpPLSwxLu_P-20hg-PRJdYlHxqs30lxkx4Hczdg/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 67,
+      "year": 2009,
+      "citation_text": "[ PDF ] IMO AIS Binary Message Correspondence Group, Revision of the Guidance on the Application of AIS Binary Messages, Report from the AIS Binary Messages Correspondence Group, Submitted by Sweden, Annex 1, Guidance on the use of AIS Application Specific Messages , IMO NAV 55 conference , July 2009. Un-named contributor.",
+      "links": [
+        "2009-Nav55-CG-AIX-Report-Annex1.pdf"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 68,
+      "year": 2009,
+      "citation_text": "Wiley, David N, C. W. Clark, L. Hatch, L. Johnson, K. Koyama, R. Merrick, K. Schwehr, G. Silber, B. Tetreault, M. Thompson, Reducing the risk of ship strike to endangered whales in the Stellwagen Bank National Marine Sanctuary , International Marine Conservation Congress (IMCC), Smithsonian's Beyond the Obituaries: Success Stories in Ocean Conservation , Washington, D.C., May 20, 2009.",
+      "links": [],
+      "include": true,
+      "rationale": "Included as direct AIS/conservation/IMO binary-message prevention precedent or parallel lineage."
+    },
+    {
+      "header_li_index": 69,
+      "year": 2009,
+      "citation_text": "[ PDF ][ SLIDES ] Calder, B., Schwehr, K., Traffic Analysis for the Calibration of Risk Assessment Methods , US Hydro 2009 , May 11-14, Norfolk, VA.",
+      "links": [
+        "2009ushydro-calder_schwehr_AIS_Traffic_Analysis.pdf",
+        "https://docs.google.com/presentation/d/19TBHSYAhoN2cQFEvy57thyUu4g0Dh-dwtOjzOCpHVA4/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 70,
+      "year": 2009,
+      "citation_text": "[ TXT ] Michele Jacobi, Rob Braswell, Amy Merten, Nancy Kinner, Kurt Schwehr, Environmental Response Management Application (ERMA) - Web-based GIS data display and management system for oil spill planning and environmental response , Coastal Geotools , Myrtle Beach, SC, 2009 Mar 5.",
+      "links": [
+        "2009-jacobi-geotools.txt"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 72,
+      "year": 2009,
+      "citation_text": "[ SLIDES ] Schwehr, K., L. Alexander (Presenter), Right whale AIS Project (RAP): Acoustic detections in the Boston Approaches , Inland Navigation Technology 09 , Vicksburg, MS, 3 Feb 2009. Invited talk.",
+      "links": [
+        "https://docs.google.com/presentation/d/1IFvWQ9L7zdnBG9eqsNqvck7i7LBgsXzy5cl6ECkOWY4/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 73,
+      "year": 2009,
+      "citation_text": "[ SLIDES ] Alexander, L., K. Schwehr, Concept: IALA AIS Binary Messages Web site for message Catalog and Register , IALA AIS Working Group , Key West, FL., 15 Jan 2009.",
+      "links": [
+        "https://docs.google.com/presentation/d/195TLT19CaRNVKaOunVOBdQzj0RJr0v9bwyGcSVdZB7E/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 74,
+      "year": 2009,
+      "citation_text": "[ PDF ] Coastal Response Research Center, Opening the Arctic Seas: Envisioning Disasters and Framing Solutions . University of New Hampshire, Durham, NH, Jan 2009. Un-named contributor.",
+      "links": [
+        "200901-arctic_summit_report_final.pdf"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 76,
+      "year": 2009,
+      "citation_text": "[ SLIDES ] B. Calder and K. Schwehr, AIS Traffic Analysis for Uncertainty Model Calibration , CCOM Seminar , 2009.",
+      "links": [
+        "https://docs.google.com/presentation/d/11mnhv3C-aoP1IvHANTK6rR38pnkZcZU_T0HcmVzR8ns/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 77,
+      "year": 2009,
+      "citation_text": "[ SLIDES ] K. Schwehr, Right whale AIS Project (RAP): Project Update , Excelerate , Salem, MA, Jan 2009.",
+      "links": [
+        "https://docs.google.com/presentation/d/1HjGCQZVM137mXrWytcf4nHfihJ-MaWOGShvGlKTgCJI/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": false,
+      "rationale": "Excluded duplicate/regional WhaleAlert talk; representative peer-reviewed and archival items included."
+    },
+    {
+      "header_li_index": 82,
+      "year": 2009,
+      "citation_text": "[ SLIDES ] K. Schwehr, Right whale AIS Project (RAP): Acoustic Detections in the Boston Approaches , NOAA Pacific Hydrographic Branch , Seattle, WA 2009.",
+      "links": [
+        "https://docs.google.com/presentation/d/1s8QVuAsrby0ffgQ4PRt8M99SqmSekzjbCWLd0iDOJXg/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 86,
+      "year": 2008,
+      "citation_text": "[ SLIDES ][ DOC ][ TXT ] Plumlee, Schwehr, Sullivan, Ware, GeoCoastPilot - Linking the Coast Pilot with Geo-referenced Imagery & Chart Information , Shallow Survey 2008 , Portsmouth, NH, Oct 21-24, 2008.",
+      "links": [
+        "https://docs.google.com/presentation/d/1IUn7oYnkhY47G8G8IaMdshlak4DCNed45U0KTiIZ0_c/pub?start=false&loop=false&delayms=3000",
+        "2008plumlee-shallow-survey.doc",
+        "2008plumlee-shallow-survey.txt"
+      ],
+      "include": false,
+      "rationale": "Adjacent Chart-of-the-Future work (GeoCoastPilot); excluded as non-ERMA/non-AIS primary."
+    },
+    {
+      "header_li_index": 90,
+      "year": 2008,
+      "citation_text": "[ PDF Presention ][ PDF Paper ] Michele Jacobi, Nancy E. Kinner, Bobby H. Braswell, Kurt D. Schwehr, Kimberly S. Newman, Amy A. Merten, Environmental Response Management Application , International Oil Spill Conference , Savannah, Georgia, May 4-8, 2008.",
+      "links": [
+        "20080507-Jacobi-IOSC.pdf",
+        "20080507-Jacobi_IOSC_paper.pdf"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 94,
+      "year": 2008,
+      "citation_text": "[ SLIDES ] K. Schwehr, Right whale AIS Project (RAP); Acoustic Detections in the Boston Approaches , RTCM SC121 , Nov, 2008.",
+      "links": [
+        "https://docs.google.com/presentation/d/13HoIGGYCEq39gIt1v95qa89ZzyIsjdb_JYxhkM6hMIo/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 95,
+      "year": 2008,
+      "citation_text": "[ SLIDES ] K. Schwehr, Right Whale AIS Zone Update , RTCM SC121 , May, 2008.",
+      "links": [
+        "https://docs.google.com/presentation/d/1n1Ur1eh__CPzJtbj7_TDG1__F7Le7HMfE3NxVG5S24c/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 100,
+      "year": 2008,
+      "citation_text": "[ SLIDES ] K. Schwehr, Whales and Wikis or Wiki Wiki Whales , CCOM Seminar , April 2008.",
+      "links": [
+        "https://docs.google.com/presentation/d/1vMD46ITeV7v9O6kNrPN1nuiTjq8BYwAeAydKLaRzQFI/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": false,
+      "rationale": "Internal CCOM seminar on wiki/marine biology workflows; background only."
+    },
+    {
+      "header_li_index": 101,
+      "year": 2008,
+      "citation_text": "[ SLIDES ] D. Wiley, J. Box, L. Hatch, K. Schwehr, Using Auto-Buoys to Detect Whale Calls in the Boston TSS , Boston Port Operators Group (POG) , 2008.",
+      "links": [
+        "https://docs.google.com/presentation/d/1JVShxh1PNbpK39K1iErUDZu-1vuLnT0DiAGVT0Ro3wo/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 106,
+      "year": 2007,
+      "citation_text": "[ PDF ] Schwehr, K., Alexander, L., Encoding AIS Binary Messages in XML Format for Providing Hydrographic-related Information , International Hydrographic Review , 8:2, pp 37-57, 2007.",
+      "links": [
+        "schwehr-alexander-2007-ihr.pdf"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 108,
+      "year": 2007,
+      "citation_text": "[ SLIDES ][ PDF ] Kurt Schwehr, AIS Binary Messages, Domain Examples and A case for a XML message definition language , RTCM SC121 Working Group on Expanded Use of AIS with VTS, November 15, 2007, USCG Puget Sound VTS, Seattle, WA, RTCM Paper 220-2007-SC121-013.",
+      "links": [
+        "https://docs.google.com/presentation/d/1c-FTlq0si4--R32I6HMm3J6OQ7_4JpFBX__Vu3U2UDo/pub?start=false&loop=false&delayms=3000",
+        "schwehr2007-rtcm-220-2007-SC121-013.pdf"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 109,
+      "year": 2007,
+      "citation_text": "[ PDF ] Schwehr, K.D., McGillivary, P.A., Marine Ship Automatic Identification System (AIS) for Enhanced Coastal Security Capabilities: An Oil Spill Tracking Application , Oceans07 MTS/IEEE , Vancouver, B.C. 29 Sept - 4 Oct 2007.",
+      "links": [
+        "SchwehrMcGillivaryOceansMTS2007.pdf"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 111,
+      "year": 2007,
+      "citation_text": "[ PDF Paper ][ PNG Poster ] Schwehr, K., Alexander, L. (2007), Specification Format for AIS Binary Messages for Providing Hydrographic-related Information , US Hydro 2007, 14-17 May, 21 pages.",
+      "links": [
+        "schwehr2007-ushydro-ais.pdf",
+        "2007-schwehr-ushydro-ais.png"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 112,
+      "year": 2007,
+      "citation_text": "[ SLIDES ][ DOC Abstract ] Schwehr, K., Sullivan, B., Gardner, J. V. (2007), Google Earth Visualizations: Preview and Delivery of Hydrographic and Other Marine Datasets , US Hydro 2007, 14-17 May, abstract and talk only.",
+      "links": [
+        "https://docs.google.com/presentation/d/1kc0XsUhpCDjaeslstDwwt5RRlHfzqQj2NNqDBBhPEqY/pub?start=false&loop=false&delayms=3000",
+        "2007-schwehr-ushydro-googleearth-abstract.doc"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 113,
+      "year": 2007,
+      "citation_text": "[ SLIDES ][ DOC Abstract ] Brennan, R, Gallagher, B, Riley, J, Schwehr, K Alexander, L (2007), Tide Aware ENC: Demonstration of an Operational Concept , US Hydro 2007, 14-17 May, abstract and talk only.",
+      "links": [
+        "https://docs.google.com/presentation/d/10x7HfnJb1HetUo-F7adGBRYa4Cyk4Gl4vbnJ5WfO_vs/pub?start=false&loop=false&delayms=3000",
+        "2007-brennan-ushydro-abstract.doc"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 117,
+      "year": 2007,
+      "citation_text": "[ SLIDES ] Portsmouth Harbor Response Initiative: Discussion and Demonstration , , --> 2007.",
+      "links": [
+        "https://docs.google.com/presentation/d/1qF45-evMlOkRDnwDHSA-EKNixMo5M3t0vkMZcbsOACY/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 121,
+      "year": 2007,
+      "citation_text": "[ SLIDES ] K. Schwehr, North East Gateway Whale Detection System at the Stellwagen Bank National Marine Sanctuary , NOAA SBNMS Office , 2007.",
+      "links": [
+        "https://docs.google.com/presentation/d/1SiYyAvLZ70la0eendgq0A8gJCh1KbDOFVSKqNFmKtFU/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": false,
+      "rationale": "Excluded duplicate/regional WhaleAlert talk; representative peer-reviewed and archival items included."
+    },
+    {
+      "header_li_index": 124,
+      "year": 2006,
+      "citation_text": "[ PDF ] Curcio, J., P. A. McGillivary, K. Fall, A. Maffei, K. Schwehr, B. Twiggs, C. Kitts, P. Ballou, Self-Positioning Smart Buoys, The 'Un-Buoy' Solution: Logistic Considerations using Autonomous Surface Craft Technology and Improved Communications Infrastructure , IEEE MTS , Boston, MA, 2006.",
+      "links": [
+        "2006ieee-mts-PID286374.pdf"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 125,
+      "year": 2006,
+      "citation_text": "[ PPT ][ SLIDES ] McGillivary, P. A., Curcio, J., Fall, K., Maffei, A., Schwehr, K., Kitts, C., Twiggs, B., Autonomous Surface Vessels for Air-Sea Flux and Satellite Calibration / Validation Studies , 1st Joint GOSUD/SAMOS Workshop , Boulder, CO., May 2006.",
+      "links": [
+        "McGillivarySAMOSPMCG06.ppt",
+        "https://docs.google.com/presentation/d/10aXqQ9qKpXIc04mQ-JJYZ-q9PPZxHGXbSjROYCmR6hc/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 130,
+      "year": 2006,
+      "citation_text": "[ SLIDES ] Marine Automatic Identification System , USCG Portsmouth NH , 2006.",
+      "links": [
+        "https://docs.google.com/presentation/d/1OqjtTpsWMfXnx8vMVbQdpfOZ00obfC9tVaK_C21arF4/pub?start=false&loop=false&delayms=3000"
+      ],
+      "include": true,
+      "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 160,
+      "year": 2000,
+      "citation_text": "[ PDF ] Sanjiv Singh, Kurt Schwehr, Reid Simmons, Trey Smith, Anthony Stentz, Vandi Verma, and Alex Yahja Recent Progress in Local and Global Traversability for Planetary Rovers , ICRA , 2000.",
+      "links": [
+        "2000-ICRA-singh_sanjiv_1.pdf"
+      ],
+      "include": false,
+      "rationale": "Out of scope: planetary/non-maritime robotics or earlier work."
+    },
+    {
+      "header_li_index": 166,
+      "year": 1998,
+      "citation_text": "[ PDF ][ LINK ] P. Lee, W. A. Cassidy, D. Apostolopoulos, M. Deans, A. Foessel, C. Krause, J, Parra, L. Pedersen, K. Schwehr, R.P. Harvey, and W.L. Whittaker, Search for Meteorites in the Patriot Hills Area, Ellsworth Mountains, West Antarctica , Meteoritics & Planetary Science , Vol. 33, No 4,S, pp A92-3, July 1998.",
+      "links": [
+        "lee98-meteorites-antarctica.pdf",
+        "http://www.uark.edu/~meteor/"
+      ],
+      "include": false,
+      "rationale": "Out of scope: planetary/non-maritime robotics or earlier work."
+    }
+  ]
+}
