@@ -1,8 +1,8 @@
 {
   "source_url": "https://vislab-ccom.unh.edu/~schwehr/papers/HEADER.html",
   "retrieved_at": "2026-12-26T00:55:00Z",
-  "items_inventoried": 60,
-  "included_count": 53,
+  "items_inventoried": 66,
+  "included_count": 59,
   "items": [
     {
       "header_li_index": 4,
@@ -17,7 +17,7 @@
     {
       "header_li_index": 6,
       "year": null,
-      "citation_text": "[ SLIDES ] SLIDES ] --> AIS and Ship Tracking For Good; My Timeline of Global Fishing Watch , ,-->. DRAFT",
+      "citation_text": "[ SLIDES ] SLIDES ] AIS and Ship Tracking For Good; My Timeline of Global Fishing Watch , , . DRAFT",
       "links": [
         "http://goo.gl/MbNhWh",
         "https://docs.google.com/presentation/d/1bQDued8CHYi3qHLvkW4N93DG7ydGly2SOr6zPQukw3s/edit?usp=sharing"
@@ -39,7 +39,7 @@
     {
       "header_li_index": 9,
       "year": null,
-      "citation_text": "PDF ]-->[ WWW ] Douglas J. McCauley, Paul Woods, Brian Sullivan, Bjorn Bergman, Caroline Jablonicky, Aaron Roan, Michael Hirshfield, Kristina Boerder, Boris Worm, Ending hide and seek at sea , Science , Vol. 351, Issue 6278, pp. 1148-1150. doi:10.1126/science.aad5686 [Unnamed contributor]",
+      "citation_text": "PDF ] [ WWW ] Douglas J. McCauley, Paul Woods, Brian Sullivan, Bjorn Bergman, Caroline Jablonicky, Aaron Roan, Michael Hirshfield, Kristina Boerder, Boris Worm, Ending hide and seek at sea , Science , Vol. 351, Issue 6278, pp. 1148-1150. doi:10.1126/science.aad5686 [Unnamed contributor]",
       "links": [
         "http://science.sciencemag.org/content/351/6278/1148.full.pdf+html",
         "http://dx.doi.org/10.1126/science.aad5686"
@@ -80,7 +80,7 @@
     {
       "header_li_index": 16,
       "year": 2015,
-      "citation_text": "] -->David Wiley, Roland Arsenault, Moira Brown, Michael Carver, Patrick Ramage, Kurt Schwehr, Michael Thompson, Brad Winney, Jaime Jahncke, Whale Alert: Updates and enhancements to a tool for reducing collisions between ships and endangered whales , Society for Marine Mammalogy , San Francisco, CA, Dec, 2015.",
+      "citation_text": "] David Wiley, Roland Arsenault, Moira Brown, Michael Carver, Patrick Ramage, Kurt Schwehr, Michael Thompson, Brad Winney, Jaime Jahncke, Whale Alert: Updates and enhancements to a tool for reducing collisions between ships and endangered whales , Society for Marine Mammalogy , San Francisco, CA, Dec, 2015.",
       "links": [],
       "include": true,
       "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
@@ -149,6 +149,16 @@
       "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
     },
     {
+      "header_li_index": 39,
+      "year": 2011,
+      "citation_text": "[ PDF ] CCOM/JHC, 2011 UNH/NOAA Joint Hydrographic Center, Performance and Progress Report , University of New Hampshire, Apr 2012.",
+      "links": [
+        "2011_ccom_progressReport.pdf"
+      ],
+      "include": true,
+      "rationale": "Included as primary CCOM annual progress report or co-authored AIS/geoscience paper cited in bibliography."
+    },
+    {
       "header_li_index": 40,
       "year": 2012,
       "citation_text": "[ SLIDES ] K. Schwehr, WhaleAlert , US Congressional Workshop , Washington DC, 2012",
@@ -211,6 +221,16 @@
       ],
       "include": true,
       "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 46,
+      "year": 2010,
+      "citation_text": "[ PDF ] CCOM/JHC, 2010 UNH/NOAA Joint Hydrographic Center, Performance and Progress Report , University of New Hampshire, Sep 2011.",
+      "links": [
+        "2010_ccom_progressReport.pdf"
+      ],
+      "include": true,
+      "rationale": "Included as primary CCOM annual progress report or co-authored AIS/geoscience paper cited in bibliography."
     },
     {
       "header_li_index": 47,
@@ -396,6 +416,16 @@
       "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
     },
     {
+      "header_li_index": 75,
+      "year": 2008,
+      "citation_text": "[ PDF ] CCOM/JHC, 2008 UNH/NOAA Joint Hydrographic Center, Performance and Progress Report , University of New Hampshire, March, 2009.",
+      "links": [
+        "2008_ccom_progressReport.pdf"
+      ],
+      "include": true,
+      "rationale": "Included as primary CCOM annual progress report or co-authored AIS/geoscience paper cited in bibliography."
+    },
+    {
       "header_li_index": 76,
       "year": 2009,
       "citation_text": "[ SLIDES ] B. Calder and K. Schwehr, AIS Traffic Analysis for Uncertainty Model Calibration , CCOM Seminar , 2009.",
@@ -438,6 +468,16 @@
       "rationale": "Adjacent Chart-of-the-Future work (GeoCoastPilot); excluded as non-ERMA/non-AIS primary."
     },
     {
+      "header_li_index": 88,
+      "year": 2008,
+      "citation_text": "[ PDF ] Hatch, L., C. Clark, R. Merrick, S. Van Parijs, D. Ponirakis, K. Schwehr, M. Thompson, D. Wiley, Characterizing the Relative Contributions of Large Vessels to Total Ocean Noise Fields: A Case Study Using the Gerry E. Studds Stellwagen Bank National Marine Sanctuary , Environmental Management , 42(5), 735-52, Nov 2008.",
+      "links": [
+        "hatch2008-vessel-noise.pdf"
+      ],
+      "include": true,
+      "rationale": "Included as primary CCOM annual progress report or co-authored AIS/geoscience paper cited in bibliography."
+    },
+    {
       "header_li_index": 90,
       "year": 2008,
       "citation_text": "[ PDF Presention ][ PDF Paper ] Michele Jacobi, Nancy E. Kinner, Bobby H. Braswell, Kurt D. Schwehr, Kimberly S. Newman, Amy A. Merten, Environmental Response Management Application , International Oil Spill Conference , Savannah, Georgia, May 4-8, 2008.",
@@ -447,6 +487,26 @@
       ],
       "include": true,
       "rationale": "Direct primary item covering PHRI, ERMA, DWH response, AIS decoding/ASM standards, Arctic planning, or Global Fishing Watch lineage."
+    },
+    {
+      "header_li_index": 91,
+      "year": 2008,
+      "citation_text": "[ TXT ] Braswell, B., K. Schwehr, T. Milliman, J. Fisk, Open Geoscience: Using Free and Open Source Software for Research and Education , AAG Meeting , Boston, MA, April 18, 2008.",
+      "links": [
+        "braswell2008-aag.txt"
+      ],
+      "include": true,
+      "rationale": "Included as primary CCOM annual progress report or co-authored AIS/geoscience paper cited in bibliography."
+    },
+    {
+      "header_li_index": 92,
+      "year": 2007,
+      "citation_text": "[ PDF ] CCOM/JHC, 2007 UNH/NOAA Joint Hydrographic Center, Performance and Progress Report , University of New Hampshire, March, 2008.",
+      "links": [
+        "2007_ccom_progressReport.pdf"
+      ],
+      "include": true,
+      "rationale": "Included as primary CCOM annual progress report or co-authored AIS/geoscience paper cited in bibliography."
     },
     {
       "header_li_index": 94,
@@ -555,7 +615,7 @@
     {
       "header_li_index": 117,
       "year": 2007,
-      "citation_text": "[ SLIDES ] Portsmouth Harbor Response Initiative: Discussion and Demonstration , , --> 2007.",
+      "citation_text": "[ SLIDES ] Portsmouth Harbor Response Initiative: Discussion and Demonstration , , 2007.",
       "links": [
         "https://docs.google.com/presentation/d/1qF45-evMlOkRDnwDHSA-EKNixMo5M3t0vkMZcbsOACY/pub?start=false&loop=false&delayms=3000"
       ],
