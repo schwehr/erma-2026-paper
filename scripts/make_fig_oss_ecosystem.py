@@ -59,21 +59,21 @@ def main() -> None:
                   fontsize=10.2, fontweight="bold", color="#0F172A", pad=8)
 
     cards = [
-        (0.73, 0.22, "#EFF6FF", "#0072B2",
+        (0.74, 0.205, "#EFF6FF", "#0072B2",
          f"Public Scientific Modeling & Data Portfolio ({total} Repos)",
          f"• {sum(orig_vals)} originals / {sum(fork_vals)} forks; {archived} archived; {pushed_2026} pushed 2026 ({pushed_dec2026} in December)\n"
          "• Key tools: PyGnome, gridded (CC0-1.0), WebGnomeAPI/Client,\n"
          "  PyNUCOS, libgoods, tap-viewer-api, adios_oil_database (internal sync)"),
-        (0.49, 0.20, "#ECFDF5", "#009E73",
+        (0.50, 0.205, "#ECFDF5", "#009E73",
          "Companion Open AIS & Spatial Foundations",
          "• schwehr/libais (Apache-2.0 LICENSE; active Dec 6, 2026, 267 stars)\n"
-         "• ERMA SPA client still relies on OpenLayers + PostGIS/MapServer lineage"),
-        (0.25, 0.20, "#FFF7ED", "#D55E00",
+         "• ERMA web client uses OpenLayers; documented backend uses PostGIS/MapServer"),
+        (0.26, 0.205, "#FFF7ED", "#D55E00",
          "Non-Public ERMA Core & Commercial Server Coupling",
          "• 0 ERMA web-UI or API repos in sampled public GitHub orgs\n"
          "• ERMA 5.7 relies on OR&R Esri server + Survey123/QuickCapture/Field Maps\n"
          "• Live SPA embeds arcgis_server_authentication alongside RBAC admin flags"),
-        (0.02, 0.20, "#F8FAFC", "#475569",
+        (0.02, 0.205, "#F8FAFC", "#475569",
          "Metadata Hygiene & SHARE IT Act (PL 118-187) Implications",
          f"• {orig_counts['None']+fork_counts['None']} 'None' + {orig_counts['NOASSERTION']+fork_counts['NOASSERTION']} 'NOASSERTION' SPDX tags need normalization\n"
          "• PL 118-187 requires private or public storage + code metadata\n"

@@ -6,6 +6,7 @@ from __future__ import annotations
 from pathlib import Path
 import numpy as np
 import matplotlib.pyplot as plt
+import matplotlib.patheffects as pe
 from matplotlib.patches import FancyBboxPatch
 
 
@@ -30,18 +31,31 @@ def main() -> None:
     cbar = fig.colorbar(im, ax=ax, pad=0.025, extend="max")
     cbar.set_label("Breakeven Efficiency Gain (% of Base; top >=20%, up to 50%)", fontsize=8.3)
 
-    levels = [0.5, 1.0, 2.0, 5.0, 10.0, 15.0, 20.0]
-    cs = ax.contour(X, Y, Z, levels=levels, colors="white", linewidths=1.2, linestyles="-")
-    ax.clabel(cs, fmt="%.1f%%", inline=True, fontsize=8.0, colors="white", manual=[(850, 4.25), (850, 8.5), (750, 15.0), (420, 21.0), (220, 22.0), (140, 21.0), (105, 21.0)])
+    # Dark crisp lines & labels on the pale/tan region; white with dark halo everywhere so print-legible
+    low_levels = [0.5, 1.0, 2.0, 5.0]
+    cs_low = ax.contour(X, Y, Z, levels=low_levels, colors="#0F172A", linewidths=1.35, linestyles="-")
+    lbls_low = ax.clabel(cs_low, fmt="%.1f%%", inline=True, fontsize=8.2, colors="#0F172A",
+                         manual=[(840, 4.2), (830, 8.3), (750, 15.0), (420, 21.0)])
+    for t in lbls_low:
+        t.set_fontweight("bold")
+        t.set_path_effects([pe.withStroke(linewidth=2.0, foreground="white")])
 
-    ax.axhspan(3.0, 10.0, facecolor="none", edgecolor="#D55E00", lw=1.5, ls="--")
-    # Place annotation cleanly in clear upper-right space well away from contour labels
+    high_levels = [10.0, 15.0, 20.0]
+    cs_hi = ax.contour(X, Y, Z, levels=high_levels, colors="white", linewidths=1.25, linestyles="-")
+    lbls_hi = ax.clabel(cs_hi, fmt="%.1f%%", inline=True, fontsize=8.0, colors="white",
+                        manual=[(215, 21.5), (140, 21.0), (105, 21.0)])
+    for t in lbls_hi:
+        t.set_fontweight("bold")
+        t.set_path_effects([pe.withStroke(linewidth=2.0, foreground="#0F172A")])
+
+    ax.axhspan(3.0, 10.0, facecolor="none", edgecolor="#D55E00", lw=1.6, ls="--")
+    ax.scatter([500.0, 500.0], [3.0, 10.0], s=48, color="#D55E00", edgecolor="white", linewidth=1.1, zorder=5)
     ax.annotate(
         "Hypothetical $3M–$10M/yr O&M Band\n(At $500M base, breakeven = 0.6–2.0%)",
-        xy=(640, 10.0), xytext=(695, 19.8),
+        xy=(500.0, 10.0), xytext=(695, 19.8),
         ha="center", va="center", fontsize=7.8, fontweight="bold", color="#FFFFFF",
         arrowprops=dict(arrowstyle="->", color="#D55E00", lw=1.6),
-        bbox=dict(boxstyle="round,pad=0.30", facecolor="#0F172A", alpha=0.85, edgecolor="#D55E00", lw=1.2),
+        bbox=dict(boxstyle="round,pad=0.30", facecolor="#0F172A", alpha=0.88, edgecolor="#D55E00", lw=1.2),
     )
 
     ax.set_xlabel("Hypothetical Annual Addressable Response & Coordination Cost Base ($M/yr)", fontsize=8.8)
@@ -63,7 +77,7 @@ def main() -> None:
          "• Surface on left is parametric sensitivity only (zero fitted ROI)."),
         (0.40, 0.27, "#EFF6FF", "#0072B2",
          "Verified Response, Settlement & OSLTF Scales",
-         "• DWH scales: BP spill cost est. ~$16B (Schwehr 2011); NRDA up to $8.8B\n"
+         "• DWH scales: BP spill cost est. ~$16B (US Hydro 2011); NRDA up to $8.8B\n"
          "• DARRP 30-yr recovery thru FY23: $10.7B (incl. Superfund & DWH overlap)\n"
          "• 2018 SONS AAR: OSLTF ~$6B balance; $170M (+$100M) emergency cap\n"
          "  [Note: NRDA awards are legal transfers, not direct welfare surpluses]"),

@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-26T09:52:00Z",
-  "total_sources": 102,
+  "total_sources": 104,
   "fulltext_verified": 82,
   "metadata_or_secondary": 20,
   "sources": [
@@ -930,15 +930,15 @@
     },
     {
       "source_id": "S078",
-      "citekey": "Paolo_2024",
+      "citekey": "GFW_Paolo_2024_PR",
       "url": "https://globalfishingwatch.org/press-release/new-research-harnesses-ai-and-satellite-imagery-to-reveal-the-expanding-footprint-of-human-activity-at-sea/",
       "retrieved_at": "2026-12-26T09:08:12Z",
       "sha256": "3c83977e312de52235ca9cd5de3b8c70322044ffe1f79bfff112a06f0311ff8c",
       "bytes": 400129,
-      "evidence_tier": "[Third-Party 2024]",
+      "evidence_tier": "[Third-Party / Org-Summary]",
       "status": "verified",
       "local_scratch_file": "gfw_paolo_2024.html",
-      "notes": "Paolo et al. (2024) Nature GFW release findings"
+      "notes": "Global Fishing Watch Jan 2024 press release summarizing Paolo et al. (2024) Nature findings"
     },
     {
       "source_id": "S079",
@@ -1227,6 +1227,30 @@
       "status": "cited_via_primary",
       "local_scratch_file": "2011-schwehr-ushydro-dwh.pdf",
       "notes": "BP 2010 $16B cost estimate cited in Schwehr 2011 ushydro.tex:112"
+    },
+    {
+      "source_id": "M021",
+      "citekey": "Paolo_2024",
+      "url": "https://doi.org/10.1038/s41586-023-06825-8",
+      "retrieved_at": "2026-12-26T09:05:26Z",
+      "sha256": null,
+      "bytes": 0,
+      "evidence_tier": "[CrossRef-Metadata]",
+      "status": "metadata_only",
+      "local_scratch_file": null,
+      "notes": "CrossRef DOI metadata for Paolo et al. (2024) Nature; quantitative metrics sourced via GFW_Paolo_2024_PR"
+    },
+    {
+      "source_id": "S083",
+      "citekey": "NOAA_FY27_Training_Blog",
+      "url": "https://blog.response.restoration.noaa.gov/orr-announces-emergency-spill-response-training-schedule-fiscal-year-2027",
+      "retrieved_at": "2026-12-26T09:08:12Z",
+      "sha256": "88b3fe5bb9f9c3429340f3b1d144970c6e3a5a505f72e2794b5101f526e5ac6c",
+      "bytes": 172711,
+      "evidence_tier": "[NOAA / USCG-Published]",
+      "status": "verified_excerpt",
+      "local_scratch_file": "ext_erma_57_b.dat",
+      "notes": "OR&R blog-index teaser excerpt posting Dec 4, 2026 FY2027 training schedule (>850 responders/planners over past year)"
     }
   ]
 }

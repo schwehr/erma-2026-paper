@@ -62,8 +62,8 @@ def main() -> None:
 
     ax.add_patch(FancyBboxPatch((0.015, 0.13), 0.455, 0.79, boxstyle="round,pad=0.008",
                                 facecolor="#F8FAFC", edgecolor="#94A3B8", lw=1.2, zorder=1))
-    ax.text(0.242, 0.900, "2010 PHRI / DWH Baseline (gomex.erma.noaa.gov)",
-            ha="center", va="top", fontsize=9.8, fontweight="bold", color="#0F172A")
+    ax.text(0.242, 0.900, "2010 PHRI / DWH Baseline (UNH gomex2 & WOC Mirror)",
+            ha="center", va="top", fontsize=9.5, fontweight="bold", color="#0F172A")
 
     ax.add_patch(FancyBboxPatch((0.525, 0.13), 0.460, 0.79, boxstyle="round,pad=0.008",
                                 facecolor="#F8FAFC", edgecolor="#94A3B8", lw=1.2, zorder=1))
@@ -99,7 +99,7 @@ def main() -> None:
         ax, 0.035, 0.15, 0.415, 0.105,
         "Operational Evidence Boundary (2010)",
         "Source code & host architecture directly documented in\n"
-        "Schwehr (2011) ushydro.tex and CCOM 2010 progress report.",
+        "US Hydro 2011 (ushydro.tex) and CCOM 2010 report.",
         "published",
     )
 
@@ -117,13 +117,13 @@ def main() -> None:
         "Publicly Observed API & GIS Edge",
         "• Decoupled REST: prod-erma-api & prod-esi-api endpoints\n"
         "• Realtime WebSocket: wss://prod-erma-api.orr.noaa.gov/ws\n"
-        "• Client-API boundary decoupled since Oct 2019 rewrite",
+        "• Static SPA assets served independently of prod-erma-api",
         "observed",
     )
     draw_box(
         ax, 0.545, 0.32, 0.420, 0.14,
         "Documented Cloud Stack & Release Features",
-        "• FISMA AWS + PostGIS/MapServer (Guide v5.1 by May 2023)\n"
+        "• Oct 2019 UI/API split; FISMA AWS + PostGIS (Guide v5.1, May 2023)\n"
         "• API pushes: DIVER, ResponseLink, NESDIS; Standalone ERMA\n"
         "• Dashboards, graticules, 5.5 table-copy, 5.7 Photo Carousel",
         "published",
@@ -137,10 +137,10 @@ def main() -> None:
         "unverified",
     )
 
-    for x_mid, ys in [(0.242, [(0.45, 0.49), (0.64, 0.68)]), (0.755, [(0.46, 0.50), (0.64, 0.68)])]:
+    for x_mid, ys in [(0.242, [(0.472, 0.478), (0.652, 0.668)]), (0.755, [(0.472, 0.488), (0.652, 0.668)])]:
         for y0, y1 in ys:
             ax.annotate("", xy=(x_mid, y1), xytext=(x_mid, y0),
-                        arrowprops=dict(arrowstyle="->", color="#475569", lw=1.4))
+                        arrowprops=dict(arrowstyle="->", color="#475569", lw=1.4), zorder=5)
 
     ax.annotate("", xy=(0.520, 0.56), xytext=(0.474, 0.56),
                 arrowprops=dict(arrowstyle="->,head_width=0.35,head_length=0.4", color="#0F172A", lw=2.0))

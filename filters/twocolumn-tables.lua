@@ -18,38 +18,42 @@ local function is_xref_id(id)
   return id:match("^fig%-") or id:match("^tbl%-") or id:match("^sec%-") or id:match("^eq%-")
 end
 
-local function max_col1_length(tbl)
-  local m = 0
-  if tbl.head and tbl.head.rows then
-    for _, row in ipairs(tbl.head.rows) do
-      if row.cells and row.cells[1] then
-        local s = pandoc.utils.stringify(row.cells[1].contents or {})
-        if #s > m then m = #s end
+local function table_stats(tbl)
+  local ncols = #tbl.colspecs
+  local col_max = {}
+  for i = 1, ncols do col_max[i] = 0 end
+  local total_chars = 0
+  local function scan_rows(rows)
+    if not rows then return end
+    for _, row in ipairs(rows) do
+      for i, cell in ipairs(row.cells or {}) do
+        local s = pandoc.utils.stringify(cell.contents or {})
+        local len = #s
+        total_chars = total_chars + len
+        if i <= ncols and len > col_max[i] then
+          col_max[i] = len
+        end
       end
     end
   end
-  for _, body in ipairs(tbl.bodies or {}) do
-    for _, row in ipairs(body.body or {}) do
-      if row.cells and row.cells[1] then
-        local s = pandoc.utils.stringify(row.cells[1].contents or {})
-        if #s > m then m = #s end
-      end
-    end
-  end
-  return m
+  if tbl.head then scan_rows(tbl.head.rows) end
+  for _, body in ipairs(tbl.bodies or {}) do scan_rows(body.body) end
+  return col_max, total_chars
 end
 
-local function make_col_spec(tbl)
+local function make_col_spec(tbl, col_max)
   local ncols = #tbl.colspecs
   local specs = {}
-  local c1_len = max_col1_length(tbl)
   for i = 1, ncols do
-    if i == 1 and ncols >= 3 then
-      if c1_len <= 10 then
-        table.insert(specs, "l")
-      else
-        table.insert(specs, ">{\\raggedright\\arraybackslash}p{0.19\\linewidth}")
-      end
+    local ml = col_max[i] or 0
+    if i == 1 and ncols >= 3 and ml <= 10 then
+      table.insert(specs, "l")
+    elseif i < ncols and ncols >= 4 and ml <= 25 then
+      table.insert(specs, ">{\\raggedright\\arraybackslash}p{0.15\\linewidth}")
+    elseif i == 1 and ncols >= 3 then
+      table.insert(specs, ">{\\raggedright\\arraybackslash}p{0.19\\linewidth}")
+    elseif i < ncols and ncols >= 4 and ml <= 65 then
+      table.insert(specs, ">{\\raggedright\\arraybackslash}p{0.22\\linewidth}")
     else
       table.insert(specs, ">{\\raggedright\\arraybackslash}X")
     end
@@ -85,13 +89,19 @@ local function render_tabularx(tbl, orig_tbl)
     return nil
   end
 
-  local col_spec = make_col_spec(tbl)
+  local col_max, total_chars = table_stats(tbl)
+  local col_spec = make_col_spec(tbl, col_max)
   local wide = is_wide_table(orig_tbl or tbl)
   local lines = {}
   if wide then
     table.insert(lines, "\\begin{table*}")
   end
-  table.insert(lines, "\\small")
+  if wide and total_chars >= 1400 then
+    table.insert(lines, "\\footnotesize")
+    table.insert(lines, "\\setlength{\\tabcolsep}{4.5pt}")
+  else
+    table.insert(lines, "\\small")
+  end
   table.insert(lines, string.format("\\begin{tabularx}{\\linewidth}{%s}", col_spec))
   table.insert(lines, "\\toprule")
 

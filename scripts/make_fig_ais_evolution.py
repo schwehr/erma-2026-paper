@@ -56,20 +56,20 @@ def main() -> None:
         arrowprops=dict(arrowstyle="->", color="#0F172A", lw=1.0),
         fontsize=7.7, color="#0F172A",
     )
-    # Place both >200 km callouts cleanly right of 200 km with zero crossing arrows
+    # Keep 195->225 callout compact and place 275 km callout to the right so arrows never cross text
     ax1.annotate(
-        "195 -> 225 km drop:\n8,658 -> 1,941 pkts",
-        xy=(225, 1941), xytext=(222, 16000),
+        "195 -> 225 km:\n8,658 -> 1,941 pkts",
+        xy=(225, 1941), xytext=(204, 17500),
         arrowprops=dict(arrowstyle="->", color="#D55E00", lw=1.2),
-        fontsize=7.6, fontweight="bold", color="#9A3412",
-        bbox=dict(boxstyle="round,pad=0.25", facecolor="white", edgecolor="#D55E00", lw=0.9),
+        fontsize=7.5, fontweight="bold", color="#9A3412",
+        bbox=dict(boxstyle="round,pad=0.22", facecolor="white", edgecolor="#D55E00", lw=0.9),
     )
     ax1.annotate(
-        "275 km bump: 5,294 pkts\n(physical cause unstated\nin Schwehr 2011)",
-        xy=(275, 5294), xytext=(330, 68000),
+        "275 km bump: 5,294 pkts\n(physical cause unstated\nin US Hydro 2011)",
+        xy=(275, 5294), xytext=(335, 58000),
         arrowprops=dict(arrowstyle="->", color="#0F172A", lw=1.0),
-        fontsize=7.6, color="#0F172A",
-        bbox=dict(boxstyle="round,pad=0.25", facecolor="white", edgecolor="#94A3B8", lw=0.9),
+        fontsize=7.5, color="#0F172A",
+        bbox=dict(boxstyle="round,pad=0.24", facecolor="white", edgecolor="#94A3B8", lw=0.9),
     )
 
     ax1.set_title("A. 2010 Venice, LA NAIS Class A Range Distribution (Log Scale)",
@@ -90,7 +90,7 @@ def main() -> None:
          "• NESDIS Marine Pollution Surveillance Reports (MPSR)\n"
          "• Mobile SCAT/overflights via Esri Survey123, QuickCapture, & UAS/DIVER"),
         (0.50, 0.21, "#ECFDF5", "#009E73", "2. Parallel External Open Detection & Dark-Fleet Analytics",
-         "• SkyTruth Cerulean: global automated Sentinel-1 SAR slick + AIS attribution\n"
+         "• SkyTruth Cerulean: open AI + satellite oil-slick detection & potential sources\n"
          "• Global Fishing Watch: SAR + optical + AIS ML (dark vessels, offshore rigs)\n"
          "• EMSA CleanSeaNet (EU/EFTA); distinct from native ERMA API coupling"),
         (0.25, 0.21, "#FFF7ED", "#D55E00", "3. 2010 Baseline Sensing Limits (DWH Incident)",
