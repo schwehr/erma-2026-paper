@@ -1,6 +1,8 @@
 _site/
 .quarto/
 *_files/
+erma-2026.html
+erma-2026.pdf
 *.aux
 *.log
 *.out
